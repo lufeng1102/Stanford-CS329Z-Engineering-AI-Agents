@@ -1,0 +1,107 @@
+{
+  "captured_date": "2026-11-28",
+  "captured_at": "2026-11-28T23:11:00-08:00",
+  "timezone": "America/Los_Angeles",
+  "source_site": "https://cs329z.stanford.edu/",
+  "sources": [
+    {
+      "url": "https://cs329z.stanford.edu/",
+      "path": "index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 41877,
+      "sha256": "3f7bcdbfe47cd16b495ce16bab07e28d080298a5faab43ad06a76a72f47423b1",
+      "last_modified": "Fri, 27 Nov 2026 22:06:06 GMT"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/",
+      "path": "slides-index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 3797,
+      "sha256": "e0dde7d852d2783086f0a70076e696ffaf475c4a572ba8f70efef560a17804c6",
+      "listing": [
+        "lecture01.pdf",
+        "lecture02.pdf",
+        "lecture03.pdf",
+        "lecture04.pdf",
+        "lecture05.pdf",
+        "lecture06.pdf",
+        "lecture07.pdf",
+        "lecture08.pdf",
+        "lecture09.pdf",
+        "lecture10.pdf",
+        "lecture11.pdf",
+        "lecture12.pdf",
+        "lecture13.pdf",
+        "lecture15.pdf",
+        "lecture17.pdf"
+      ],
+      "lecture14_present": false,
+      "lecture16_present": false
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture17.pdf",
+      "path": "slides/lecture17.pdf",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 6196614,
+      "sha256": "ac04e7032abd2ba9b0393eb179e83154545dffaa3106bdd21667f74c1be974ad",
+      "pages": 64,
+      "last_modified": "Fri, 20 Nov 2026 05:45:10 GMT",
+      "pdf_title": "",
+      "pdf_author": "Diyi Yang",
+      "verified": [
+        "%PDF header",
+        "%%EOF trailer",
+        "pdfinfo pages",
+        "Content-Length match"
+      ]
+    }
+  ],
+  "diff_vs_2026_11_16": {
+    "new_slide": "lecture17.pdf for Wed Nov 18 Safety, 64 pages",
+    "new_readings": "none in the official schedule",
+    "new_video_links": {
+      "L8": "https://youtu.be/TlX_ft_PQIM",
+      "L9": "https://youtu.be/e_m99aR7_3Q",
+      "L10": "https://youtu.be/7GW-9ug2nvw",
+      "L11": "https://youtu.be/y2cwbmOy12U",
+      "L12": "https://youtu.be/_iVIugwpiUI",
+      "Nov 9 Fireside Chat": "https://youtu.be/aDHf1r6ZZRA"
+    },
+    "schedule": "Nov 30 Coding Agents and Dec 2 Personal Agents unchanged",
+    "deadlines": "HW2 peer review Dec 2, Demo Day Dec 9, Final Report Dec 11 unchanged"
+  },
+  "official_reading_local_status": {
+    "safety_papers": [
+      "2409.00138-privacylens.pdf",
+      "2508.10880-privacy-risks.pdf",
+      "2601.05918-deanonymizers.pdf",
+      "2603.02983-contextualized-privacy-defense.pdf"
+    ],
+    "safety_blogs": [
+      "w8-openai-prompt-injections.md",
+      "w8-anthropic-responsible-scaling-policy.md"
+    ],
+    "coding_agent_papers": [
+      "2405.15793-swe-agent.pdf",
+      "2407.16741-openhands.pdf"
+    ],
+    "coding_agent_blogs": [
+      "w9-anthropic-claude-code-best-practices.md",
+      "w9-anthropic-effective-harnesses.md"
+    ],
+    "personal_agent_papers": [
+      "2505.10831-general-user-models.pdf",
+      "2603.05923-next-action-predictors.pdf"
+    ],
+    "personal_agent_external": [
+      "https://github.com/openclaw/openclaw"
+    ]
+  },
+  "verification": {
+    "youtube_links": "URL presence confirmed in homepage, playback not tested",
+    "course_experiments_reproduced": false
+  }
+}

@@ -1,0 +1,14 @@
+[
+  { "week": 3,  "deadline": "HW1 Released",                    "date": "Mon Oct 5",  "time": "—", "url": "https://github.com/cs329z/assignment1-harness" },
+  { "week": 3,  "deadline": "Project Proposal Due",            "date": "Fri Oct 9",  "time": "11:59 p.m." },
+  { "week": 6,  "deadline": "HW1 Due",                         "date": "Fri Oct 30", "time": "11:59 p.m." },
+  { "week": 6,  "deadline": "HW2 Released",                    "date": "Sun Nov 1",  "time": "—", "url": "https://github.com/cs329z/assignment2-harness" },
+  { "week": 7,  "deadline": "Midpoint Demo Video Due",         "date": "Fri Nov 6",  "time": "11:59 p.m." },
+  { "week": 7,  "deadline": "Midway Report Due",               "date": "Fri Nov 6",  "time": "11:59 p.m." },
+  { "week": 8,  "deadline": "Paper Video Due (10–15 min)",     "date": "Fri Nov 13", "time": "11:59 p.m.", "url": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf" },
+  { "week": 10, "deadline": "HW2 Task Submission Due",         "date": "Mon Nov 23", "time": "11:59 p.m." },
+  { "week": 11, "deadline": "Paper Video Peer Reviews Due (2 videos)", "date": "Mon Nov 30", "time": "11:59 p.m." },
+  { "week": 11, "deadline": "HW2 Peer Reviews Due (3 tasks)",  "date": "Wed Dec 2",  "time": "11:59 p.m." },
+  { "week": "Finals", "deadline": "Final System Demo (Demo Day)",      "date": "Wed Dec 9",  "time": "3:30–6:30 p.m." },
+  { "week": "Finals", "deadline": "Final Report Due",                  "date": "Dec 7–11",   "time": "TBA" }
+]

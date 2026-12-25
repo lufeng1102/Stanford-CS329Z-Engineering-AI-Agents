@@ -1,0 +1,515 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/O7gyvTq93nkINNerlGPQXKy3DRk</id>
+  <title>arXiv Query: search_query=ti:"Mind2Web" OR ti:"AgentTrek" OR ti:"Synatra" OR ti:"OS-Genesis" OR ti:"NNetNav" OR ti:"R2E-Gym" OR ti:"APIGen-MT" OR ti:"SWE-rebench" OR ti:"DreamGym" OR ti:"Towards General Agentic Intelligence via Environment Scaling"&amp;id_list=&amp;start=0&amp;max_results=40</title>
+  <updated>2026-10-31T15:24:59Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22Mind2Web%22+OR+(ti:%22AgentTrek%22+OR+(ti:%22Synatra%22+OR+(ti:%22OS-Genesis%22+OR+(ti:%22NNetNav%22+OR+(ti:%22R2E-Gym%22+OR+(ti:%22APIGen-MT%22+OR+(ti:%22SWE-rebench%22+OR+(ti:%22DreamGym%22+OR+ti:%22Towards+General+Agentic+Intelligence+via+Environment+Scaling%22))))))))&amp;start=0&amp;max_results=40&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>40</opensearch:itemsPerPage>
+  <opensearch:totalResults>11</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2509.13311v1</id>
+    <title>Towards General Agentic Intelligence via Environment Scaling</title>
+    <updated>2025-09-16T17:57:20Z</updated>
+    <link href="https://arxiv.org/abs/2509.13311v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2509.13311v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Advanced agentic intelligence is a prerequisite for deploying Large Language Models in practical, real-world applications. Diverse real-world APIs demand precise, robust function-calling intelligence, which needs agents to develop these capabilities through interaction in varied environments. The breadth of function-calling competence is closely tied to the diversity of environments in which agents are trained. In this work, we scale up environments as a step towards advancing general agentic intelligence. This gives rise to two central challenges: (i) how to scale environments in a principled manner, and (ii) how to effectively train agentic capabilities from experiences derived through interactions with these environments. To address these, we design a scalable framework that automatically constructs heterogeneous environments that are fully simulated, systematically broadening the space of function-calling scenarios. We further adapt a two-phase agent fine-tuning strategy: first endowing agents with fundamental agentic capabilities, then specializing them for domain-specific contexts. Extensive experiments on agentic benchmarks, tau-bench, tau2-Bench, and ACEBench, demonstrate that our trained model, AgentScaler, significantly enhances the function-calling capability of models.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-09-16T17:57:20Z</published>
+    <arxiv:comment>https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Runnan Fang</name>
+    </author>
+    <author>
+      <name>Shihao Cai</name>
+    </author>
+    <author>
+      <name>Baixuan Li</name>
+    </author>
+    <author>
+      <name>Jialong Wu</name>
+    </author>
+    <author>
+      <name>Guangyu Li</name>
+    </author>
+    <author>
+      <name>Wenbiao Yin</name>
+    </author>
+    <author>
+      <name>Xinyu Wang</name>
+    </author>
+    <author>
+      <name>Xiaobin Wang</name>
+    </author>
+    <author>
+      <name>Liangcai Su</name>
+    </author>
+    <author>
+      <name>Zhen Zhang</name>
+    </author>
+    <author>
+      <name>Shibin Wu</name>
+    </author>
+    <author>
+      <name>Zhengwei Tao</name>
+    </author>
+    <author>
+      <name>Yong Jiang</name>
+    </author>
+    <author>
+      <name>Pengjun Xie</name>
+    </author>
+    <author>
+      <name>Fei Huang</name>
+    </author>
+    <author>
+      <name>Jingren Zhou</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2602.23866v2</id>
+    <title>SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale</title>
+    <updated>2026-06-01T13:27:28Z</updated>
+    <link href="https://arxiv.org/abs/2602.23866v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2602.23866v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Software engineering agents (SWE) are improving rapidly, with recent gains largely driven by reinforcement learning (RL). However, RL training is constrained by the scarcity of large-scale task collections with reproducible execution environments and reliable test suites. Although a growing number of benchmarks have emerged, datasets suitable for training remain limited in scale and diversity or often target a limited set of high-resource language ecosystems. We introduce SWE-rebench V2, a language-agnostic automated pipeline for harvesting executable real-world SWE tasks and constructing RL training environments at scale. The pipeline synthesizes repository-specific installation and test procedures via an interactive setup agent, and filters unsound instances using an ensemble of LLM judges, validated against human-verified SWE-bench annotations. Using this pipeline, we construct a dataset of 32,079 tasks spanning 20 languages and 3,617 repositories, with pre-built images for reproducible execution. To further scale training data, we additionally release 120,000+ tasks with installation instructions, fail-to-pass tests and rich metadata, where the problem statement is generated based on the original pull request description. We validate the collected instances through a diagnostic study that covers a subset of tasks in five programming languages across seven popular models, and provide instance-level metadata that flags common confounders such as overly restrictive tests and underspecified descriptions. We release the datasets, the collection and execution code, and associated artifacts to enable large-scale training of SWE agents across diverse languages and repositories.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-02-27T10:06:10Z</published>
+    <arxiv:comment>ICML 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Ibragim Badertdinov</name>
+    </author>
+    <author>
+      <name>Maksim Nekrashevich</name>
+    </author>
+    <author>
+      <name>Anton Shevtsov</name>
+    </author>
+    <author>
+      <name>Alexander Golubev</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.07164v1</id>
+    <title>R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents</title>
+    <updated>2025-04-09T17:55:19Z</updated>
+    <link href="https://arxiv.org/abs/2504.07164v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.07164v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Improving open-source models on real-world SWE tasks (solving GITHUB issues) faces two key challenges: 1) scalable curation of execution environments to train these models, and, 2) optimal scaling of test-time compute. We introduce AgentGym, the largest procedurally-curated executable gym environment for training real-world SWE-agents, consisting of more than 8.7K tasks. AgentGym is powered by two main contributions: 1) SYNGEN: a synthetic data curation recipe that enables scalable curation of executable environments using test-generation and back-translation directly from commits, thereby reducing reliance on human-written issues or unit tests. We show that this enables more scalable training leading to pass@1 performance of 34.4% on SWE-Bench Verified benchmark with our 32B model. 2) Hybrid Test-time Scaling: we provide an in-depth analysis of two test-time scaling axes; execution-based and execution-free verifiers, demonstrating that they exhibit complementary strengths and limitations. Test-based verifiers suffer from low distinguishability, while execution-free verifiers are biased and often rely on stylistic features. Surprisingly, we find that while each approach individually saturates around 42-43%, significantly higher gains can be obtained by leveraging their complementary strengths. Overall, our approach achieves 51% on the SWE-Bench Verified benchmark, reflecting a new state-of-the-art for open-weight SWE-agents and for the first time showing competitive performance with proprietary models such as o1, o1-preview and sonnet-3.5-v2 (with tools). We will open-source our environments, models, and agent trajectories.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-09T17:55:19Z</published>
+    <arxiv:comment>Website: https://r2e-gym.github.io/</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Naman Jain</name>
+    </author>
+    <author>
+      <name>Jaskirat Singh</name>
+    </author>
+    <author>
+      <name>Manish Shetty</name>
+    </author>
+    <author>
+      <name>Liang Zheng</name>
+    </author>
+    <author>
+      <name>Koushik Sen</name>
+    </author>
+    <author>
+      <name>Ion Stoica</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2505.20411v2</id>
+    <title>SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents</title>
+    <updated>2025-11-04T13:06:45Z</updated>
+    <link href="https://arxiv.org/abs/2505.20411v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2505.20411v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLM-based agents have shown promising capabilities in a growing range of software engineering (SWE) tasks. However, advancing this field faces two critical challenges. First, high-quality training data is scarce, especially data that reflects real-world SWE scenarios, where agents must interact with development environments, execute code and adapt behavior based on the outcomes of their actions. Existing datasets are either limited to one-shot code generation or comprise small, manually curated collections of interactive tasks, lacking both scale and diversity. Second, the lack of fresh interactive SWE tasks affects evaluation of rapidly improving models, as static benchmarks quickly become outdated due to contamination issues. To address these limitations, we introduce a novel, automated, and scalable pipeline to continuously extract real-world interactive SWE tasks from diverse GitHub repositories. Using this pipeline, we construct SWE-rebench, a public dataset comprising over 21,000 interactive Python-based SWE tasks, suitable for reinforcement learning of SWE agents at scale. Additionally, we use continuous supply of fresh tasks collected using SWE-rebench methodology to build a contamination-free benchmark for agentic software engineering. We compare results of various LLMs on this benchmark to results on SWE-bench Verified and show that performance of some language models might be inflated due to contamination issues.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-05-26T18:01:00Z</published>
+    <arxiv:comment>Dataset: https://huggingface.co/datasets/nebius/SWE-rebench, SWE-rebench leaderboard https://swe-rebench.com NeurIPS 2025</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Ibragim Badertdinov</name>
+    </author>
+    <author>
+      <name>Alexander Golubev</name>
+    </author>
+    <author>
+      <name>Maksim Nekrashevich</name>
+    </author>
+    <author>
+      <name>Anton Shevtsov</name>
+    </author>
+    <author>
+      <name>Simon Karasik</name>
+    </author>
+    <author>
+      <name>Andrei Andriushchenko</name>
+    </author>
+    <author>
+      <name>Maria Trofimova</name>
+    </author>
+    <author>
+      <name>Daria Litvintseva</name>
+    </author>
+    <author>
+      <name>Boris Yangel</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.03601v4</id>
+    <title>APIGen-MT: Agentic Pipeline for Multi-Turn Data Generation via Simulated Agent-Human Interplay</title>
+    <updated>2025-07-19T17:39:17Z</updated>
+    <link href="https://arxiv.org/abs/2504.03601v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.03601v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training effective AI agents for multi-turn interactions requires high-quality data that captures realistic human-agent dynamics, yet such data is scarce and expensive to collect manually. We introduce APIGen-MT, a two-phase framework that generates verifiable and diverse multi-turn agent data. In the first phase, our agentic pipeline produces detailed task blueprints with ground-truth actions, leveraging a committee of LLM reviewers and iterative feedback loops. These blueprints are then transformed into complete interaction trajectories through simulated human-agent interplay. We train a family of models -- the xLAM-2-fc-r series with sizes ranging from 1B to 70B parameters. Our models outperform frontier models such as GPT-4o and Claude 3.5 on $τ$-bench and BFCL benchmarks, with the smaller models surpassing their larger counterparts, particularly in multi-turn settings, while maintaining superior consistency across multiple trials. Comprehensive experiments demonstrate that our verified blueprint-to-details approach yields high-quality training data, enabling the development of more reliable, efficient, and capable agents. We open-source 5K synthetic data trajectories and the trained xLAM-2-fc-r models to advance research in AI agents.
+  Models at https://huggingface.co/collections/Salesforce/xlam-2-67ef5be12949d8dcdae354c4; Dataset at https://huggingface.co/datasets/Salesforce/APIGen-MT-5k and Website at https://apigen-mt.github.io</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-04-04T17:13:57Z</published>
+    <arxiv:comment>12 pages plus references and appendices; fixes typo in fig 6</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Akshara Prabhakar</name>
+    </author>
+    <author>
+      <name>Zuxin Liu</name>
+    </author>
+    <author>
+      <name>Ming Zhu</name>
+    </author>
+    <author>
+      <name>Jianguo Zhang</name>
+    </author>
+    <author>
+      <name>Tulika Awalgaonkar</name>
+    </author>
+    <author>
+      <name>Shiyu Wang</name>
+    </author>
+    <author>
+      <name>Zhiwei Liu</name>
+    </author>
+    <author>
+      <name>Haolin Chen</name>
+    </author>
+    <author>
+      <name>Thai Hoang</name>
+    </author>
+    <author>
+      <name>Juan Carlos Niebles</name>
+    </author>
+    <author>
+      <name>Shelby Heinecke</name>
+    </author>
+    <author>
+      <name>Weiran Yao</name>
+    </author>
+    <author>
+      <name>Huan Wang</name>
+    </author>
+    <author>
+      <name>Silvio Savarese</name>
+    </author>
+    <author>
+      <name>Caiming Xiong</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.19723v3</id>
+    <title>OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis</title>
+    <updated>2025-06-27T08:25:48Z</updated>
+    <link href="https://arxiv.org/abs/2412.19723v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.19723v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graphical User Interface (GUI) agents powered by Vision-Language Models (VLMs) have demonstrated human-like computer control capability. Despite their utility in advancing digital automation, a critical bottleneck persists: collecting high-quality trajectory data for training. Common practices for collecting such data rely on human supervision or synthetic data generation through executing pre-defined tasks, which are either resource-intensive or unable to guarantee data quality. Moreover, these methods suffer from limited data diversity and significant gaps between synthetic data and real-world environments. To address these challenges, we propose OS-Genesis, a novel GUI data synthesis pipeline that reverses the conventional trajectory collection process. Instead of relying on pre-defined tasks, OS-Genesis enables agents first to perceive environments and perform step-wise interactions, then retrospectively derive high-quality tasks to enable trajectory-level exploration. A trajectory reward model is then employed to ensure the quality of the generated trajectories. We demonstrate that training GUI agents with OS-Genesis significantly improves their performance on highly challenging online benchmarks. In-depth analysis further validates OS-Genesis's efficiency and its superior data quality and diversity compared to existing synthesis methods. Our codes, data, and checkpoints are available at https://qiushisun.github.io/OS-Genesis-Home/.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.HC" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-27T16:21:58Z</published>
+    <arxiv:comment>ACL 2025 Camera Ready</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Qiushi Sun</name>
+    </author>
+    <author>
+      <name>Kanzhi Cheng</name>
+    </author>
+    <author>
+      <name>Zichen Ding</name>
+    </author>
+    <author>
+      <name>Chuanyang Jin</name>
+    </author>
+    <author>
+      <name>Yian Wang</name>
+    </author>
+    <author>
+      <name>Fangzhi Xu</name>
+    </author>
+    <author>
+      <name>Zhenyu Wu</name>
+    </author>
+    <author>
+      <name>Chengyou Jia</name>
+    </author>
+    <author>
+      <name>Liheng Chen</name>
+    </author>
+    <author>
+      <name>Zhoumianze Liu</name>
+    </author>
+    <author>
+      <name>Ben Kao</name>
+    </author>
+    <author>
+      <name>Guohao Li</name>
+    </author>
+    <author>
+      <name>Junxian He</name>
+    </author>
+    <author>
+      <name>Yu Qiao</name>
+    </author>
+    <author>
+      <name>Zhiyong Wu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2306.06070v3</id>
+    <title>Mind2Web: Towards a Generalist Agent for the Web</title>
+    <updated>2023-12-09T05:57:46Z</updated>
+    <link href="https://arxiv.org/abs/2306.06070v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2306.06070v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce Mind2Web, the first dataset for developing and evaluating generalist agents for the web that can follow language instructions to complete complex tasks on any website. Existing datasets for web agents either use simulated websites or only cover a limited set of websites and tasks, thus not suitable for generalist web agents. With over 2,000 open-ended tasks collected from 137 websites spanning 31 domains and crowdsourced action sequences for the tasks, Mind2Web provides three necessary ingredients for building generalist web agents: 1) diverse domains, websites, and tasks, 2) use of real-world websites instead of simulated and simplified ones, and 3) a broad spectrum of user interaction patterns. Based on Mind2Web, we conduct an initial exploration of using large language models (LLMs) for building generalist web agents. While the raw HTML of real-world websites are often too large to be fed to LLMs, we show that first filtering it with a small LM significantly improves the effectiveness and efficiency of LLMs. Our solution demonstrates a decent level of performance, even on websites or entire domains the model has never seen before, but there is still a substantial room to improve towards truly generalizable agents. We open-source our dataset, model implementation, and trained models (https://osu-nlp-group.github.io/Mind2Web) to facilitate further research on building a generalist agent for the web.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2023-06-09T17:44:31Z</published>
+    <arxiv:comment>Website: https://osu-nlp-group.github.io/Mind2Web. Updated with supplementary material. NeurIPS'23 Spotlight</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Xiang Deng</name>
+    </author>
+    <author>
+      <name>Yu Gu</name>
+    </author>
+    <author>
+      <name>Boyuan Zheng</name>
+    </author>
+    <author>
+      <name>Shijie Chen</name>
+    </author>
+    <author>
+      <name>Samuel Stevens</name>
+    </author>
+    <author>
+      <name>Boshi Wang</name>
+    </author>
+    <author>
+      <name>Huan Sun</name>
+    </author>
+    <author>
+      <name>Yu Su</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.21506v2</id>
+    <title>Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge</title>
+    <updated>2025-07-03T15:47:40Z</updated>
+    <link href="https://arxiv.org/abs/2506.21506v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.21506v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic search such as Deep Research systems-where agents autonomously browse the web, synthesize information, and return comprehensive citation-backed answers-represents a major shift in how users interact with web-scale information. While promising greater efficiency and cognitive offloading, the growing complexity and open-endedness of agentic search have outpaced existing evaluation benchmarks and methodologies, which largely assume short search horizons and static answers. In this paper, we introduce Mind2Web 2, a benchmark of 130 realistic, high-quality, and long-horizon tasks that require real-time web browsing and extensive information synthesis, constructed with over 1000 hours of human labor. To address the challenge of evaluating time-varying and complex answers, we propose a novel Agent-as-a-Judge framework. Our method constructs task-specific judge agents based on a tree-structured rubric design to automatically assess both answer correctness and source attribution. We conduct a comprehensive evaluation of ten frontier agentic search systems and human performance, along with a detailed error analysis to draw insights for future development. The best-performing system, OpenAI Deep Research, can already achieve 50-70% of human performance while spending half the time, highlighting its great potential. Altogether, Mind2Web 2 provides a rigorous foundation for developing and benchmarking the next generation of agentic search systems.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-26T17:32:50Z</published>
+    <arxiv:comment>Project Homepage: https://osu-nlp-group.github.io/Mind2Web-2/</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Boyu Gou</name>
+    </author>
+    <author>
+      <name>Zanming Huang</name>
+    </author>
+    <author>
+      <name>Yuting Ning</name>
+    </author>
+    <author>
+      <name>Yu Gu</name>
+    </author>
+    <author>
+      <name>Michael Lin</name>
+    </author>
+    <author>
+      <name>Weijian Qi</name>
+    </author>
+    <author>
+      <name>Andrei Kopanev</name>
+    </author>
+    <author>
+      <name>Botao Yu</name>
+    </author>
+    <author>
+      <name>Bernal Jiménez Gutiérrez</name>
+    </author>
+    <author>
+      <name>Yiheng Shu</name>
+    </author>
+    <author>
+      <name>Chan Hee Song</name>
+    </author>
+    <author>
+      <name>Jiaman Wu</name>
+    </author>
+    <author>
+      <name>Shijie Chen</name>
+    </author>
+    <author>
+      <name>Hanane Nour Moussa</name>
+    </author>
+    <author>
+      <name>Tianshu Zhang</name>
+    </author>
+    <author>
+      <name>Jian Xie</name>
+    </author>
+    <author>
+      <name>Yifei Li</name>
+    </author>
+    <author>
+      <name>Tianci Xue</name>
+    </author>
+    <author>
+      <name>Zeyi Liao</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Boyuan Zheng</name>
+    </author>
+    <author>
+      <name>Zhaowei Cai</name>
+    </author>
+    <author>
+      <name>Viktor Rozgic</name>
+    </author>
+    <author>
+      <name>Morteza Ziyadi</name>
+    </author>
+    <author>
+      <name>Huan Sun</name>
+    </author>
+    <author>
+      <name>Yu Su</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2412.09605v2</id>
+    <title>AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials</title>
+    <updated>2025-03-03T18:59:36Z</updated>
+    <link href="https://arxiv.org/abs/2412.09605v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2412.09605v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Graphical User Interface (GUI) agents can automate complex tasks across digital environments, but their development is hindered by the scarcity of high-quality trajectory data for training. Existing approaches rely on expensive human annotation, making them unsustainable at scale. We propose AgentTrek, a scalable data synthesis pipeline that generates web agent trajectories by leveraging publicly available tutorials. Our three-stage method: (1) automatically harvests and filters tutorial-like texts from the internet using a specialized classification model, (2) transforms these texts into structured task specifications with step-by-step instructions, and (3) employs a visual-language model (VLM) agent to execute these instructions in real environments, while a VLM-based evaluator verifies trajectory correctness. The synthesized trajectories encompass multiple modalities, including text-based HTML observations with function-calling API actions, and vision-based screenshot observations with pixel-level actions. This multimodal data, enriched with chain-of-thought reasoning, enables agents to achieve state-of-the-art performance on both textual web browsing benchmarks (e.g., WebArena) and visual web grounding and browsing benchmarks (e.g., ScreenSpot Web and Multimodal Mind2Web). Furthermore, our fully automated approach significantly reduces data collection costs, achieving a cost of just $0.55 per high-quality trajectory without human annotators. Our work demonstrates that guided replay using web tutorials is a practical and scalable strategy for training advanced GUI agents, paving the way for more capable and autonomous digital assistants.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-12-12T18:59:27Z</published>
+    <arxiv:comment>ICLR2025 Spotlight https://agenttrek.github.io</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Yiheng Xu</name>
+    </author>
+    <author>
+      <name>Dunjie Lu</name>
+    </author>
+    <author>
+      <name>Zhennan Shen</name>
+    </author>
+    <author>
+      <name>Junli Wang</name>
+    </author>
+    <author>
+      <name>Zekun Wang</name>
+    </author>
+    <author>
+      <name>Yuchen Mao</name>
+    </author>
+    <author>
+      <name>Caiming Xiong</name>
+    </author>
+    <author>
+      <name>Tao Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2410.02907v2</id>
+    <title>NNetNav: Unsupervised Learning of Browser Agents Through Environment Interaction in the Wild</title>
+    <updated>2025-02-05T18:56:51Z</updated>
+    <link href="https://arxiv.org/abs/2410.02907v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2410.02907v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce NNetNav, a method for unsupervised interaction with websites that generates synthetic demonstrations for training browser agents. Given any website, NNetNav produces these demonstrations by retroactively labeling action sequences from an exploration policy. Most work on training browser agents has relied on expensive human supervision, and the limited prior work on such interaction-based techniques has failed to provide effective search through the exponentially large space of exploration. In contrast, NNetNav exploits the hierarchical structure of language instructions to make this search more tractable: Complex instructions are typically decomposable into simpler sub-tasks, allowing NNetNav to automatically prune interaction episodes when an intermediate trajectory cannot be annotated with a meaningful sub-task. \texttt{LLama-3.1-8b} finetuned on 10k NNetNav self-generated demonstrations obtains over 16\% success rate on WebArena, and 35\% on WebVoyager, an improvement of 15pts and 31pts respectively over zero-shot \texttt{LLama-3.1-8b}, outperforming zero-shot GPT-4 and reaching the state-of-the-art among unsupervised methods, for both benchmarks.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-10-03T18:56:51Z</published>
+    <arxiv:comment>Code, Data and Models available at https://www.nnetnav.dev</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Shikhar Murty</name>
+    </author>
+    <author>
+      <name>Hao Zhu</name>
+    </author>
+    <author>
+      <name>Dzmitry Bahdanau</name>
+    </author>
+    <author>
+      <name>Christopher D. Manning</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.15637v2</id>
+    <title>Synatra: Turning Indirect Knowledge into Direct Demonstrations for Digital Agents at Scale</title>
+    <updated>2024-11-27T16:34:52Z</updated>
+    <link href="https://arxiv.org/abs/2409.15637v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.15637v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>LLMs can now act as autonomous agents that interact with digital environments and complete specific objectives (e.g., arranging an online meeting). However, accuracy is still far from satisfactory, partly due to a lack of large-scale, direct demonstrations for digital tasks. Obtaining supervised data from humans is costly, and automatic data collection through exploration or reinforcement learning relies on complex environmental and content setup, resulting in datasets that lack comprehensive coverage of various scenarios. On the other hand, there is abundant knowledge that may indirectly assist task completion, such as online tutorials that were created for human consumption. In this work, we present Synatra, an approach that effectively transforms this indirect knowledge into direct supervision at scale. We define different types of indirect knowledge, and carefully study the available sources to obtain it, methods to encode the structure of direct demonstrations, and finally methods to transform indirect knowledge into direct demonstrations. We use 100k such synthetically-created demonstrations to finetune a 7B CodeLlama, and demonstrate that the resulting agent surpasses all comparably sized models on three web-based task benchmarks Mind2Web, MiniWoB++ and WebArena, as well as surpassing GPT-3.5 on WebArena and Mind2Web. In addition, while synthetic demonstrations prove to be only 3% the cost of human demonstrations (at $0.031 each), we show that the synthetic demonstrations can be more effective than an identical number of human demonstrations collected from limited domains.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-24T00:51:45Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Tianyue Ou</name>
+    </author>
+    <author>
+      <name>Frank F. Xu</name>
+    </author>
+    <author>
+      <name>Aman Madaan</name>
+    </author>
+    <author>
+      <name>Jiarui Liu</name>
+    </author>
+    <author>
+      <name>Robert Lo</name>
+    </author>
+    <author>
+      <name>Abishek Sridhar</name>
+    </author>
+    <author>
+      <name>Sudipta Sengupta</name>
+    </author>
+    <author>
+      <name>Dan Roth</name>
+    </author>
+    <author>
+      <name>Graham Neubig</name>
+    </author>
+    <author>
+      <name>Shuyan Zhou</name>
+    </author>
+  </entry>
+</feed>

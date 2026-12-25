@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "actual": {
+        "name": "Ada",
+        "tags": [
+          "agent",
+          "eval"
+        ]
+      },
+      "expected": {
+        "name": "Ada",
+        "tags": [
+          "agent",
+          "eval"
+        ]
+      },
+      "kind": "json_equal",
+      "passed": true,
+      "path": "result.json"
+    }
+  ],
+  "evidence": {
+    "attempt_manifest_sha256": "7748c563276738f5204cf206f95f313d4de391dbb3affd8fffaf8fb0153fb3d8",
+    "exit_code": 0,
+    "stop_reason": "success",
+    "task_spec_sha256": "5db4db0a82270c41e2e1231510c742fd415ae2df4f4088870b32f79094c791c7"
+  },
+  "failure_code": null,
+  "failure_codes": [],
+  "score": 1.0,
+  "scorer_version": "code-scorer-0.1.0",
+  "status": "pass",
+  "task_id": "T01-json-normalize"
+}

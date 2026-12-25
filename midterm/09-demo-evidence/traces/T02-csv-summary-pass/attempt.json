@@ -1,0 +1,9 @@
+{
+  "artifacts_dir": "artifacts",
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "wrote summary.json",
+  "stop_reason": "success",
+  "task_id": "T02-csv-summary",
+  "timed_out": false
+}

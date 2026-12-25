@@ -1,0 +1,650 @@
+<!DOCTYPE html><html lang="en" data-theme-storage-key="pi:theme"><head><title>Command Line · Documentation · Pi</title><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><script>(() => {
+  const root = document.documentElement;
+  const storageKey = "pi:theme";
+  const colorSchemeMediaQuery = window.matchMedia("(prefers-color-scheme: dark)");
+  const storedMode = localStorage.getItem(storageKey);
+  const mode = storedMode === "light" || storedMode === "dark" ? storedMode : "system";
+  const theme = mode === "system" ? (colorSchemeMediaQuery.matches ? "dark" : "light") : mode;
+
+  root.dataset.theme = theme;
+  root.dataset.themeMode = mode;
+  root.style.colorScheme = theme;
+})();</script><link rel="preload" href="/fonts/PlantinNowVariable-Upright.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="preload" href="/fonts/PlantinNowVariable-Italic.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="preload" href="/fonts/DepartureMono-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"/><link rel="stylesheet" type="text/css" href="/style.css?v=c4cd954d-1dab-4e41-baa6-881946117448"/><link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg?v=c4cd954d-1dab-4e41-baa6-881946117448"/><link rel="alternate" type="application/rss+xml" title="Pi Changelog" href="/changelog.xml"/><meta name="description" content="A terminal-based coding agent"/><meta property="og:title" content="Pi Coding Agent"/><meta property="og:type" content="website"/><meta property="og:description" content="A terminal-based coding agent"/><meta property="og:url" content="https://pi.dev"/><meta property="og:image" content="https://pi.dev/social.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image:alt" content="There are many agent harnesses, but this one is yours."/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:image" content="https://pi.dev/social.png"/><meta name="twitter:image:alt" content="There are many agent harnesses, but this one is yours."/><meta property="twitter:domain" content="pi.dev"/><meta property="twitter:url" content="https://pi.dev"/><meta name="twitter:title" content="Pi Coding Agent"/><meta name="twitter:description" content="A terminal-based coding agent"/><script>window.__sa=window.__sa||function(){(__sa._=__sa._||[]).push(arguments)}</script><script src="/assets/pi-dev.js?v=c4cd954d-1dab-4e41-baa6-881946117448"></script><noscript><style>
+            [data-theme-toggle] {
+              display: none;
+            }
+            @media (max-width: 1023px) {
+              #stickyNav #sticky-nav-inner-js,
+              #stickyNav .nav-sheet-backdrop,
+              #stickyNav .nav-sheet {
+                display: none;
+              }
+              #stickyNav .sticky-nav-noscript-shell {
+                display: flex;
+              }
+            }
+          </style></noscript><script src="/assets/sa.js?v=c4cd954d-1dab-4e41-baa6-881946117448" data-auto="false"></script><script src="/assets/logo-context-menu.js?v=c4cd954d-1dab-4e41-baa6-881946117448" defer=""></script><script src="/assets/nav-sheet.js?v=c4cd954d-1dab-4e41-baa6-881946117448" defer=""></script><script src="/assets/theme-toggle.js?v=c4cd954d-1dab-4e41-baa6-881946117448" defer=""></script></head><body><div class="site-header"><aside class="site-announcement" aria-label="Announcement"><p>People of Pi: We&#39;ve shipped <a href="https://earendil.com/posts/pi-1-0/">Pi 1.0</a> with <a href="https://earendil.com/posts/pi-durable/">Pi Durable</a>. Go make them yours.</p></aside><nav class="sticky-nav" id="stickyNav" data-nav-root="true" data-nav-open="false"><div class="sticky-nav-inner" id="sticky-nav-inner-js"><a href="/" class="sticky-nav-logo" aria-label="Pi home" data-logo-context-trigger="true"><svg class="pi-logo-mark" viewBox="0 0 800 800" aria-hidden="true" focusable="false"><path fill="#F09082" d="M165.29 165.29H517.36V400H400V282.65H165.29Z"></path><path fill="#4D9ABF" d="M165.29 282.65H282.65V400H400V517.36H282.65V634.72H165.29Z"></path><path fill="#F1BE58" d="M517.36 400H634.72V634.72H517.36Z"></path></svg></a><div class="logo-context-menu" data-logo-context-menu="true" hidden=""><button type="button" class="logo-context-menu-item" data-logo-context-copy-svg="true">Copy SVG</button><a class="logo-context-menu-item" href="/logo-auto.svg" download="pi-logo.svg" data-logo-context-download="true">Download SVG</a><a class="logo-context-menu-item" href="/press-kit">Press Kit</a></div><div class="sticky-nav-page-links" aria-label="Primary navigation"><a href="/docs/latest" class="sticky-nav-page-link is-active" aria-current="page">Documentation</a><a href="/changelog" class="sticky-nav-page-link">Changelog</a><a href="/models" class="sticky-nav-page-link">Models</a><a href="/packages" class="sticky-nav-page-link">Packages</a><a href="https://radius.earendil.com/" target="_blank" rel="noopener" class="sticky-nav-page-link">Radius</a></div><a href="https://earendil.com" class="sticky-nav-earendil" title="Earendil Inc. website" aria-label="Earendil Inc. website" target="_blank" rel="noopener"><svg class="sticky-nav-earendil-emblem" viewBox="121.24 22.62 81.65 149.38" aria-hidden="true" focusable="false"><path fill="currentColor" d="M202.89 123.89c.4 29.74-40.27 26.97-40.8 48.11h-.05c-.52-21.14-41.19-18.38-40.8-48.11 27.99 0 40.09-46.29 40.82-101.27.74 54.98 12.83 101.27 40.82 101.27h0Z"></path></svg></a><button type="button" class="sticky-nav-toggle burger-trigger" aria-controls="navSheet" aria-label="Open menu" aria-expanded="false" data-open="false" data-nav-toggle="true"><span class="bt-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="bt-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="bt-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></span></button></div><noscript><div class="sticky-nav-noscript-shell"><a href="/" class="sticky-nav-logo sticky-nav-noscript-logo" aria-label="Pi home"><svg class="pi-logo-mark" viewBox="0 0 800 800" aria-hidden="true" focusable="false"><path fill="#F09082" d="M165.29 165.29H517.36V400H400V282.65H165.29Z"></path><path fill="#4D9ABF" d="M165.29 282.65H282.65V400H400V517.36H282.65V634.72H165.29Z"></path><path fill="#F1BE58" d="M517.36 400H634.72V634.72H517.36Z"></path></svg></a><details class="sticky-nav-noscript"><summary class="sticky-nav-noscript-summary"><span class="visually-hidden">Menu</span><span class="sticky-nav-noscript-trigger burger-trigger" aria-hidden="true"><span class="bt-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="bt-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="bt-bar" aria-hidden="true"><span></span><span></span><span></span><span></span></span></span></summary><div class="sticky-nav-noscript-panel"><div class="nav-sheet-inner"><div class="nav-sheet-links"><a href="/docs/latest" class="nav-sheet-link is-active" aria-current="page"><span>Documentation</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="/changelog" class="nav-sheet-link"><span>Changelog</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="/models" class="nav-sheet-link"><span>Models</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="/packages" class="nav-sheet-link"><span>Packages</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="https://radius.earendil.com/" target="_blank" rel="noopener" class="nav-sheet-link"><span>Radius</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a></div><div class="nav-sheet-separator" aria-hidden="true"></div><div class="nav-sheet-meta"><div class="nav-sheet-socials"><a href="https://github.com/earendil-works/pi/tree/main/packages/coding-agent" class="nav-sheet-social" aria-label="GitHub"><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></span><span>GitHub</span></a><a href="https://www.npmjs.com/package/@earendil-works/pi-coding-agent" class="nav-sheet-social" aria-label="npm"><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M0 0v24h24v-24h-24zm19.2 19.2h-2.4v-9.6h-4.8v9.6h-7.2v-14.4h14.4v14.4z"></path></svg></span><span>npm</span></a><a href="https://discord.com/invite/3cU7Bz4UPx" class="nav-sheet-social" aria-label="Discord"><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg></span><span>Discord</span></a><a href="https://x.com/pidotdev" class="nav-sheet-social" aria-label="X"><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"></path></svg></span><span>X</span></a></div><div class="nav-sheet-separator" aria-hidden="true"></div><div class="nav-sheet-footer"><a href="https://earendil.com" class="nav-sheet-footer-link" title="Earendil Inc. website" aria-label="Earendil Inc. website" target="_blank" rel="noopener"><span class="nav-sheet-footer-mark" aria-hidden="true"><svg class="nav-sheet-earendil-emblem" viewBox="121.24 22.62 81.65 149.38" aria-hidden="true" focusable="false"><path fill="currentColor" d="M202.89 123.89c.4 29.74-40.27 26.97-40.8 48.11h-.05c-.52-21.14-41.19-18.38-40.8-48.11 27.99 0 40.09-46.29 40.82-101.27.74 54.98 12.83 101.27 40.82 101.27h0Z"></path></svg></span><span class="nav-sheet-footer-copy sticky-nav-page-link">Earendil Inc.</span></a></div></div></div></div></details></div></noscript><div class="nav-sheet-backdrop" data-nav-backdrop="true" aria-hidden="true"></div><aside class="nav-sheet" id="navSheet" data-nav-sheet="true" data-open="false" aria-hidden="true" aria-label="Navigation menu" inert=""><div class="nav-sheet-inner"><div class="nav-sheet-links"><a href="/docs/latest" class="nav-sheet-link is-active" aria-current="page" data-nav-sheet-close=""><span>Documentation</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="/changelog" class="nav-sheet-link" data-nav-sheet-close=""><span>Changelog</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="/models" class="nav-sheet-link" data-nav-sheet-close=""><span>Models</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="/packages" class="nav-sheet-link" data-nav-sheet-close=""><span>Packages</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a><a href="https://radius.earendil.com/" target="_blank" rel="noopener" class="nav-sheet-link" data-nav-sheet-close=""><span>Radius</span><span class="nav-sheet-arrow" aria-hidden="true">→</span></a></div><div class="nav-sheet-separator" aria-hidden="true"></div><div class="nav-sheet-meta"><div class="nav-sheet-socials"><a href="https://github.com/earendil-works/pi/tree/main/packages/coding-agent" class="nav-sheet-social" aria-label="GitHub" data-nav-sheet-close=""><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></span><span>GitHub</span></a><a href="https://www.npmjs.com/package/@earendil-works/pi-coding-agent" class="nav-sheet-social" aria-label="npm" data-nav-sheet-close=""><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M0 0v24h24v-24h-24zm19.2 19.2h-2.4v-9.6h-4.8v9.6h-7.2v-14.4h14.4v14.4z"></path></svg></span><span>npm</span></a><a href="https://discord.com/invite/3cU7Bz4UPx" class="nav-sheet-social" aria-label="Discord" data-nav-sheet-close=""><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg></span><span>Discord</span></a><a href="https://x.com/pidotdev" class="nav-sheet-social" aria-label="X" data-nav-sheet-close=""><span class="nav-sheet-social-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"></path></svg></span><span>X</span></a></div><div class="nav-sheet-separator" aria-hidden="true"></div><div class="nav-sheet-footer"><a href="https://earendil.com" class="nav-sheet-footer-link" title="Earendil Inc. website" aria-label="Earendil Inc. website" target="_blank" rel="noopener" data-nav-sheet-close=""><span class="nav-sheet-footer-mark" aria-hidden="true"><svg class="nav-sheet-earendil-emblem" viewBox="121.24 22.62 81.65 149.38" aria-hidden="true" focusable="false"><path fill="currentColor" d="M202.89 123.89c.4 29.74-40.27 26.97-40.8 48.11h-.05c-.52-21.14-41.19-18.38-40.8-48.11 27.99 0 40.09-46.29 40.82-101.27.74 54.98 12.83 101.27 40.82 101.27h0Z"></path></svg></span><span class="nav-sheet-footer-copy sticky-nav-page-link">Earendil Inc.</span></a></div></div></div></aside></nav></div><div class="site-tilt-layer"><main class="content-shell docs-page"><section class="docs-layout"><div class="docs-mobile-tools"><details class="surface-panel docs-mobile-disclosure docs-mobile-navigation"><summary>Navigation</summary><div class="docs-mobile-disclosure-body docs-mobile-navigation-body"><div class="docs-mobile-nav-section"><p class="docs-mobile-nav-heading">On this page</p><nav class="docs-toc-links" aria-label="On this page"><a class="docs-toc-link docs-toc-link-depth-2" href="#invocation-and-output">Invocation and output</a><a class="docs-toc-link docs-toc-link-depth-2" href="#models">Models</a><a class="docs-toc-link docs-toc-link-depth-2" href="#sessions">Sessions</a><a class="docs-toc-link docs-toc-link-depth-2" href="#tools">Tools</a><a class="docs-toc-link docs-toc-link-depth-3" href="#enable-codemode">Enable codemode</a><a class="docs-toc-link docs-toc-link-depth-3" href="#how-codemode-works">How codemode works</a><a class="docs-toc-link docs-toc-link-depth-3" href="#tool-search">Tool search</a><a class="docs-toc-link docs-toc-link-depth-2" href="#resources">Resources</a><a class="docs-toc-link docs-toc-link-depth-2" href="#prompts-and-process">Prompts and process</a><a class="docs-toc-link docs-toc-link-depth-2" href="#package-commands">Package commands</a><a class="docs-toc-link docs-toc-link-depth-3" href="#common-tasks">Common tasks</a><a class="docs-toc-link docs-toc-link-depth-3" href="#update-pi-or-packages">Update Pi or packages</a><a class="docs-toc-link docs-toc-link-depth-3" href="#aliases-and-command-options">Aliases and command options</a><a class="docs-toc-link docs-toc-link-depth-2" href="#credential-commands">Credential commands</a><a class="docs-toc-link docs-toc-link-depth-2" href="#mcp-commands">MCP commands</a></nav></div><details class="docs-mobile-docs-disclosure"><summary>Documentation</summary><div class="docs-mobile-docs-disclosure-body"><nav class="docs-nav-groups" aria-label="Documentation navigation"><section class="docs-nav-group"><h2>Get Started</h2><div class="docs-nav-links"><a class="docs-nav-link" href="/docs/latest">Overview</a><a class="docs-nav-link" href="/docs/latest/quickstart">Quickstart</a><a class="docs-nav-link" href="/docs/latest/how-pi-works">How Pi Works</a></div></section><section class="docs-nav-group"><h2>Guides</h2><div class="docs-nav-links"><h3 class="docs-nav-section-title">Run Pi</h3><a class="docs-nav-link" href="/docs/latest/usage">Use Pi in the Terminal</a><a class="docs-nav-link" href="/docs/latest/models">Choose a Model</a><a class="docs-nav-link" href="/docs/latest/sessions">Manage Sessions and Context</a><a class="docs-nav-link" href="/docs/latest/security">Run Pi Safely</a><a class="docs-nav-link" href="/docs/latest/containerization">Isolate Pi</a><a class="docs-nav-link" href="/docs/latest/llama-cpp">Run Local Models</a><a class="docs-nav-link" href="/docs/latest/nvidia-rtx-llama-cpp">Run Local Models on NVIDIA RTX</a><a class="docs-nav-link" href="/docs/latest/terminal-setup">Configure Your Terminal</a><a class="docs-nav-link" href="/docs/latest/shell-aliases">Configure Shell Commands</a><a class="docs-nav-link" href="/docs/latest/tmux">Run Pi in tmux</a><a class="docs-nav-link" href="/docs/latest/windows">Run Pi on Windows</a><a class="docs-nav-link" href="/docs/latest/termux">Run Pi on Android</a><h3 class="docs-nav-section-title">Customize Pi</h3><a class="docs-nav-link" href="/docs/latest/configuration">Configure Pi</a><a class="docs-nav-link" href="/docs/latest/prompt-templates">Create Prompt Templates</a><a class="docs-nav-link" href="/docs/latest/skills">Add Skills</a><a class="docs-nav-link" href="/docs/latest/themes">Create Themes</a><a class="docs-nav-link" href="/docs/latest/packages">Use Pi Packages</a><a class="docs-nav-link" href="/docs/latest/mcp">Connect MCP Servers</a><h3 class="docs-nav-section-title">Build on Pi</h3><a class="docs-nav-link" href="/docs/latest/extensions">Build Extensions</a><a class="docs-nav-link" href="/docs/latest/custom-provider">Add Custom Providers</a><a class="docs-nav-link" href="/docs/latest/virtual-models">Route with Virtual Models</a><a class="docs-nav-link" href="/docs/latest/tui">Build Terminal UI Components</a><a class="docs-nav-link" href="/docs/latest/cli-integration">Integrate with the CLI</a><a class="docs-nav-link" href="/docs/latest/sdk">Use the SDK</a></div></section><section class="docs-nav-group"><h2>Reference</h2><div class="docs-nav-links"><a class="docs-nav-link is-active" href="/docs/latest/cli">CLI</a><a class="docs-nav-link" href="/docs/latest/codemode">Codemode</a><a class="docs-nav-link" href="/docs/latest/slash-commands">Slash Commands</a><a class="docs-nav-link" href="/docs/latest/settings">Settings</a><a class="docs-nav-link" href="/docs/latest/models-configuration">Models Configuration</a><a class="docs-nav-link" href="/docs/latest/environment-variables">Environment Variables</a><a class="docs-nav-link" href="/docs/latest/keybindings">Keybindings</a><a class="docs-nav-link" href="/docs/latest/providers">Providers</a><a class="docs-nav-link" href="/docs/latest/session-format">Session File Format</a><a class="docs-nav-link" href="/docs/latest/compaction">Compaction and Branch Summaries</a><a class="docs-nav-link" href="/docs/latest/json">JSON Event Stream</a><a class="docs-nav-link" href="/docs/latest/rpc">RPC Protocol</a><a class="docs-nav-link" href="/docs/latest/rpc-commands">RPC Commands</a><a class="docs-nav-link" href="/docs/latest/rpc-extension-ui">RPC Extension UI</a><a class="docs-nav-link" href="/docs/latest/message-types">Message Types</a></div></section><div class="docs-nav-utility"><a class="docs-nav-link" href="/changelog">Changelog</a></div></nav></div></details></div></details></div><section class="docs-search" aria-label="Search documentation" data-docs-search="true" data-docs-search-index-url="/docs/latest/search-index.json" data-docs-search-minisearch-src="/assets/vendor/minisearch.js?v=c4cd954d-1dab-4e41-baa6-881946117448" data-state="idle"><form class="docs-search-form" action="/docs/latest" role="search" data-docs-search-form="true"><label class="visually-hidden" for="docs-search-input-latest">Search documentation</label><div class="docs-search-field"><span class="docs-search-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M22 22h-2v-2h2v2Zm-2-2h-2v-2h2v2Zm-6-2H6v-2h8v2Zm4 0h-2v-2h2v2ZM6 16H4v-2h2v2Zm10 0h-2v-2h2v2ZM4 14H2V6h2v8Zm14 0h-2V6h2v8ZM6 6H4V4h2v2Zm10 0h-2V4h2v2Zm-2-2H6V2h8v2Z"></path></svg></span><input id="docs-search-input-latest" class="text-control docs-search-input" type="search" name="q" placeholder="Search documentation…" autocomplete="off" autocapitalize="none" spellcheck="false" aria-controls="docs-search-results-latest" data-docs-search-input="true"/><kbd class="docs-search-shortcut" aria-hidden="true" data-docs-search-shortcut="true">⌘ K</kbd><button class="docs-search-clear" type="button" aria-label="Clear search" data-docs-search-clear="true" hidden=""><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M5 5h2v2H5zm2 2h2v2H7zm2 2h2v2H9zm2 2h2v2h-2zm2-2h2v2h-2zm2-2h2v2h-2zm2-2h2v2h-2zM9 13h2v2H9zm-2 2h2v2H7zm-2 2h2v2H5zm8-4h2v2h-2zm2 2h2v2h-2zm2 2h2v2h-2z"></path></svg></button></div></form><div class="docs-search-panel" data-docs-search-panel="true" hidden=""><p id="docs-search-message-latest" class="docs-search-message" data-docs-search-message="true" aria-live="polite"></p><div id="docs-search-results-latest" class="docs-search-results" data-docs-search-results="true"></div></div><template data-docs-search-result-template="true"><li class="docs-search-result" hidden=""><a class="docs-search-result-link" href="#"><span class="docs-search-result-meta"></span><strong class="docs-search-result-title"></strong><span class="docs-search-result-excerpt"></span></a></li></template></section><aside class="docs-nav-rail"><section class="surface-panel content-card docs-side-card docs-nav-card"><header class="content-card-header"><h2 class="content-card-title"><span class="docs-brand-mark"><span>Documentation</span></span></h2></header><div class="content-card-body"><nav class="docs-nav-groups" aria-label="Documentation navigation"><section class="docs-nav-group"><h2>Get Started</h2><div class="docs-nav-links"><a class="docs-nav-link" href="/docs/latest">Overview</a><a class="docs-nav-link" href="/docs/latest/quickstart">Quickstart</a><a class="docs-nav-link" href="/docs/latest/how-pi-works">How Pi Works</a></div></section><section class="docs-nav-group"><h2>Guides</h2><div class="docs-nav-links"><h3 class="docs-nav-section-title">Run Pi</h3><a class="docs-nav-link" href="/docs/latest/usage">Use Pi in the Terminal</a><a class="docs-nav-link" href="/docs/latest/models">Choose a Model</a><a class="docs-nav-link" href="/docs/latest/sessions">Manage Sessions and Context</a><a class="docs-nav-link" href="/docs/latest/security">Run Pi Safely</a><a class="docs-nav-link" href="/docs/latest/containerization">Isolate Pi</a><a class="docs-nav-link" href="/docs/latest/llama-cpp">Run Local Models</a><a class="docs-nav-link" href="/docs/latest/nvidia-rtx-llama-cpp">Run Local Models on NVIDIA RTX</a><a class="docs-nav-link" href="/docs/latest/terminal-setup">Configure Your Terminal</a><a class="docs-nav-link" href="/docs/latest/shell-aliases">Configure Shell Commands</a><a class="docs-nav-link" href="/docs/latest/tmux">Run Pi in tmux</a><a class="docs-nav-link" href="/docs/latest/windows">Run Pi on Windows</a><a class="docs-nav-link" href="/docs/latest/termux">Run Pi on Android</a><h3 class="docs-nav-section-title">Customize Pi</h3><a class="docs-nav-link" href="/docs/latest/configuration">Configure Pi</a><a class="docs-nav-link" href="/docs/latest/prompt-templates">Create Prompt Templates</a><a class="docs-nav-link" href="/docs/latest/skills">Add Skills</a><a class="docs-nav-link" href="/docs/latest/themes">Create Themes</a><a class="docs-nav-link" href="/docs/latest/packages">Use Pi Packages</a><a class="docs-nav-link" href="/docs/latest/mcp">Connect MCP Servers</a><h3 class="docs-nav-section-title">Build on Pi</h3><a class="docs-nav-link" href="/docs/latest/extensions">Build Extensions</a><a class="docs-nav-link" href="/docs/latest/custom-provider">Add Custom Providers</a><a class="docs-nav-link" href="/docs/latest/virtual-models">Route with Virtual Models</a><a class="docs-nav-link" href="/docs/latest/tui">Build Terminal UI Components</a><a class="docs-nav-link" href="/docs/latest/cli-integration">Integrate with the CLI</a><a class="docs-nav-link" href="/docs/latest/sdk">Use the SDK</a></div></section><section class="docs-nav-group"><h2>Reference</h2><div class="docs-nav-links"><a class="docs-nav-link is-active" href="/docs/latest/cli">CLI</a><a class="docs-nav-link" href="/docs/latest/codemode">Codemode</a><a class="docs-nav-link" href="/docs/latest/slash-commands">Slash Commands</a><a class="docs-nav-link" href="/docs/latest/settings">Settings</a><a class="docs-nav-link" href="/docs/latest/models-configuration">Models Configuration</a><a class="docs-nav-link" href="/docs/latest/environment-variables">Environment Variables</a><a class="docs-nav-link" href="/docs/latest/keybindings">Keybindings</a><a class="docs-nav-link" href="/docs/latest/providers">Providers</a><a class="docs-nav-link" href="/docs/latest/session-format">Session File Format</a><a class="docs-nav-link" href="/docs/latest/compaction">Compaction and Branch Summaries</a><a class="docs-nav-link" href="/docs/latest/json">JSON Event Stream</a><a class="docs-nav-link" href="/docs/latest/rpc">RPC Protocol</a><a class="docs-nav-link" href="/docs/latest/rpc-commands">RPC Commands</a><a class="docs-nav-link" href="/docs/latest/rpc-extension-ui">RPC Extension UI</a><a class="docs-nav-link" href="/docs/latest/message-types">Message Types</a></div></section><div class="docs-nav-utility"><a class="docs-nav-link" href="/changelog">Changelog</a></div></nav></div></section></aside><aside class="docs-toc-rail"><section class="surface-panel content-card docs-side-card docs-toc-card"><header class="content-card-header"><h2 class="content-card-title">On this page</h2></header><div class="content-card-body"><nav class="docs-toc-links" aria-label="On this page"><a class="docs-toc-link docs-toc-link-depth-2" href="#invocation-and-output">Invocation and output</a><a class="docs-toc-link docs-toc-link-depth-2" href="#models">Models</a><a class="docs-toc-link docs-toc-link-depth-2" href="#sessions">Sessions</a><a class="docs-toc-link docs-toc-link-depth-2" href="#tools">Tools</a><a class="docs-toc-link docs-toc-link-depth-3" href="#enable-codemode">Enable codemode</a><a class="docs-toc-link docs-toc-link-depth-3" href="#how-codemode-works">How codemode works</a><a class="docs-toc-link docs-toc-link-depth-3" href="#tool-search">Tool search</a><a class="docs-toc-link docs-toc-link-depth-2" href="#resources">Resources</a><a class="docs-toc-link docs-toc-link-depth-2" href="#prompts-and-process">Prompts and process</a><a class="docs-toc-link docs-toc-link-depth-2" href="#package-commands">Package commands</a><a class="docs-toc-link docs-toc-link-depth-3" href="#common-tasks">Common tasks</a><a class="docs-toc-link docs-toc-link-depth-3" href="#update-pi-or-packages">Update Pi or packages</a><a class="docs-toc-link docs-toc-link-depth-3" href="#aliases-and-command-options">Aliases and command options</a><a class="docs-toc-link docs-toc-link-depth-2" href="#credential-commands">Credential commands</a><a class="docs-toc-link docs-toc-link-depth-2" href="#mcp-commands">MCP commands</a></nav></div></section></aside><div class="docs-main-column"><div class="docs-toc-inline"><details class="surface-panel docs-toc-summary"><summary>On this page</summary><div class="docs-toc-summary-body"><nav class="docs-toc-links" aria-label="On this page"><a class="docs-toc-link docs-toc-link-depth-2" href="#invocation-and-output">Invocation and output</a><a class="docs-toc-link docs-toc-link-depth-2" href="#models">Models</a><a class="docs-toc-link docs-toc-link-depth-2" href="#sessions">Sessions</a><a class="docs-toc-link docs-toc-link-depth-2" href="#tools">Tools</a><a class="docs-toc-link docs-toc-link-depth-3" href="#enable-codemode">Enable codemode</a><a class="docs-toc-link docs-toc-link-depth-3" href="#how-codemode-works">How codemode works</a><a class="docs-toc-link docs-toc-link-depth-3" href="#tool-search">Tool search</a><a class="docs-toc-link docs-toc-link-depth-2" href="#resources">Resources</a><a class="docs-toc-link docs-toc-link-depth-2" href="#prompts-and-process">Prompts and process</a><a class="docs-toc-link docs-toc-link-depth-2" href="#package-commands">Package commands</a><a class="docs-toc-link docs-toc-link-depth-3" href="#common-tasks">Common tasks</a><a class="docs-toc-link docs-toc-link-depth-3" href="#update-pi-or-packages">Update Pi or packages</a><a class="docs-toc-link docs-toc-link-depth-3" href="#aliases-and-command-options">Aliases and command options</a><a class="docs-toc-link docs-toc-link-depth-2" href="#credential-commands">Credential commands</a><a class="docs-toc-link docs-toc-link-depth-2" href="#mcp-commands">MCP commands</a></nav></div></details></div><section class="surface-panel content-card docs-article-card"><div class="content-card-body"><header class="docs-article-header"><div class="docs-article-title-row"><h1 class="docs-page-title">Command Line</h1><div class="docs-article-meta"><span class="docs-article-version">Latest</span><span class="docs-article-meta-separator" aria-hidden="true">·</span><a class="docs-article-action" href="https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/cli.md" aria-label="View source on GitHub"><span class="docs-article-action-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></span></a><span class="docs-article-meta-separator" aria-hidden="true">·</span><a class="docs-article-action" href="https://github.com/earendil-works/pi/edit/main/packages/coding-agent/docs/cli.md" aria-label="Edit this page on GitHub"><span class="docs-article-action-icon docs-article-action-icon-edit"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path fill-rule="evenodd" d="M11 1h2v1h1v1h1v3h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v1H1v-5h1V9h1V8h1V7h1V6h1V5h1V4h1V3h1V2h2zm1 2h-1v1h-1v1H9v1H8v1H7v1H6v1H5v1H4v1H3v2h2v-1h1v-1h1v-1h1V9h1V8h1V7h1V6h1V5h1V4h-1z"></path></svg></span></a></div></div></header><div class="rich-text docs-prose"><p><a id="cli-and-modes-reference"></a></p>
+<p>This page documents Pi&#39;s built-in command-line commands and options. Run <code>pi --help</code> or append <code>--help</code> to a command for the exact interface in your installed version. The top-level help also includes options registered by loaded extensions.</p>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-1" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-1"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [options] [--] [@files...] [messages...]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> &#x3C;</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">sourc</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">e</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">></span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [options]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> remove</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> &#x3C;</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">sourc</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">e</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">></span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [options]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> uninstall</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> &#x3C;</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">sourc</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">e</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">></span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [options]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> update</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [target] [options]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> list</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> config</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [options]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> auth</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> &#x3C;</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">check</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">|</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">print-api-key</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">|</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">print-bearer-token</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">> [options]</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> mcp</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> &#x3C;</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">list</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">|</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">login</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">|</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">logout</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583">></span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8"> [options]</span></span></code></pre>
+    </div><p><a id="modes"></a></p>
+<div class="markdown-heading depth-2">
+        <h2 id="invocation-and-output" tabindex="-1">
+          Invocation and output
+        </h2>
+        <a href="#invocation-and-output" class="heading-anchor" aria-label="Permalink: Invocation and output" data-copy data-copy-text="https://pi.dev/docs/latest/cli#invocation-and-output">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-2" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-2"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --print</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "Summarize this repository"</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">git</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> diff</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> |</span><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0"> pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --print</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "Review this change"</span></span>
+<span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --mode</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> json</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "Inspect this repository"</span><span style="--shiki-light:#D73A49;--shiki-dark:#F97583"> ></span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> events.jsonl</span></span></code></pre>
+    </div><p>With terminal stdin and stdout, Pi opens the terminal UI unless <code>--print</code>, <code>--mode json</code>, or <code>--mode rpc</code> selects another interface. When either stream is redirected and neither JSON nor RPC mode is selected, Pi uses print mode. See <a href="/docs/latest/cli-integration">CLI Integration</a> for choosing between interactive, print, JSON, RPC, and SDK integration.</p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>message</code></td>
+<td>Provide an initial prompt</td>
+</tr>
+<tr>
+<td><code>@path</code></td>
+<td>Include a text file or image in the first prompt</td>
+</tr>
+<tr>
+<td>Piped stdin</td>
+<td>Prepend its contents to the first prompt</td>
+</tr>
+<tr>
+<td><code>--</code></td>
+<td>Stop option parsing so a prompt can begin with <code>-</code></td>
+</tr>
+</tbody></table>
+<p>Pi resolves <code>@path</code> from the current working directory. The working directory also controls project configuration, resource discovery, and session grouping.</p>
+<p><code>--print</code> controls whether Pi runs once and exits. <code>--mode</code> selects the output interface. <code>--mode text</code> does not force one-shot execution when stdin and stdout are terminals; use <code>--print</code> for that behavior.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Behavior</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>-p</code>, <code>--print</code></td>
+<td>Run the supplied prompts, write the final assistant text to stdout, then exit</td>
+</tr>
+<tr>
+<td><code>--mode text</code></td>
+<td>Select text output; still open the terminal UI when stdin and stdout are terminals</td>
+</tr>
+<tr>
+<td><code>--mode json</code></td>
+<td>Run the supplied prompts, write JSONL events to stdout, then exit</td>
+</tr>
+<tr>
+<td><code>--mode rpc</code></td>
+<td>Read JSONL commands from stdin and write responses and events to stdout until shutdown</td>
+</tr>
+<tr>
+<td><code>--export &lt;input&gt; [output]</code></td>
+<td>Export a session file to HTML and exit; derive the destination when <code>output</code> is omitted</td>
+</tr>
+</tbody></table>
+<p>RPC mode rejects <code>@file</code> arguments. JSON and RPC modes reserve stdout for protocol records. See <a href="/docs/latest/json">JSON Event Stream</a> and <a href="/docs/latest/rpc">RPC Protocol</a>.</p>
+<p><a id="model-options"></a></p>
+<div class="markdown-heading depth-2">
+        <h2 id="models" tabindex="-1">
+          Models
+        </h2>
+        <a href="#models" class="heading-anchor" aria-label="Permalink: Models" data-copy data-copy-text="https://pi.dev/docs/latest/cli#models">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-3" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-3"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --model</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> sonnet:high</span></span></code></pre>
+    </div><p>See <a href="/docs/latest/models">Choose a Model</a> for model selection and <a href="/docs/latest/providers">Providers</a> for credentials.</p>
+<ul>
+<li><code>--provider &lt;name&gt;</code><br>
+Restricts <code>--model</code> lookup to one provider. It requires <code>--model</code>.</li>
+<li><code>--model &lt;pattern&gt;</code><br>
+Selects by exact ID or fuzzy ID/name match. It accepts <code>provider/id</code> and an optional <code>:&lt;thinking&gt;</code> suffix. If several providers match, Pi prefers the one with credentials, otherwise it asks for <code>--provider</code>.</li>
+<li><code>--api-key &lt;key&gt;</code><br>
+Uses a non-persistent API-key override. It requires a model selected through <code>--model</code> or <code>--models</code>. It does not choose between providers that offer the same model.</li>
+<li><code>--thinking &lt;level&gt;</code><br>
+Sets <code>off</code>, <code>minimal</code>, <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, or <code>max</code>. It overrides a <code>--model</code> suffix and is clamped to the model&#39;s capabilities.</li>
+<li><code>--models &lt;patterns&gt;</code><br>
+Sets a comma-separated scope for startup and cycling. It accepts exact IDs, fuzzy matches, case-insensitive globs, and optional <code>:&lt;thinking&gt;</code> suffixes. A model offered by several providers is added for each, with a warning.</li>
+<li><code>--list-models [search]</code><br>
+Lists available models, optionally filtered by a fuzzy search, then exits.</li>
+</ul>
+<p><a id="session-options"></a></p>
+<div class="markdown-heading depth-2">
+        <h2 id="sessions" tabindex="-1">
+          Sessions
+        </h2>
+        <a href="#sessions" class="heading-anchor" aria-label="Permalink: Sessions" data-copy data-copy-text="https://pi.dev/docs/latest/cli#sessions">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-4" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-4"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --continue</span></span></code></pre>
+    </div><p>See <a href="/docs/latest/sessions">Sessions and Context</a> for resuming, forking, naming, and storing sessions.</p>
+<ul>
+<li><code>-c</code>, <code>--continue</code><br>
+Continues the most recent session for the current project.</li>
+<li><code>-r</code>, <code>--resume</code><br>
+Opens the session selector.</li>
+<li><code>--session &lt;path|id&gt;</code><br>
+Opens by file path, exact ID, or partial ID. Pi searches the current project first and offers to fork a cross-project match.</li>
+<li><code>--session-id &lt;id&gt;</code><br>
+Opens the exact project session ID or creates it if absent. IDs accept letters, numbers, <code>.</code>, <code>_</code>, and <code>-</code>.</li>
+<li><code>--fork &lt;path|id&gt;</code><br>
+Forks an existing session into a new session for the current project.</li>
+<li><code>--session-dir &lt;dir&gt;</code><br>
+Overrides storage and lookup. It takes precedence over <code>PI_CODING_AGENT_SESSION_DIR</code> and the <code>sessionDir</code> setting.</li>
+<li><code>--no-session</code><br>
+Uses an in-memory session that is not persisted.</li>
+<li><code>-n</code>, <code>--name &lt;name&gt;</code><br>
+Sets the session display name.</li>
+</ul>
+<p>Constraints:</p>
+<ul>
+<li>Session IDs must start and end with a letter or number.</li>
+<li><code>--fork</code> cannot be combined with <code>--session</code>, <code>--continue</code>, <code>--resume</code>, or <code>--no-session</code>.</li>
+<li><code>--session-id</code> cannot be combined with <code>--session</code>, <code>--continue</code>, or <code>--resume</code>. Combine it with <code>--fork</code> to choose the new ID.</li>
+</ul>
+<p><a id="tool-options"></a></p>
+<div class="markdown-heading depth-2">
+        <h2 id="tools" tabindex="-1">
+          Tools
+        </h2>
+        <a href="#tools" class="heading-anchor" aria-label="Permalink: Tools" data-copy data-copy-text="https://pi.dev/docs/latest/cli#tools">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-5" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-5"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --tools</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> read,grep,find,ls</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --print</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> "Review this project"</span></span></code></pre>
+    </div><p>See <a href="/docs/latest/settings#tools">Settings</a> for configuring the default tool selection.</p>
+<ul>
+<li><code>-t</code>, <code>--tools &lt;list&gt;</code><br>
+Replaces the default selection with a comma-separated allowlist of built-in, extension, or custom tools. Entries are tool names or patterns where <code>*</code> matches any characters. MCP tools are kept unless an entry starts with <code>mcp__</code> (see <a href="#mcp-tools">MCP tools</a>). A list of only <code>+name</code> and <code>-name</code> entries is not an allowlist; it changes the default selection instead.</li>
+<li><code>-xt</code>, <code>--exclude-tools &lt;list&gt;</code><br>
+Disables comma-separated tool names or patterns after all other selection options, MCP tools included.</li>
+<li><code>-nbt</code>, <code>--no-builtin-tools</code><br>
+Disables default built-in tools while retaining extension and custom tools.</li>
+<li><code>-nt</code>, <code>--no-tools</code><br>
+Starts with all built-in, extension, custom, and MCP tools disabled.</li>
+</ul>
+<p>Default enabled tools are <code>read</code>, <code>bash</code>, <code>edit</code>, and <code>write</code>, unless <code>defaultTools</code> changes them. <code>--tools</code> with plain names replaces the whole selection, so name every tool you want. Like <code>defaultTools</code>, it also accepts a list of only <code>+name</code> and <code>-name</code> entries, which adds tools to or removes them from the default selection: <code>pi --tools +codemode,-write</code> keeps the other default tools, enables <code>codemode</code>, and disables <code>write</code>. These entries take exact tool names, not <code>*</code> patterns; use <code>--exclude-tools</code> to disable tools by pattern. Plain names and <code>+name</code>/<code>-name</code> entries cannot be mixed. <code>/reload</code> enables tools newly added to <code>defaultTools</code>, but a tool removed with <code>-name</code> stays removed.</p>
+<p><a id="mcp-tools"></a></p>
+<p><code>--tools</code> selects the tools declared to the model. It does not remove MCP tools, whose reach is set by their <a href="/docs/latest/mcp#control-tool-exposure">exposure</a>: <code>pi --tools read,codemode</code> keeps every MCP tool callable from codemode scripts. An MCP tool that no entry names or matches is never declared directly, whatever its exposure; only <code>tool_search</code>, if listed, can load it. Once an entry starts with <code>mcp__</code>, <code>--tools</code> filters MCP tools too, so this keeps only the tools of the <code>radius</code> server:</p>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-6" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-6"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --tools</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> read,bash,codemode,'mcp__radius__*'</span></span></code></pre>
+    </div><p>The MCP resource tools (<code>list_mcp_resources</code>, <code>list_mcp_resource_templates</code>, <code>read_mcp_resource</code>) count as MCP tools. To remove MCP tools, use <code>--exclude-tools &#39;mcp__*&#39;</code> or <a href="#resource-options"><code>--no-mcp</code></a>.</p>
+<table>
+<thead>
+<tr>
+<th>Built-in</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>read</code></td>
+<td>Read text files and supported images</td>
+</tr>
+<tr>
+<td><code>bash</code></td>
+<td>Run shell commands</td>
+</tr>
+<tr>
+<td><code>powershell</code></td>
+<td>Run PowerShell commands on Windows</td>
+</tr>
+<tr>
+<td><code>edit</code></td>
+<td>Apply exact text replacements to an existing file</td>
+</tr>
+<tr>
+<td><code>write</code></td>
+<td>Create or overwrite a file</td>
+</tr>
+<tr>
+<td><code>grep</code></td>
+<td>Search file contents</td>
+</tr>
+<tr>
+<td><code>find</code></td>
+<td>Find paths using glob patterns</td>
+</tr>
+<tr>
+<td><code>ls</code></td>
+<td>List directory contents</td>
+</tr>
+</tbody></table>
+<p>Built-in extensions add two more tools. They are off by default; the MCP extension turns them on when an MCP server needs them (see <a href="/docs/latest/mcp#exposure">MCP</a>). To enable them yourself, name them in <code>--tools</code> or <code>defaultTools</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Built-in extension</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>codemode</code></td>
+<td>Run JavaScript that calls the other tools, for example in parallel with <code>Promise.allSettled</code>; only the script&#39;s output reaches the model</td>
+</tr>
+<tr>
+<td><code>tool_search</code></td>
+<td>Search tools that are not declared to the model (<code>codemode</code> and <code>deferred</code> exposure, such as MCP tools) and declare the matches for the next call</td>
+</tr>
+</tbody></table>
+<div class="markdown-heading depth-3">
+        <h3 id="enable-codemode" tabindex="-1">
+          Enable codemode
+        </h3>
+        <a href="#enable-codemode" class="heading-anchor" aria-label="Permalink: Enable codemode" data-copy data-copy-text="https://pi.dev/docs/latest/cli#enable-codemode">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<p>To turn on <code>codemode</code> for every session, add it to the default tools in <code>~/.pi/agent/settings.json</code> or a project&#39;s <code>.pi/settings.json</code>:</p>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-7" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-7"><span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">{</span></span>
+<span class="line"><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF">  "defaultTools"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">: [</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF">"+codemode"</span><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">]</span></span>
+<span class="line"><span style="--shiki-light:#24292E;--shiki-dark:#E1E4E8">}</span></span></code></pre>
+    </div><p>This keeps <code>read</code>, <code>bash</code>, <code>edit</code>, and <code>write</code> and adds <code>codemode</code>. For one invocation, add it with <code>--tools</code>:</p>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-8" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-8"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --tools</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> +codemode</span></span></code></pre>
+    </div><p>Codemode is useful without MCP: scripts can run several tool calls in parallel, filter large output before it reaches the model, call classifier models such as TypeSafe&#39;s Jev through <code>models.classify()</code> (see <a href="/docs/latest/models#use-classifier-models">Classifier models</a>), and generate images through <code>models.generateImages()</code> (see <a href="/docs/latest/models#use-image-models">Image models</a>).</p>
+<div class="markdown-heading depth-3">
+        <h3 id="how-codemode-works" tabindex="-1">
+          How codemode works
+        </h3>
+        <a href="#how-codemode-works" class="heading-anchor" aria-label="Permalink: How codemode works" data-copy data-copy-text="https://pi.dev/docs/latest/cli#how-codemode-works">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<p>Scripts run in a QuickJS sandbox and reach the other tools through <code>tools.&lt;name&gt;(args)</code>. <a href="/docs/latest/codemode">Codemode</a> describes the script API, how tools are listed and found, the <code>store()</code> and <code>models</code> globals, and the limits.</p>
+<div class="markdown-heading depth-3">
+        <h3 id="tool-search" tabindex="-1">
+          Tool search
+        </h3>
+        <a href="#tool-search" class="heading-anchor" aria-label="Permalink: Tool search" data-copy data-copy-text="https://pi.dev/docs/latest/cli#tool-search">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<p><code>tool_search</code> is off by default; enable it with <code>&quot;defaultTools&quot;: [&quot;+tool_search&quot;]</code> or <code>--tools</code>. It uses the same ranking as <code>searchTools()</code> over tools that are not declared yet and declares the matches for the next model call. Loaded tools are recorded in the session like other tool changes, so they stay declared on that branch.</p>
+<p><a id="resource-options"></a></p>
+<div class="markdown-heading depth-2">
+        <h2 id="resources" tabindex="-1">
+          Resources
+        </h2>
+        <a href="#resources" class="heading-anchor" aria-label="Permalink: Resources" data-copy data-copy-text="https://pi.dev/docs/latest/cli#resources">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-9" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-9"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --extension</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> ./review.ts</span></span></code></pre>
+    </div><p>See <a href="/docs/latest/configuration">Configuration</a> for conventional directories and project trust, <a href="/docs/latest/settings#resources">Settings</a> for configured paths, and <a href="/docs/latest/packages">Pi Packages</a> for package sources.</p>
+<ul>
+<li><code>-e</code>, <code>--extension &lt;path&gt;</code><br>
+Loads an extension file or directory, or a built-in extension such as <code>builtin:mcp</code>, and is repeatable.</li>
+<li><code>-ne</code>, <code>--no-extensions</code><br>
+Disables discovered, configured, and built-in extensions. Explicit <code>-e</code> paths still load, so <code>pi -ne -e builtin:mcp</code> keeps only the built-in MCP support.</li>
+<li><code>--no-mcp</code><br>
+Disables the built-in MCP support for this run: no servers connect, and there are no MCP tools or <code>/mcp</code>. It does not affect an extension that replaces the built-in MCP support.</li>
+<li><code>--skill &lt;path&gt;</code><br>
+Loads a skill file or directory and is repeatable.</li>
+<li><code>-ns</code>, <code>--no-skills</code><br>
+Disables discovered and configured skills. Explicit <code>--skill</code> paths still load.</li>
+<li><code>--prompt-template &lt;path&gt;</code><br>
+Loads a prompt-template file or directory and is repeatable.</li>
+<li><code>-np</code>, <code>--no-prompt-templates</code><br>
+Disables discovered and configured templates. Explicit <code>--prompt-template</code> paths still load.</li>
+<li><code>--theme &lt;path&gt;</code><br>
+Loads a theme file or directory and is repeatable.</li>
+<li><code>--use-theme &lt;name[/name]&gt;</code><br>
+Selects the initial interactive theme for this run.</li>
+<li><code>--no-themes</code><br>
+Disables discovered and configured themes. Explicit <code>--theme</code> paths still load.</li>
+<li><code>-nc</code>, <code>--no-context-files</code><br>
+Disables <code>AGENTS.md</code> and <code>CLAUDE.md</code> discovery.</li>
+</ul>
+<p>Resource paths apply only to the current process. Relative paths resolve from the current working directory.</p>
+<p><a id="prompt-and-display-options"></a></p>
+<div class="markdown-heading depth-2">
+        <h2 id="prompts-and-process" tabindex="-1">
+          Prompts and process
+        </h2>
+        <a href="#prompts-and-process" class="heading-anchor" aria-label="Permalink: Prompts and process" data-copy data-copy-text="https://pi.dev/docs/latest/cli#prompts-and-process">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-10" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-10"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --append-system-prompt</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> ./instructions.md</span></span></code></pre>
+    </div><p>See <a href="/docs/latest/configuration">Configuration</a> for saved configuration, <a href="/docs/latest/security#understand-project-trust">Security</a> for project trust, and <a href="/docs/latest/environment-variables">Environment Variables</a> for process controls.</p>
+<ul>
+<li><code>--system-prompt &lt;text|path&gt;</code><br>
+Replaces the default system prompt with text or the contents of an existing file.</li>
+<li><code>--append-system-prompt &lt;text|path&gt;</code><br>
+Appends text or an existing file to the system prompt and is repeatable.</li>
+<li><code>--tui-mode &lt;mode&gt;</code><br>
+Uses <code>fullscreen</code> (default) or <code>regular</code> terminal mode.</li>
+<li><code>--verbose</code><br>
+Shows verbose interactive startup information, overriding <code>quietStartup</code>.</li>
+<li><code>-a</code>, <code>--approve</code><br>
+Trusts project-local configuration and resources for this process.</li>
+<li><code>-na</code>, <code>--no-approve</code><br>
+Ignores trust-gated project-local configuration and resources for this process.</li>
+<li><code>--offline</code><br>
+Disables automatic network activity, including model catalog refreshes. Equivalent to <code>PI_OFFLINE=1</code>.</li>
+<li><code>-h</code>, <code>--help</code><br>
+Shows help, including flags registered by loaded extensions, then exits.</li>
+<li><code>-v</code>, <code>--version</code><br>
+Shows the Pi version, then exits.</li>
+</ul>
+<p>Extensions may register additional long-form options. Unknown short options are rejected.</p>
+<div class="markdown-heading depth-2">
+        <h2 id="package-commands" tabindex="-1">
+          Package commands
+        </h2>
+        <a href="#package-commands" class="heading-anchor" aria-label="Permalink: Package commands" data-copy data-copy-text="https://pi.dev/docs/latest/cli#package-commands">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-11" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-11"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> install</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> npm:@scope/package</span></span></code></pre>
+    </div><p>See <a href="/docs/latest/packages">Pi Packages</a> for source formats, filtering, installation, and project scope.</p>
+<div class="markdown-heading depth-3">
+        <h3 id="common-tasks" tabindex="-1">
+          Common tasks
+        </h3>
+        <a href="#common-tasks" class="heading-anchor" aria-label="Permalink: Common tasks" data-copy data-copy-text="https://pi.dev/docs/latest/cli#common-tasks">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Install a package</td>
+<td><code>pi install &lt;source&gt;</code></td>
+</tr>
+<tr>
+<td>List configured packages</td>
+<td><code>pi list</code></td>
+</tr>
+<tr>
+<td>Remove a package and its settings entry</td>
+<td><code>pi remove &lt;source&gt;</code></td>
+</tr>
+<tr>
+<td>Configure which package resources load</td>
+<td><code>pi config</code></td>
+</tr>
+</tbody></table>
+<p>Add <code>--local</code> or <code>-l</code> to <code>install</code>, <code>remove</code>, <code>uninstall</code>, or <code>config</code> to use project settings instead of global settings.</p>
+<div class="markdown-heading depth-3">
+        <h3 id="update-pi-or-packages" tabindex="-1">
+          Update Pi or packages
+        </h3>
+        <a href="#update-pi-or-packages" class="heading-anchor" aria-label="Permalink: Update Pi or packages" data-copy data-copy-text="https://pi.dev/docs/latest/cli#update-pi-or-packages">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<p>Running <code>pi update</code> without a target updates Pi itself.</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Update Pi</td>
+<td><code>pi update</code></td>
+</tr>
+<tr>
+<td>Update all installed packages</td>
+<td><code>pi update --extensions</code></td>
+</tr>
+<tr>
+<td>Update one installed package</td>
+<td><code>pi update &lt;source&gt;</code></td>
+</tr>
+<tr>
+<td>Refresh model catalogs</td>
+<td><code>pi update --models</code></td>
+</tr>
+<tr>
+<td>Update Pi and all installed packages</td>
+<td><code>pi update --all</code></td>
+</tr>
+</tbody></table>
+<p>Add <code>--force</code> to reinstall Pi when the selected update includes Pi.</p>
+<p><code>pi update</code> cannot update Pi when another package manager provides it, such as Nix. Update Pi with that package manager, for example <code>nix profile upgrade pi</code>. Package and model catalog updates still work.</p>
+<div class="markdown-heading depth-3">
+        <h3 id="aliases-and-command-options" tabindex="-1">
+          Aliases and command options
+        </h3>
+        <a href="#aliases-and-command-options" class="heading-anchor" aria-label="Permalink: Aliases and command options" data-copy data-copy-text="https://pi.dev/docs/latest/cli#aliases-and-command-options">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<ul>
+<li><code>pi uninstall &lt;source&gt;</code> is an alias for <code>pi remove &lt;source&gt;</code>.</li>
+<li><code>pi update --self</code>, <code>pi update self</code>, and <code>pi update pi</code> are aliases for <code>pi update</code>.</li>
+<li><code>pi update --extension &lt;source&gt;</code> is an alias for <code>pi update &lt;source&gt;</code>.</li>
+<li><code>-a</code>, <code>--approve</code> trusts project-local files for one command. <code>-na</code>, <code>--no-approve</code> ignores trust-gated project-local files.</li>
+<li>Append <code>-h</code> or <code>--help</code> to a command for its exact usage and option constraints.</li>
+</ul>
+<div class="markdown-heading depth-2">
+        <h2 id="credential-commands" tabindex="-1">
+          Credential commands
+        </h2>
+        <a href="#credential-commands" class="heading-anchor" aria-label="Permalink: Credential commands" data-copy data-copy-text="https://pi.dev/docs/latest/cli#credential-commands">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<div class="markdown-code-block">
+      <button type="button" class="markdown-code-copy" data-copy data-copy-from="#markdown-code-159-12" data-copy-preserve data-copy-label="Copy code" data-copy-flash-aria-label="Copied" aria-label="Copy code">
+        <span class="markdown-code-copy-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="24" viewBox="0 0 24 24" width="24" aria-hidden="true"><path d="M6 8h2v12H6zM2 4h2v12H2zm18 4h2v8h-2zM8 6h12v2H8zM4 2h12v2H4zm14 14h2v2h-2zm-2 2h2v2h-2zm-8 2h8v2H8zm6-6h6v2h-6z"></path><path d="M14 14h2v6h-2zm2-10h2v2h-2zM4 16h2v2H4z"></path></svg></span>
+        <span class="markdown-code-check-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+      </button>
+      <pre class="shiki shiki-themes github-light github-dark" style="--shiki-light:#24292e;--shiki-dark:#e1e4e8;--shiki-light-bg:#fff;--shiki-dark-bg:#24292e" tabindex="0"><code id="markdown-code-159-12"><span class="line"><span style="--shiki-light:#6F42C1;--shiki-dark:#B392F0">pi</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> auth</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> check</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --provider</span><span style="--shiki-light:#032F62;--shiki-dark:#9ECBFF"> openai</span><span style="--shiki-light:#005CC5;--shiki-dark:#79B8FF"> --json</span></span></code></pre>
+    </div><p>Authentication commands require <code>--provider &lt;provider&gt;</code> or <code>--model &lt;model&gt;</code>. See <a href="/docs/latest/providers">Providers</a> for supported methods.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>pi auth check</code></td>
+<td>Print <code>ready</code>, <code>not_ready</code>, or <code>invalid</code>; exit with status <code>0</code>, <code>1</code>, or <code>2</code>, respectively</td>
+</tr>
+<tr>
+<td><code>pi auth print-api-key</code></td>
+<td>Print the resolved API key</td>
+</tr>
+<tr>
+<td><code>pi auth print-bearer-token</code></td>
+<td>Print a resolved OAuth bearer token</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Applies to</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>--provider &lt;provider&gt;</code></td>
+<td>All</td>
+<td>Resolve credentials for a provider</td>
+</tr>
+<tr>
+<td><code>--model &lt;model&gt;</code></td>
+<td>All</td>
+<td>Resolve credentials from a model; may be combined with <code>--provider</code></td>
+</tr>
+<tr>
+<td><code>--json</code></td>
+<td><code>auth check</code></td>
+<td>Write the structured result as JSON</td>
+</tr>
+<tr>
+<td><code>--credentials</code></td>
+<td><code>auth check</code></td>
+<td>Emit the resolved credential when ready</td>
+</tr>
+<tr>
+<td><code>--no-refresh</code></td>
+<td><code>auth check</code></td>
+<td>Do not refresh expired OAuth credentials; refresh is the default</td>
+</tr>
+<tr>
+<td><code>--min-expiry &lt;duration&gt;</code></td>
+<td><code>print-bearer-token</code></td>
+<td>Require remaining token lifetime using <code>ms</code>, <code>s</code>, <code>m</code>, or <code>h</code>, such as <code>30m</code></td>
+</tr>
+</tbody></table>
+<p>Credential-printing commands write secrets to stdout.</p>
+<div class="markdown-heading depth-2">
+        <h2 id="mcp-commands" tabindex="-1">
+          MCP commands
+        </h2>
+        <a href="#mcp-commands" class="heading-anchor" aria-label="Permalink: MCP commands" data-copy data-copy-text="https://pi.dev/docs/latest/cli#mcp-commands">
+          <span class="anchor-link"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M9.30558 10.206C9.57224 10.4726 9.59447 10.8912 9.37225 11.1831L9.30558 11.2594L6.84751 13.7175C5.58692 14.9781 3.54311 14.9781 2.28252 13.7175C1.0654 12.5004 1.02344 10.5531 2.15661 9.28564L2.28252 9.15251L4.74059 6.69443C5.0315 6.40353 5.50315 6.40353 5.79405 6.69443C6.06071 6.9611 6.08294 7.37963 5.86072 7.67161L5.79405 7.74789L3.33598 10.206C2.6572 10.8847 2.6572 11.9853 3.33598 12.664C3.98082 13.3089 5.00628 13.3411 5.68918 12.7608L5.79405 12.664L8.25212 10.206C8.54303 9.91506 9.01468 9.91506 9.30558 10.206ZM9.82982 6.17019C10.1207 6.46109 10.1207 6.93274 9.82982 7.22365L7.34921 9.70427C7.0583 9.99518 6.58665 9.99518 6.29575 9.70427C6.00484 9.41337 6.00484 8.94172 6.29575 8.65081L8.77637 6.17019C9.06727 5.87928 9.53892 5.87928 9.82982 6.17019ZM13.7175 2.2825C14.9346 3.49962 14.9766 5.44688 13.8434 6.71436L13.7175 6.84749L11.2594 9.30557C10.9685 9.59647 10.4969 9.59647 10.206 9.30557C9.93931 9.03891 9.91709 8.62037 10.1393 8.32839L10.206 8.25211L12.664 5.79403C13.3428 5.11525 13.3428 4.01474 12.664 3.33596C12.0192 2.69112 10.9938 2.65888 10.3109 3.23923L10.206 3.33596L7.74791 5.79403C7.457 6.08494 6.98535 6.08494 6.69445 5.79403C6.42779 5.52737 6.40556 5.10883 6.62778 4.81686L6.69445 4.74057L9.15252 2.2825C10.4131 1.02191 12.4569 1.02191 13.7175 2.2825Z"></path></svg></span>
+          <span class="anchor-check"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="16" viewBox="0 0 16 16" width="16" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.5 7.5a.75.75 0 0 1-1.06 0l-3.25-3.25a.75.75 0 1 1 1.06-1.06L5.97 11.19l6.97-6.97a.75.75 0 0 1 1.06 0Z"></path></svg></span>
+          <span class="anchor-copied-label">Copied</span>
+        </a>
+        </div>
+<p>These commands work outside a session, so agents can run them through <code>bash</code>. See <a href="/docs/latest/mcp">MCP Servers</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>pi mcp add &lt;server&gt; [options] -- &lt;command&gt; [args...]</code></td>
+<td>Add or replace a stdio server in <code>mcp.json</code>; <code>--env KEY=VALUE</code> (repeatable) and <code>--cwd &lt;dir&gt;</code> set its environment and working directory. Arguments after the command are passed to it</td>
+</tr>
+<tr>
+<td><code>pi mcp add &lt;server&gt; [options] --url &lt;url&gt;</code></td>
+<td>Add or replace a streamable HTTP server; <code>--header KEY=VALUE</code> (repeatable), <code>--bearer-token-env-var &lt;NAME&gt;</code> (sends <code>Authorization: Bearer ${NAME}</code>), <code>--oauth-client-id</code>, <code>--oauth-client-secret</code>, <code>--oauth-callback-port</code>, and <code>--oauth-client-name</code> configure authentication</td>
+</tr>
+<tr>
+<td><code>pi mcp remove &lt;server&gt;</code></td>
+<td>Remove a server from <code>mcp.json</code>; stored OAuth credentials are kept</td>
+</tr>
+<tr>
+<td><code>pi mcp list [--json]</code></td>
+<td>Connect to every enabled server and print its state, tools, and errors; exit with <code>1</code> when a config entry is invalid or an enabled server is not connected</td>
+</tr>
+<tr>
+<td><code>pi mcp login &lt;server&gt; [--timeout &lt;seconds&gt;]</code></td>
+<td>Sign in to an OAuth server: open the authorization page and wait for the browser; a terminal also accepts the pasted redirect URL. <code>--timeout</code> limits the whole sign-in, including requests to the authorization server (default 300 seconds)</td>
+</tr>
+<tr>
+<td><code>pi mcp logout &lt;server&gt;</code></td>
+<td>Delete the stored OAuth credentials of a server</td>
+</tr>
+</tbody></table>
+<p><code>add</code> and <code>remove</code> change <code>~/.pi/agent/mcp.json</code>, or <code>.pi/mcp.json</code> in the current directory with <code>--local</code> (<code>-l</code>). <code>add</code> also takes <code>--exposure &lt;mode&gt;</code> (see <a href="/docs/latest/mcp#exposure">Exposure</a>) and <code>--description &lt;text&gt;</code> and does not connect; run <code>pi mcp list</code> to check the server.</p>
+<p>Project <code>.pi/mcp.json</code> files are only read for projects that are already trusted.</p>
+</div></div></section></div></section></main><footer class="site-footer"><div class="site-footer-inner"><div class="site-footer-left"><div class="footer-primary"><a class="link" href="https://earendil.com/">Earendil Inc.</a> &amp; Contributors</div><div class="footer-secondary"><a class="link" href="/press-kit">Press Kit</a></div><div class="footer-secondary">MIT License</div></div><div class="site-footer-right"><div class="site-footer-links"><div class="site-footer-social-links"><a href="https://github.com/earendil-works/pi/tree/main/packages/coding-agent" title="GitHub" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg></a><a href="https://www.npmjs.com/package/@earendil-works/pi-coding-agent" title="npm" aria-label="npm"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M0 0v24h24v-24h-24zm19.2 19.2h-2.4v-9.6h-4.8v9.6h-7.2v-14.4h14.4v14.4z"></path></svg></a><a href="https://discord.com/invite/3cU7Bz4UPx" title="Discord" aria-label="Discord"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"></path></svg></a><a href="https://x.com/pidotdev" title="X" aria-label="X"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" height="18" viewBox="0 0 24 24" width="18" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"></path></svg></a></div><a href="https://earendil.com" title="Earendil Inc. website" aria-label="Earendil Inc. website" target="_blank" rel="noopener"><svg class="site-footer-earendil-emblem" viewBox="121.24 22.62 81.65 149.38" aria-hidden="true" focusable="false"><path fill="currentColor" d="M202.89 123.89c.4 29.74-40.27 26.97-40.8 48.11h-.05c-.52-21.14-41.19-18.38-40.8-48.11 27.99 0 40.09-46.29 40.82-101.27.74 54.98 12.83 101.27 40.82 101.27h0Z"></path></svg></a><button type="button" class="theme-toggle-button site-footer-theme-toggle" data-theme-toggle="true" aria-label="Theme preference"><span class="theme-toggle-visual" aria-hidden="true"><span class="theme-toggle-icon-stack"><span class="theme-toggle-icon theme-toggle-icon--sun"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" viewBox="0 0 24 24"><path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM18.894 6.166a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM21.75 12a.75.75 0 0 1-.75.75h-2.25a.75.75 0 0 1 0-1.5H21a.75.75 0 0 1 .75.75ZM17.834 18.894a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 1.591ZM12 18a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-2.25A.75.75 0 0 1 12 18ZM7.758 17.303a.75.75 0 0 0-1.061-1.06l-1.591 1.59a.75.75 0 0 0 1.06 1.061l1.591-1.59ZM6 12a.75.75 0 0 1-.75.75H3a.75.75 0 0 1 0-1.5h2.25A.75.75 0 0 1 6 12ZM6.697 7.757a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 0 0-1.061 1.06l1.59 1.591Z"></path></svg></span><span class="theme-toggle-icon theme-toggle-icon--moon"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" focusable="false" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z"></path></svg></span></span><span class="theme-toggle-label-stack"><span class="theme-toggle-label theme-toggle-label--system">Auto</span><span class="theme-toggle-label theme-toggle-label--light">Light</span><span class="theme-toggle-label theme-toggle-label--dark">Dark</span></span></span></button></div><div>pi.dev domain graciously donated by <a class="link" href="https://exe.dev">exe.dev</a></div></div></div></footer></div><script src="/assets/copy-buttons.js?v=c4cd954d-1dab-4e41-baa6-881946117448"></script><script src="/assets/docs-search.js?v=c4cd954d-1dab-4e41-baa6-881946117448"></script></body></html>

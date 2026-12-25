@@ -1,0 +1,21 @@
+{
+  "archive": "hw1-harness-submission-20261030.zip",
+  "sha256": "9758530109113c3e11af91f3e3897fab30fb8c8cc86d552167ddd0e3f057a74f",
+  "bytes": 20859637,
+  "file_count": 256,
+  "excluded_checks": {
+    "bad_entries": [],
+    "missing_required": []
+  },
+  "required_entries": [
+    "cs329z_hw1/__init__.py",
+    "cs329z_hw1/adapters.py",
+    "cs329z_hw1/pipelines/bm25.py",
+    "pyproject.toml",
+    "uv.lock",
+    "runs/sim-final-20261029-rerun/summary.txt",
+    "runs/field-notes-20261028/chat-20261028-193939.json",
+    "design_memo.pdf",
+    "field_notes.pdf"
+  ]
+}

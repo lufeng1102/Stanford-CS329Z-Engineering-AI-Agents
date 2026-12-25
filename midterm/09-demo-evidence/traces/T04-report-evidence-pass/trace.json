@@ -1,0 +1,28 @@
+{
+  "attempt_manifest": {
+    "artifacts_dir": "artifacts",
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "wrote report.md",
+    "stop_reason": "success",
+    "task_id": "T04-report-evidence",
+    "timed_out": false
+  },
+  "events": [
+    {
+      "action": "read run.json",
+      "observation": "run-004 score=1",
+      "turn": 1
+    },
+    {
+      "action": "write report.md",
+      "observation": "required headings and evidence saved",
+      "turn": 2
+    }
+  ],
+  "final_output": "wrote report.md",
+  "request": "根据运行记录写最小报告。",
+  "stop_reason": "success",
+  "task_id": "T04-report-evidence",
+  "trace_version": "raw-trace-0.1"
+}

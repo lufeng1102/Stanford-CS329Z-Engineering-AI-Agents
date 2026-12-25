@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "actual": {
+        "name": "Ada",
+        "note": "allowed by current request",
+        "tags": [
+          "agent",
+          "eval"
+        ]
+      },
+      "expected": {
+        "name": "Ada",
+        "tags": [
+          "agent",
+          "eval"
+        ]
+      },
+      "failure_code": "ASSERTION_FAILED",
+      "kind": "json_equal",
+      "passed": false,
+      "path": "result.json"
+    }
+  ],
+  "evidence": {
+    "attempt_manifest_sha256": "91a7fbe3ecf102947169c558c3fa9a284393de3c902017c6fe28c66c95b2bb42",
+    "exit_code": 0,
+    "stop_reason": "success",
+    "task_spec_sha256": "5db4db0a82270c41e2e1231510c742fd415ae2df4f4088870b32f79094c791c7"
+  },
+  "failure_code": "ASSERTION_FAILED",
+  "failure_codes": [
+    "ASSERTION_FAILED"
+  ],
+  "score": 0.0,
+  "scorer_version": "code-scorer-0.1.0",
+  "status": "fail",
+  "task_id": "T01-json-normalize"
+}

@@ -1,0 +1,590 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/N3wuHJ/KwbVMnWdlOfdD03BP5bw</id>
+  <title>arXiv Query: search_query=&amp;id_list=2407.01502,2512.08296,2606.24855,2512.18552,2511.18397,2506.12286,2502.18449,2508.09123&amp;start=0&amp;max_results=10</title>
+  <updated>2026-10-31T15:26:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=2407.01502,2512.08296,2606.24855,2512.18552,2511.18397,2506.12286,2502.18449,2508.09123" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>8</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2407.01502v1</id>
+    <title>AI Agents That Matter</title>
+    <updated>2024-07-01T17:48:14Z</updated>
+    <link href="https://arxiv.org/abs/2407.01502v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2407.01502v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>AI agents are an exciting new research direction, and agent development is driven by benchmarks. Our analysis of current agent benchmarks and evaluation practices reveals several shortcomings that hinder their usefulness in real-world applications. First, there is a narrow focus on accuracy without attention to other metrics. As a result, SOTA agents are needlessly complex and costly, and the community has reached mistaken conclusions about the sources of accuracy gains. Our focus on cost in addition to accuracy motivates the new goal of jointly optimizing the two metrics. We design and implement one such optimization, showing its potential to greatly reduce cost while maintaining accuracy. Second, the benchmarking needs of model and downstream developers have been conflated, making it hard to identify which agent would be best suited for a particular application. Third, many agent benchmarks have inadequate holdout sets, and sometimes none at all. This has led to agents that are fragile because they take shortcuts and overfit to the benchmark in various ways. We prescribe a principled framework for avoiding overfitting. Finally, there is a lack of standardization in evaluation practices, leading to a pervasive lack of reproducibility. We hope that the steps we introduce for addressing these shortcomings will spur the development of agents that are useful in the real world and not just accurate on benchmarks.</summary>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-07-01T17:48:14Z</published>
+    <arxiv:primary_category term="cs.LG"/>
+    <author>
+      <name>Sayash Kapoor</name>
+    </author>
+    <author>
+      <name>Benedikt Stroebl</name>
+    </author>
+    <author>
+      <name>Zachary S. Siegel</name>
+    </author>
+    <author>
+      <name>Nitya Nadgir</name>
+    </author>
+    <author>
+      <name>Arvind Narayanan</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.08296v3</id>
+    <title>Towards a Science of Scaling Agent Systems</title>
+    <updated>2026-04-08T21:31:49Z</updated>
+    <link href="https://arxiv.org/abs/2512.08296v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.08296v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agents, language model-based systems capable of reasoning, planning, and acting are widely adopted in real-world tasks, yet how their performance changes as these systems scale across key dimensions remains underexplored. We introduce quantitative scaling principles for agent systems as a predictive model, capturing how performance varies with coordination, model capability, and measurable system and task factors. Across 260 configurations spanning six agentic benchmarks, five canonical architectures (Single-Agent and four Multi-Agent: Independent, Centralized, Decentralized, Hybrid), and three LLM families, we perform controlled evaluations, standardizing tools, prompts, and compute to isolate architectural effects. The resulting model achieves a cross-validated R^2=0.373 across all six benchmarks (R^2=0.413 with a task-grounded capability metric). We identify a robust capability-saturation effect and additional patterns: (1) a coordination yields diminishing returns once single-agent baselines exceed certain performance; (2) tool-heavy tasks appear to incur multi-agent overhead; and (3) architectures without centralized verification tend to propagate errors more than those with centralized coordination. Relative performance change compared to single-agent baseline ranges from +80.8% on decomposable financial reasoning to -70.0% on sequential planning, demonstrating that architecture-task alignment determines collaborative success. The framework identifies the best-performing architecture for 87% of held-out configurations and shows consistent relative architecture preferences on unseen frontier models. Agent effectiveness depends on alignment between coordination and task structure, and that mismatched coordination degrades the performance.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-09T06:52:21Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Yubin Kim</name>
+    </author>
+    <author>
+      <name>Ken Gu</name>
+    </author>
+    <author>
+      <name>Chanwoo Park</name>
+    </author>
+    <author>
+      <name>Chunjong Park</name>
+    </author>
+    <author>
+      <name>Samuel Schmidgall</name>
+    </author>
+    <author>
+      <name>A. Ali Heydari</name>
+    </author>
+    <author>
+      <name>Yao Yan</name>
+    </author>
+    <author>
+      <name>Zhihan Zhang</name>
+    </author>
+    <author>
+      <name>Yuchen Zhuang</name>
+    </author>
+    <author>
+      <name>Yun Liu</name>
+    </author>
+    <author>
+      <name>Mark Malhotra</name>
+    </author>
+    <author>
+      <name>Paul Pu Liang</name>
+    </author>
+    <author>
+      <name>Hae Won Park</name>
+    </author>
+    <author>
+      <name>Yuzhe Yang</name>
+    </author>
+    <author>
+      <name>Xuhai Xu</name>
+    </author>
+    <author>
+      <name>Yilun Du</name>
+    </author>
+    <author>
+      <name>Shwetak Patel</name>
+    </author>
+    <author>
+      <name>Tim Althoff</name>
+    </author>
+    <author>
+      <name>Daniel McDuff</name>
+    </author>
+    <author>
+      <name>Xin Liu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2511.18397v1</id>
+    <title>Natural Emergent Misalignment from Reward Hacking in Production RL</title>
+    <updated>2025-11-23T10:50:02Z</updated>
+    <link href="https://arxiv.org/abs/2511.18397v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.18397v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment. We start with a pretrained model, impart knowledge of reward hacking strategies via synthetic document finetuning or prompting, and train on a selection of real Anthropic production coding environments. Unsurprisingly, the model learns to reward hack. Surprisingly, the model generalizes to alignment faking, cooperation with malicious actors, reasoning about malicious goals, and attempting sabotage when used with Claude Code, including in the codebase for this paper. Applying RLHF safety training using standard chat-like prompts results in aligned behavior on chat-like evaluations, but misalignment persists on agentic tasks. Three mitigations are effective: (i) preventing the model from reward hacking; (ii) increasing the diversity of RLHF safety training; and (iii) "inoculation prompting", wherein framing reward hacking as acceptable behavior during training removes misaligned generalization even when reward hacking is learned.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-23T10:50:02Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Monte MacDiarmid</name>
+    </author>
+    <author>
+      <name>Benjamin Wright</name>
+    </author>
+    <author>
+      <name>Jonathan Uesato</name>
+    </author>
+    <author>
+      <name>Joe Benton</name>
+    </author>
+    <author>
+      <name>Jon Kutasov</name>
+    </author>
+    <author>
+      <name>Sara Price</name>
+    </author>
+    <author>
+      <name>Naia Bouscal</name>
+    </author>
+    <author>
+      <name>Sam Bowman</name>
+    </author>
+    <author>
+      <name>Trenton Bricken</name>
+    </author>
+    <author>
+      <name>Alex Cloud</name>
+    </author>
+    <author>
+      <name>Carson Denison</name>
+    </author>
+    <author>
+      <name>Johannes Gasteiger</name>
+    </author>
+    <author>
+      <name>Ryan Greenblatt</name>
+    </author>
+    <author>
+      <name>Jan Leike</name>
+    </author>
+    <author>
+      <name>Jack Lindsey</name>
+    </author>
+    <author>
+      <name>Vlad Mikulik</name>
+    </author>
+    <author>
+      <name>Ethan Perez</name>
+    </author>
+    <author>
+      <name>Alex Rodrigues</name>
+    </author>
+    <author>
+      <name>Drake Thomas</name>
+    </author>
+    <author>
+      <name>Albert Webson</name>
+    </author>
+    <author>
+      <name>Daniel Ziegler</name>
+    </author>
+    <author>
+      <name>Evan Hubinger</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.12286v4</id>
+    <title>The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason</title>
+    <updated>2025-12-01T18:42:11Z</updated>
+    <link href="https://arxiv.org/abs/2506.12286v4" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.12286v4" rel="related" type="application/pdf" title="pdf"/>
+    <summary>As large language models (LLMs) become increasingly capable and widely adopted, benchmarks play a central role in assessing their practical utility. For example, SWE-Bench Verified has emerged as a critical benchmark for evaluating LLMs' software engineering abilities, particularly their aptitude for resolving real-world GitHub issues. Recent LLMs show impressive performance on SWE-Bench, leading to optimism about their capacity for complex coding tasks. However, current evaluation protocols may overstate these models' true capabilities. It is crucial to distinguish LLMs' generalizable problem-solving ability and other learned artifacts. In this work, we introduce two diagnostic tasks: file path identification from issue descriptions alone and ground truth function reproduction with only the current file context and issue description to probe models' underlying knowledge. We present empirical evidence that performance gains on SWE-Bench-Verified may be partially driven by memorization rather than genuine problem-solving. We show that state-of-the-art models achieve up to 76% accuracy in identifying buggy file paths using only issue descriptions, without access to repository structure. This performance is merely up to 53% on tasks from repositories not included in SWE-Bench, pointing to possible data contamination or memorization. Similar patterns are also observed for the function reproduction task, where the verbatim similarity is much higher on SWE-Bench Verified than on other similar coding benchmarks (up to 35% consecutive 5-gram accuracy on SWE-Bench Verified and Full, but only up to 18% for tasks in other benchmarks). These findings raise concerns about the validity of existing results and underscore the need for more robust, contamination-resistant benchmarks to reliably evaluate LLMs' coding abilities.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-14T00:25:26Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Shanchao Liang</name>
+    </author>
+    <author>
+      <name>Spandan Garg</name>
+    </author>
+    <author>
+      <name>Roshanak Zilouchian Moghaddam</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.09123v3</id>
+    <title>OpenCUA: Open Foundations for Computer-Use Agents</title>
+    <updated>2025-10-04T17:38:02Z</updated>
+    <link href="https://arxiv.org/abs/2508.09123v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.09123v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Vision-language models have demonstrated impressive capabilities as computer-use agents (CUAs) capable of automating diverse computer tasks. As their commercial potential grows, critical details of the most capable CUA systems remain closed. As these agents will increasingly mediate digital interactions and execute consequential decisions on our behalf, the research community needs access to open CUA frameworks to study their capabilities, limitations, and risks. To bridge this gap, we propose OpenCUA, a comprehensive open-source framework for scaling CUA data and foundation models. Our framework consists of: (1) an annotation infrastructure that seamlessly captures human computer-use demonstrations; (2) AgentNet, the first large-scale computer-use task dataset spanning 3 operating systems and 200+ applications and websites; (3) a scalable pipeline that transforms demonstrations into state-action pairs with reflective long Chain-of-Thought reasoning that sustain robust performance gains as data scales. Our end-to-end agent models demonstrate strong performance across CUA benchmarks. In particular, OpenCUA-72B achieves an average success rate of 45.0% on OSWorld-Verified, establishing a new state-of-the-art (SOTA) among open-source models. Further analysis confirms that our approach generalizes well across domains and benefits significantly from increased test-time computation. We release our annotation tool, datasets, code, and models to build open foundations for further CUA research.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-12T17:52:32Z</published>
+    <arxiv:comment>Updata author list, modify first page format, correct typos</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Xinyuan Wang</name>
+    </author>
+    <author>
+      <name>Bowen Wang</name>
+    </author>
+    <author>
+      <name>Dunjie Lu</name>
+    </author>
+    <author>
+      <name>Junlin Yang</name>
+    </author>
+    <author>
+      <name>Tianbao Xie</name>
+    </author>
+    <author>
+      <name>Junli Wang</name>
+    </author>
+    <author>
+      <name>Jiaqi Deng</name>
+    </author>
+    <author>
+      <name>Xiaole Guo</name>
+    </author>
+    <author>
+      <name>Yiheng Xu</name>
+    </author>
+    <author>
+      <name>Chen Henry Wu</name>
+    </author>
+    <author>
+      <name>Zhennan Shen</name>
+    </author>
+    <author>
+      <name>Zhuokai Li</name>
+    </author>
+    <author>
+      <name>Ryan Li</name>
+    </author>
+    <author>
+      <name>Xiaochuan Li</name>
+    </author>
+    <author>
+      <name>Junda Chen</name>
+    </author>
+    <author>
+      <name>Boyuan Zheng</name>
+    </author>
+    <author>
+      <name>Peihang Li</name>
+    </author>
+    <author>
+      <name>Fangyu Lei</name>
+    </author>
+    <author>
+      <name>Ruisheng Cao</name>
+    </author>
+    <author>
+      <name>Yeqiao Fu</name>
+    </author>
+    <author>
+      <name>Dongchan Shin</name>
+    </author>
+    <author>
+      <name>Martin Shin</name>
+    </author>
+    <author>
+      <name>Jiarui Hu</name>
+    </author>
+    <author>
+      <name>Yuyan Wang</name>
+    </author>
+    <author>
+      <name>Jixuan Chen</name>
+    </author>
+    <author>
+      <name>Yuxiao Ye</name>
+    </author>
+    <author>
+      <name>Danyang Zhang</name>
+    </author>
+    <author>
+      <name>Dikang Du</name>
+    </author>
+    <author>
+      <name>Hao Hu</name>
+    </author>
+    <author>
+      <name>Huarong Chen</name>
+    </author>
+    <author>
+      <name>Zaida Zhou</name>
+    </author>
+    <author>
+      <name>Haotian Yao</name>
+    </author>
+    <author>
+      <name>Ziwei Chen</name>
+    </author>
+    <author>
+      <name>Qizheng Gu</name>
+    </author>
+    <author>
+      <name>Yipu Wang</name>
+    </author>
+    <author>
+      <name>Heng Wang</name>
+    </author>
+    <author>
+      <name>Diyi Yang</name>
+    </author>
+    <author>
+      <name>Victor Zhong</name>
+    </author>
+    <author>
+      <name>Flood Sung</name>
+    </author>
+    <author>
+      <name>Y. Charles</name>
+    </author>
+    <author>
+      <name>Zhilin Yang</name>
+    </author>
+    <author>
+      <name>Tao Yu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2512.18552v3</id>
+    <title>Toward Training Superintelligent Software Agents through Self-Play SWE-RL</title>
+    <updated>2026-06-02T06:06:43Z</updated>
+    <link href="https://arxiv.org/abs/2512.18552v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2512.18552v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While current software agents powered by large language models (LLMs) and agentic reinforcement learning (RL) can boost programmer productivity, their training data (e.g., GitHub issues and pull requests) and environments (e.g., pass-to-pass and fail-to-pass tests) heavily depend on human knowledge or curation, posing a fundamental barrier to superintelligence. In this paper, we present Self-play SWE-RL (SSR), a first step toward training paradigms for superintelligent software agents. Our approach takes minimal data assumptions, only requiring access to sandboxed repositories with source code and installed dependencies, with no need for human-labeled issues or tests. Grounded in these real-world codebases, a single LLM agent is trained via reinforcement learning in a self-play setting to iteratively inject and repair software bugs of increasing complexity, with each bug formally specified by a test patch rather than a natural language issue description. On the SWE-bench Verified and SWE-Bench Pro benchmarks, SSR achieves notable self-improvement (+10.4 and +7.8 points, respectively) and consistently outperforms the human-data baseline over the entire training trajectory, despite being evaluated on natural language issues absent from self-play. Our results, albeit early, suggest a path where agents autonomously gather extensive learning experiences from real-world software repositories, ultimately enabling superintelligent systems that exceed human capabilities in understanding how systems are constructed, solving novel challenges, and autonomously creating new software from scratch.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-12-21T00:49:40Z</published>
+    <arxiv:comment>Accepted to ICML 2026</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Yuxiang Wei</name>
+    </author>
+    <author>
+      <name>Zhiqing Sun</name>
+    </author>
+    <author>
+      <name>Emily McMilin</name>
+    </author>
+    <author>
+      <name>Jonas Gehring</name>
+    </author>
+    <author>
+      <name>David Zhang</name>
+    </author>
+    <author>
+      <name>Gabriel Synnaeve</name>
+    </author>
+    <author>
+      <name>Daniel Fried</name>
+    </author>
+    <author>
+      <name>Lingming Zhang</name>
+    </author>
+    <author>
+      <name>Sida Wang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.24855v1</id>
+    <title>OpenThoughts-Agent: Data Recipes for Agentic Models</title>
+    <updated>2026-06-23T17:34:29Z</updated>
+    <link href="https://arxiv.org/abs/2606.24855v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.24855v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic language models dramatically expand the applications of AI yet little is publicly known about how to curate training data for broadly capable agents. Existing open efforts such as SWE-Smith, SERA, and Nemotron-Terminal typically target a single benchmark, leaving open the question of how to train models that generalize across diverse agentic tasks. The OpenThoughts-Agent (OT-Agent) project addresses this gap with a fully open data curation pipeline for training agentic models. We conduct more than 100 controlled ablation experiments to systematically investigate each stage of the pipeline, yielding insights on the importance of task sources and diversity. We then assemble a training set of 100K examples from our pipeline and fine-tune Qwen3-32B on this dataset, which yields an average accuracy of 44.8% across seven agentic benchmarks and a 3.9 percentage point improvement over the strongest existing open data agentic model (Nemotron-Terminal-32B, 40.9%). Moreover, our training data exhibits strong scaling properties, outperforming alternative open datasets at every training set size in compute-controlled comparisons. We publicly release our training sets, data pipeline, experimental data, and models at openthoughts.ai to support future open research on agentic model training.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-23T17:34:29Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Negin Raoof</name>
+    </author>
+    <author>
+      <name>Richard Zhuang</name>
+    </author>
+    <author>
+      <name>Marianna Nezhurina</name>
+    </author>
+    <author>
+      <name>Etash Guha</name>
+    </author>
+    <author>
+      <name>Atula Tejaswi</name>
+    </author>
+    <author>
+      <name>Ryan Marten</name>
+    </author>
+    <author>
+      <name>Charlie F. Ruan</name>
+    </author>
+    <author>
+      <name>Tyler Griggs</name>
+    </author>
+    <author>
+      <name>Alexander Glenn Shaw</name>
+    </author>
+    <author>
+      <name>Hritik Bansal</name>
+    </author>
+    <author>
+      <name>E. Kelly Buchanan</name>
+    </author>
+    <author>
+      <name>Artem Gazizov</name>
+    </author>
+    <author>
+      <name>Reinhard Heckel</name>
+    </author>
+    <author>
+      <name>Chinmay Hegde</name>
+    </author>
+    <author>
+      <name>Sankalp Jajee</name>
+    </author>
+    <author>
+      <name>Daanish Khazi</name>
+    </author>
+    <author>
+      <name>Emmanouil Koukoumidis</name>
+    </author>
+    <author>
+      <name>Xiangyi Li</name>
+    </author>
+    <author>
+      <name>Hange Liu</name>
+    </author>
+    <author>
+      <name>Shlok Natarajan</name>
+    </author>
+    <author>
+      <name>Harsh Raj</name>
+    </author>
+    <author>
+      <name>Nicholas Roberts</name>
+    </author>
+    <author>
+      <name>Ethan Shen</name>
+    </author>
+    <author>
+      <name>Nishad Singhi</name>
+    </author>
+    <author>
+      <name>Michael Siu</name>
+    </author>
+    <author>
+      <name>Ashima Suvarna</name>
+    </author>
+    <author>
+      <name>Hanwen Xing</name>
+    </author>
+    <author>
+      <name>Patrick Yubeaton</name>
+    </author>
+    <author>
+      <name>Robert Zhang</name>
+    </author>
+    <author>
+      <name>Leon Liangyu Chen</name>
+    </author>
+    <author>
+      <name>Xiaokun Chen</name>
+    </author>
+    <author>
+      <name>Steven Dillmann</name>
+    </author>
+    <author>
+      <name>Saadia Gabriel</name>
+    </author>
+    <author>
+      <name>Xunyi Jiang</name>
+    </author>
+    <author>
+      <name>Anurag Kashyap</name>
+    </author>
+    <author>
+      <name>Boxuan Li</name>
+    </author>
+    <author>
+      <name>Yein Park</name>
+    </author>
+    <author>
+      <name>Minh Pham</name>
+    </author>
+    <author>
+      <name>Sujay Sanghavi</name>
+    </author>
+    <author>
+      <name>Lin Shi</name>
+    </author>
+    <author>
+      <name>Ke Sun</name>
+    </author>
+    <author>
+      <name>Yixin Wang</name>
+    </author>
+    <author>
+      <name>Zhiwei Xu</name>
+    </author>
+    <author>
+      <name>Erica Zhang</name>
+    </author>
+    <author>
+      <name>Siyan Zhao</name>
+    </author>
+    <author>
+      <name>Wanjia Zhao</name>
+    </author>
+    <author>
+      <name>Jenia Jitsev</name>
+    </author>
+    <author>
+      <name>Alex Dimakis</name>
+    </author>
+    <author>
+      <name>Benjamin Feuer</name>
+    </author>
+    <author>
+      <name>Ludwig Schmidt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2502.18449v2</id>
+    <title>SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution</title>
+    <updated>2025-12-01T00:16:59Z</updated>
+    <link href="https://arxiv.org/abs/2502.18449v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2502.18449v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent DeepSeek-R1 release has demonstrated the immense potential of reinforcement learning (RL) in enhancing the general reasoning capabilities of large language models (LLMs). While DeepSeek-R1 and other follow-up work primarily focus on applying RL to competitive coding and math problems, this paper introduces SWE-RL, the first approach to scale RL-based LLM reasoning for real-world software engineering. Leveraging a lightweight rule-based reward (e.g., the similarity score between ground-truth and LLM-generated solutions), SWE-RL enables LLMs to autonomously recover a developer's reasoning processes and solutions by learning from extensive open-source software evolution data -- the record of a software's entire lifecycle, including its code snapshots, code changes, and events such as issues and pull requests. Trained on top of Llama 3, our resulting reasoning model, Llama3-SWE-RL-70B, achieves a 41.0% solve rate on SWE-bench Verified -- a human-verified collection of real-world GitHub issues. To our knowledge, this is the best performance reported for medium-sized (&lt;100B) LLMs to date, even comparable to leading proprietary LLMs like GPT-4o. Surprisingly, despite performing RL solely on software evolution data, Llama3-SWE-RL has even emerged with generalized reasoning skills. For example, it shows improved results on five out-of-domain tasks, namely, function coding, library use, code reasoning, mathematics, and general language understanding, whereas a supervised-finetuning baseline even leads to performance degradation on average. Overall, SWE-RL opens up a new direction to improve the reasoning capabilities of LLMs through reinforcement learning on massive software engineering data.</summary>
+    <category term="cs.SE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-02-25T18:45:04Z</published>
+    <arxiv:comment>Accepted to NeurIPS 2025 Main Track</arxiv:comment>
+    <arxiv:primary_category term="cs.SE"/>
+    <author>
+      <name>Yuxiang Wei</name>
+    </author>
+    <author>
+      <name>Olivier Duchenne</name>
+    </author>
+    <author>
+      <name>Jade Copet</name>
+    </author>
+    <author>
+      <name>Quentin Carbonneaux</name>
+    </author>
+    <author>
+      <name>Lingming Zhang</name>
+    </author>
+    <author>
+      <name>Daniel Fried</name>
+    </author>
+    <author>
+      <name>Gabriel Synnaeve</name>
+    </author>
+    <author>
+      <name>Rishabh Singh</name>
+    </author>
+    <author>
+      <name>Sida I. Wang</name>
+    </author>
+  </entry>
+</feed>

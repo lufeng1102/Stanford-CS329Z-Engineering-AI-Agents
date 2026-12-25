@@ -1,0 +1,17 @@
+........................................................................ [ 23%]
+........................................................................ [ 47%]
+........................................................................ [ 71%]
+........................................................................ [ 94%]
+................                                                         [100%]
+============================= slowest 10 durations =============================
+1.81s call     tests/test_bm25.py::test_archive_build_time
+1.06s call     tests/test_terminal.py::test_timeout_is_an_observation_and_the_run_continues
+1.04s call     tests/test_search_docs.py::test_search_results_have_the_right_shape_and_point_to_real_documents[parental leave]
+0.17s setup    tests/test_bm25.py::test_archive_build_time
+0.16s call     tests/test_bm25.py::test_search_reads_only_matching_documents
+0.14s call     tests/test_terminal.py::test_large_output_stays_within_the_context_budget[16000]
+0.13s call     tests/test_terminal.py::test_large_output_stays_within_the_context_budget[6000]
+0.06s call     tests/test_guardrails.py::test_tool_output_cannot_change_mode_or_rules
+0.06s call     tests/test_bm25.py::test_archive_recall_at_10
+0.05s call     tests/test_terminal.py::test_exit_code_and_stderr_are_visible
+304 passed, 13 deselected in 5.72s

@@ -1,0 +1,24 @@
+HTTP/2 403 
+date: Sat, 31 Oct 2026 15:27:03 GMT
+content-type: text/html; charset=UTF-8
+content-length: 9771
+accept-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+cf-mitigated: challenge
+x-frame-options: SAMEORIGIN
+server: cloudflare
+critical-ch: Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA
+cross-origin-embedder-policy: require-corp
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+origin-agent-cluster: ?1
+permissions-policy: accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*
+referrer-policy: same-origin
+server-timing: chlray;desc="a533ae7c7f86fdfc"
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+set-cookie: __cf_bm=FVTRdgaLjzSY05gwA5aGrQWi_4NozcIGyrBKNQEY.1U-1793460423.11634-1.0.1.1-6SyZzBagX2vUlTPKhITIbBTGTcba2_pC7i5L6qj18DXAAS9OUvmfdJP_bmluogNsEHELJ8DoleE6st5My.sRPRveP1xN8r7w52Rq7Wi89FLbgsa2mqhedJJiWAqxD0xg; HttpOnly; SameSite=None; Secure; Path=/; Domain=openai.com; Expires=Sat, 31 Oct 2026 15:57:03 GMT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=CIaWpnROPA7CaLuZhKNEzyCzyinlgKLEpiIFGziNk%2FX%2FDSpZt3%2BTcOc2K8G4GO7foWL7dtG3Py%2FvzfiZlLIxTucVYeQowY7NUGhHrUc%2BHjZpDwnKDiY4Aa6utbs%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+cf-ray: a533ae7c7f86fdfc-SIN
+alt-svc: h3=":443"; ma=86400
+

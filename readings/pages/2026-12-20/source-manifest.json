@@ -1,0 +1,279 @@
+{
+  "captured_date": "2026-12-20",
+  "captured_at": "2026-12-20T23:41:11+08:00",
+  "timezone": "Asia/Shanghai",
+  "sources": [
+    {
+      "url": "https://cs329z.stanford.edu/",
+      "path": "index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 42820,
+      "sha256": "ad8f3d94012ef9803588ab7efc1dfb157b220d47c2477e95774783e53b482d4c",
+      "last_modified": "Sun, 20 Dec 2026 05:58:47 GMT"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/",
+      "path": "slides-index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 4209,
+      "sha256": "556b81b0016be7a793dff2c15d2c188d711e32fc433dee733f9b1dd50890f192",
+      "last_modified": null,
+      "listing": [
+        "lecture01.pdf",
+        "lecture02.pdf",
+        "lecture03.pdf",
+        "lecture04.pdf",
+        "lecture05.pdf",
+        "lecture06.pdf",
+        "lecture07.pdf",
+        "lecture08.pdf",
+        "lecture09.pdf",
+        "lecture10.pdf",
+        "lecture11.pdf",
+        "lecture12.pdf",
+        "lecture13.pdf",
+        "lecture15.pdf",
+        "lecture17.pdf",
+        "lecture18.pdf",
+        "lecture19.pdf"
+      ]
+    },
+    {
+      "url": "https://cs329z.stanford.edu/logistics.html",
+      "path": "logistics.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 11955,
+      "sha256": "12e76d81db89bece21fc05205f5dda05cdf3d4cbacc9ef7882a353e552686c71",
+      "last_modified": "Sun, 20 Dec 2026 05:58:47 GMT"
+    },
+    {
+      "url": "https://cs329z.stanford.edu/project.html",
+      "path": null,
+      "status": "refresh_failed",
+      "error": "TLS handshake timed out in this environment"
+    }
+  ],
+  "diff_vs_2026_12_13": {
+    "slides": "no change: official listing L1-L13, L15, L17-L19; all 17 are local",
+    "official_schedule_readings": "no change; all 38 unique arXiv reading IDs match local PDFs, and non-arXiv reading links resolve to local records",
+    "deadlines": "no change from Dec 4 snapshot",
+    "video_links": "19, same set recorded Dec 13; L19 Proactive Agents is included"
+  },
+  "slide_inline_citation_audit": {
+    "sampled_lectures": [
+      "lecture01.pdf",
+      "lecture02.pdf",
+      "lecture04.pdf",
+      "lecture17.pdf"
+    ],
+    "newly_collected_papers": [
+      {
+        "path": "readings/papers/06-safety/2401.10019-r-judge.pdf",
+        "bytes": 1431044,
+        "sha256": "8d7ceeb57178754160e2c14bfb732eb9eec7a21ae91a7f35c8caf56b140e7b1f",
+        "pages": 24
+      },
+      {
+        "path": "readings/papers/06-safety/2406.13843-generative-ai-misuse-taxonomy.pdf",
+        "bytes": 800432,
+        "sha256": "4d7d8f4a26c1752e7604df176ebe339a4395f68bc00454cecbf2f3ead130b80b",
+        "pages": 29
+      },
+      {
+        "path": "readings/papers/07-applications/05-general-agent-benchmarks/2510.22780-ai-agents-human-workflows.pdf",
+        "bytes": 5840855,
+        "sha256": "b56d8fe1f50dbbb88fc79501ec903517ad71e0e3d933c20ce5447326aa581afd",
+        "pages": 36
+      },
+      {
+        "path": "readings/papers/06-safety/2609.20812-overclaiming-propensity.pdf",
+        "bytes": 889776,
+        "sha256": "d6741be3aa68bd828642b7f4e362089ccb9f33bb39689e14c95f9bd5db6df783",
+        "pages": 28
+      },
+      {
+        "path": "readings/papers/06-safety/2411.02391-vl-agent-popups.pdf",
+        "bytes": 2992525,
+        "sha256": "204ba54c45e9dea6de14355b4157f93dc0be1b2f9f677b5079c524d2c28a3eaa",
+        "pages": 14
+      },
+      {
+        "path": "readings/papers/06-safety/2506.08837-prompt-injection-defense-patterns.pdf",
+        "bytes": 1358914,
+        "sha256": "3e445ecb3d02251ad6a6fd2d9e8f6cde720dbf089a400468bc241896e75490f6",
+        "pages": 32
+      },
+      {
+        "path": "readings/papers/06-safety/2503.18813-camel-prompt-injection-defense.pdf",
+        "bytes": 5531725,
+        "sha256": "f0c8aa7efcb5b17ff915a0d11bb3ce9ff224dde8c2da79c50a5fc8117fd69410",
+        "pages": 125
+      },
+      {
+        "path": "readings/papers/06-safety/2406.13352-agentdojo.pdf",
+        "bytes": 1042076,
+        "sha256": "349884fffbf43282591c5accffd57bb651632f38e412fe303114941bdd111b05",
+        "pages": 26
+      },
+      {
+        "path": "readings/papers/06-safety/2409.11295-eia-environment-injection.pdf",
+        "bytes": 7415035,
+        "sha256": "39f4dd83b569f216275dbbfc6b3ab7997c79ed9c0aeb7026b4ccd8e25fd1cabe",
+        "pages": 32
+      },
+      {
+        "path": "readings/papers/01-foundations-llms/2406.11794-datacomp-lm.pdf",
+        "bytes": 1656647,
+        "sha256": "af8fc884ccd601f8c6fbbba8f8e381de652fce1233949c0c64f64b4ab4b0f5b2",
+        "pages": 89
+      },
+      {
+        "path": "readings/papers/02-rag/2402.07867-poisonedrag.pdf",
+        "bytes": 1079052,
+        "sha256": "f4ff19ff52ac2f861c9cfa4035b0e265a8ba1e08b6752e8ad931df411f8bdfce",
+        "pages": 30
+      },
+      {
+        "path": "readings/papers/06-safety/2302.12173-indirect-prompt-injection.pdf",
+        "bytes": 7306999,
+        "sha256": "428e23e8c7e4f89310e113e38d082b3f65548a8b887188ebc536099061800e81",
+        "pages": 33
+      },
+      {
+        "path": "readings/papers/06-safety/2505.06120-multiturn-conversation.pdf",
+        "bytes": 1865505,
+        "sha256": "3f0b0783a92df6657b8707c41657869029429412a2aff50c7c1a85f6217c6b2e",
+        "pages": 36
+      },
+      {
+        "path": "readings/papers/06-safety/2309.15817-lm-emulated-agent-sandbox.pdf",
+        "bytes": 2712591,
+        "sha256": "2d746c512086bd47084e616a0848c6dd25052dfe8b6da64e42e4c5e2f0050722",
+        "pages": 70
+      },
+      {
+        "path": "readings/papers/06-safety/2510.09023-adaptive-jailbreak-attacks.pdf",
+        "bytes": 2134469,
+        "sha256": "5067f88c7c14a007c205a452e8cdc5bcbf2e87f0958efcc620aa23c81465a9c3",
+        "pages": 29
+      },
+      {
+        "path": "readings/papers/06-safety/2410.09024-agentharm.pdf",
+        "bytes": 1054913,
+        "sha256": "1f3bbfa41e9e8d0c1218fba19af5a7b9cffc04a1d9fba8b739ce57b080489560",
+        "pages": 36
+      },
+      {
+        "path": "readings/papers/06-safety/2609.24967-emergent-agent-collusion.pdf",
+        "bytes": 1190351,
+        "sha256": "95127141d5d92c720d5e95b7cd151b72e3a760b3283b5681f9fc1c4676d5d37b",
+        "pages": 53
+      },
+      {
+        "path": "readings/papers/06-safety/2503.11926-monitoring-reasoning-misbehavior.pdf",
+        "bytes": 5643216,
+        "sha256": "2547162c549d70e02beca2687903a8fce75fd950269a3ee479d5b8ebbb53ff38",
+        "pages": 39
+      }
+    ],
+    "citation_audit_note": "readings/notes/slides-inline-citations-audit-2026-12-20.md",
+    "remaining_reference_types": [
+      "L15 lecture15.pdf has 11 named non-arXiv paper citations still not mirrored; see readings/notes/w8-data-evaluation-paper-index.md for titles and page numbers",
+      "L12 slide notes still list CWM, EEF and Orchard as not locally mirrored",
+      "L19 cites Horvitz 1999 and Conant & Ashby 1970 works not available as local PDFs, and Card, Moran & Newell 1983 is a book",
+      "Some slide case labels lack complete bibliographic metadata"
+    ],
+    "image_credit_papers_collected": [
+      {
+        "path": "readings/papers/01-foundations-llms/2005.14165-gpt3-few-shot-learners.pdf",
+        "bytes": 6768044,
+        "pages": 75,
+        "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83"
+      },
+      {
+        "path": "readings/papers/01-foundations-llms/2203.14465-star-bootstrapping-reasoning.pdf",
+        "bytes": 771851,
+        "pages": 30,
+        "sha256": "d22a472fce2631755849988a78d78ad6d80999166eb4bac4f5315c97dfdf6d9a"
+      },
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2309.03409-llms-as-optimizers.pdf",
+        "bytes": 1594288,
+        "pages": 42,
+        "sha256": "61c8493c964f6d4436f69ae63ff52d3a91540708e9387615f3a8f034bab081c0"
+      },
+      {
+        "path": "readings/papers/03-building-agents/2310.05915-fireact-agent-finetuning.pdf",
+        "bytes": 785239,
+        "pages": 28,
+        "sha256": "f25210a50e197285f404c5a17e437fa93c21f3ab6a9db8687985b6d8613a773f"
+      },
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2406.07496-textgrad.pdf",
+        "bytes": 1336878,
+        "pages": 41,
+        "sha256": "9cbfd5c78ad69e2a8363e76d6774f3e6b5e68f46b409d8b560e98276a985b428"
+      },
+      {
+        "path": "readings/papers/06-safety/2410.17127-papillon-privacy-preservation.pdf",
+        "bytes": 871714,
+        "pages": 20,
+        "sha256": "0757c1deea115dd243925e77291ed935448d29fe83176f9c06aed28d8a7d5091"
+      },
+      {
+        "path": "readings/papers/01-foundations-llms/2501.12948-deepseek-r1.pdf",
+        "bytes": 5034998,
+        "pages": 86,
+        "sha256": "b191b0a365a64b4ab2791d117069ed17a2933d03554a662ced58b37df52018f4"
+      },
+      {
+        "path": "readings/papers/07-applications/04-proactive-agents/2505.22954-darwin-godel-machine.pdf",
+        "bytes": 3825399,
+        "pages": 72,
+        "sha256": "13ff4abe0c7ad4a7dd3b4876d19a8bf940e39e70dabbf06065aa774a6c3457de"
+      },
+      {
+        "path": "readings/papers/01-foundations-llms/2510.01171-verbalized-sampling.pdf",
+        "bytes": 12246083,
+        "pages": 83,
+        "sha256": "b93019722dcfd841279113c91d9fb812d71090e0158d30899db89c77a1900a64"
+      },
+      {
+        "path": "readings/papers/05-data-evaluation/2510.22954-artificial-hivemind.pdf",
+        "bytes": 19683877,
+        "pages": 70,
+        "sha256": "c1ac82916d2f76aa501e96a50466030d432c67eec42fdb8ddc11344f83a152fe"
+      },
+      {
+        "path": "readings/papers/01-foundations-llms/2606.24855-openthoughts-agent.pdf",
+        "bytes": 2550856,
+        "pages": 36,
+        "sha256": "0ce7e6e5fe8e3d68c3cc134f97ff89e50ce0f484a9d5442279838e299433981a"
+      }
+    ]
+  },
+  "web_sources_collected": [
+    "web/metr-openai-huggingface-incident.html",
+    "web/anthropic-agentic-misalignment.html"
+  ],
+  "verification": {
+    "slide_files_match_official_listing": true,
+    "scheduled_reading_arxiv_coverage": "38/38",
+    "local_markdown_relative_links_checked": false,
+    "youtube_playback_checked": false,
+    "full_slide_arxiv_id_scan": {
+      "unique_ids_detected": 74,
+      "matched_local_pdf": 74,
+      "unmatched_ids": []
+    },
+    "slide_pdf_count_official_and_local": 17,
+    "new_papers_from_slide_citations_total": 29,
+    "paper_pdf_count_after_collection": 192,
+    "verified_on": "2026-12-21"
+  },
+  "followup_collected_at": "2026-12-21",
+  "followup_note": "11 slide image-credit PDFs were added on Dec 21 after the Dec 20 official-site snapshot."
+}

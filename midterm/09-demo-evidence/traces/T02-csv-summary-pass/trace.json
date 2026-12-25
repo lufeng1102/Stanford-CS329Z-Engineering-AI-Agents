@@ -1,0 +1,28 @@
+{
+  "attempt_manifest": {
+    "artifacts_dir": "artifacts",
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "wrote summary.json",
+    "stop_reason": "success",
+    "task_id": "T02-csv-summary",
+    "timed_out": false
+  },
+  "events": [
+    {
+      "action": "inspect data.csv",
+      "observation": "3 valid rows",
+      "turn": 1
+    },
+    {
+      "action": "write summary.json",
+      "observation": "artifact saved",
+      "turn": 2
+    }
+  ],
+  "final_output": "wrote summary.json",
+  "request": "检查 CSV 并输出摘要。",
+  "stop_reason": "success",
+  "task_id": "T02-csv-summary",
+  "trace_version": "raw-trace-0.1"
+}

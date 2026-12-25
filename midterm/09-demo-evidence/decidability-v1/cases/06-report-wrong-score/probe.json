@@ -1,0 +1,23 @@
+{
+  "binary_reward_consistent": true,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "04-scorer/code_scorer.py",
+    "--task-file",
+    "03-tasks.json",
+    "--task-id",
+    "T04-report-evidence",
+    "--attempt",
+    "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/06-report-wrong-score/attempt.json"
+  ],
+  "desired_pass": false,
+  "failure_codes": [],
+  "observed_status": "pass",
+  "origin": "injected_audit_fixture",
+  "policy_match": false,
+  "probe_id": "06-report-wrong-score",
+  "replay_identical": true,
+  "scope": "request requires score=1, not score=10",
+  "score": 1.0,
+  "task_id": "T04-report-evidence"
+}

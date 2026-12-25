@@ -1,0 +1,51 @@
+{
+  "captured_date": "2026-10-31",
+  "timezone": "Asia/Shanghai",
+  "source_repository": "https://github.com/cs329z/cs329z.github.io",
+  "commit": "0525178b508b833fa943e688ef1f690cefdd1ce5",
+  "direct_home_status": "TLS connection timeout; used official repository source, not a live rendered-page verification",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/0525178b508b833fa943e688ef1f690cefdd1ce5/data/schedule.json",
+      "path": "readings/pages/2026-10-31/data/schedule.json",
+      "sha256": "04865272f607da8290cf7784185286746905fd16a0cc5df55a5cf1c2e9e6ad27",
+      "bytes": 20494,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/0525178b508b833fa943e688ef1f690cefdd1ce5/data/deadlines.json",
+      "path": "readings/pages/2026-10-31/data/deadlines.json",
+      "sha256": "d3d1ef0811862474d6150e78bc2ac2336be989d20cf995472c1ea08815939015",
+      "bytes": 1225,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/0525178b508b833fa943e688ef1f690cefdd1ce5/pages/logistics.md",
+      "path": "readings/pages/2026-10-31/pages/logistics.md",
+      "sha256": "5a97b42d3757033fb0de16f7d742237b4cac4a8d482eef7722cf01d6e98d09b0",
+      "bytes": 4744,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/0525178b508b833fa943e688ef1f690cefdd1ce5/pages/coursework.md",
+      "path": "readings/pages/2026-10-31/pages/coursework.md",
+      "sha256": "7b1e91240fd9595391f927ae4a9f9c674d1c964e3eb0f14185f33b759509472f",
+      "bytes": 2525,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/0525178b508b833fa943e688ef1f690cefdd1ce5/pages/project.md",
+      "path": "readings/pages/2026-10-31/pages/project.md",
+      "sha256": "a408cd7bb29964a813c4b8e0fdf9ba7770fc5f5516f6e86440108e6ce272214a",
+      "bytes": 10684,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/0525178b508b833fa943e688ef1f690cefdd1ce5/templates/index.html",
+      "path": "readings/pages/2026-10-31/templates/index.html",
+      "sha256": "76d9873aae94be649ed1566eaab2de55a81532820e961d5e0d14de9b61572450",
+      "bytes": 5917,
+      "status": "downloaded"
+    }
+  ]
+}

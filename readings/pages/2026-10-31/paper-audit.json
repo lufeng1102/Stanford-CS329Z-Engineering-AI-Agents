@@ -1,0 +1,565 @@
+[
+  {
+    "arxiv_id": "2407.01502",
+    "url": "https://arxiv.org/pdf/2407.01502",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [],
+    "match": null
+  },
+  {
+    "arxiv_id": "1706.03762",
+    "url": "https://arxiv.org/pdf/1706.03762",
+    "curl_exit": 0,
+    "remote_sha256": "2dec5e68ae1f3fd90a82678deab4944bef4114beab661b04bd8b9ee725273072",
+    "headers": "HTTP/2 200 \naccess-control-allow-origin: *\nlink: <https://arxiv.org/pdf/1706.03762>; rel='canonical'\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nserver: Google Frontend\nlast-modified: Fri, 12 Apr 2024 23:47:34 GMT\netag: \"sha256:2dec5e68ae1f3fd90a82678deab4944bef4114beab661b04bd8b9ee725273072\"\ncontent-type: application/pdf\nx-cloud-trace-context: 73ab69f6e2ce210c6da32a3b88dfaa51\ncontent-disposition: inline; filename=\"1706.03762v7.pdf\"\naccept-ranges: bytes\ndate: Sat, 31 Oct 2026 15:21:44 GMT\nage: 1923766\nx-served-by: cache-lga-kjfk8660030-LGA, cache-lga-kjfk8660030-LGA, cache-lga-kjfk8660030-LGA, cache-nrt-rjtf7700039-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460104.112969,VS0,VE2\ncontent-length: 2215244\n\n",
+    "local": [
+      {
+        "path": "readings/papers/01-foundations-llms/1706.03762-attention-is-all-you-need.pdf",
+        "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+        "bytes": 2215244
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2006.16236",
+    "url": "https://arxiv.org/pdf/2006.16236",
+    "curl_exit": 0,
+    "remote_sha256": "67cbdb010af56b0b71c1bc9f93a5850860235b16ee61459a646b2909dedfa974",
+    "headers": "HTTP/2 200 \naccess-control-allow-origin: *\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2006.16236v3.pdf\"\nlink: <https://arxiv.org/pdf/2006.16236>; rel='canonical'\nserver: Google Frontend\netag: \"sha256:67cbdb010af56b0b71c1bc9f93a5850860235b16ee61459a646b2909dedfa974\"\nlast-modified: Mon, 23 Jan 2023 05:43:51 GMT\nx-cloud-trace-context: 9a2cad8dffa52672826697764cf32849\naccept-ranges: bytes\nage: 714222\ndate: Sat, 31 Oct 2026 15:21:44 GMT\nx-served-by: cache-lga-kjfk8660051-LGA, cache-lga-kjfk8660051-LGA, cache-lga-kjfk8660038-LGA, cache-nrt-rjaa8190069-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460104.296354,VS0,VE1\ncontent-length: 1728131\n\n",
+    "local": [
+      {
+        "path": "readings/papers/01-foundations-llms/2006.16236-transformers-are-rnns-linear-attention.pdf",
+        "sha256": "2e655ef4a8d85428b576c8e0827d68f1c97950318ba03c9887c5b019a9a332fd",
+        "bytes": 1728131
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2005.11401",
+    "url": "https://arxiv.org/pdf/2005.11401",
+    "curl_exit": 0,
+    "remote_sha256": null,
+    "headers": "HTTP/2 200 \nx-cloud-trace-context: 39fdf348e9eab4154b6b201d91892ba4\naccess-control-allow-origin: *\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2005.11401v4.pdf\"\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\netag: CIOBz8T23PwCEAE=\nlast-modified: Mon, 23 Jan 2023 05:09:49 GMT\nlink: <https://arxiv.org/pdf/2005.11401>; rel='canonical'\nserver: Google Frontend\naccept-ranges: bytes\nage: 1923187\ndate: Sat, 31 Oct 2026 15:21:47 GMT\nx-served-by: cache-lga21949-LGA, cache-lga21949-LGA, cache-lga21927-LGA, cache-nrt-rjaa8190058-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460108.858495,VS0,VE1\ncontent-length: 885323\n\n",
+    "local": [
+      {
+        "path": "readings/papers/02-rag/2005.11401-rag.pdf",
+        "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+        "bytes": 885323
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2004.04906",
+    "url": "https://arxiv.org/pdf/2004.04906",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [
+      {
+        "path": "readings/papers/02-rag/2004.04906-dpr-dense-passage-retrieval.pdf",
+        "sha256": "3e67fc1a9977715acf722d85f0b7d124b03715e975f6310a4d6c12094190912f",
+        "bytes": 383508
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2004.12832",
+    "url": "https://arxiv.org/pdf/2004.12832",
+    "curl_exit": 0,
+    "remote_sha256": "ec3a01ae18cda4a583876b9aa4ada431874758b3a10499a828b9b7014c3153a6",
+    "headers": "HTTP/2 200 \nx-cloud-trace-context: 6a71b27d9c0dd4c946714b9132a6693a\nlast-modified: Mon, 23 Jan 2023 04:49:06 GMT\naccess-control-allow-origin: *\ncontent-type: application/pdf\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlink: <https://arxiv.org/pdf/2004.12832>; rel='canonical'\nserver: Google Frontend\netag: \"sha256:ec3a01ae18cda4a583876b9aa4ada431874758b3a10499a828b9b7014c3153a6\"\ncontent-disposition: inline; filename=\"2004.12832v2.pdf\"\naccept-ranges: bytes\nage: 707322\ndate: Sat, 31 Oct 2026 15:21:50 GMT\nx-served-by: cache-lga-kjfk8660030-LGA, cache-lga-kjfk8660030-LGA, cache-lga-kjfk8660046-LGA, cache-nrt-rjtf7700024-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460110.232809,VS0,VE1\ncontent-length: 4918165\n\n",
+    "local": [
+      {
+        "path": "readings/papers/02-rag/2004.12832-colbert.pdf",
+        "sha256": "1299449c28ceea81fbd2206873c574c0a53d94dd445e3c5708f210afafc1765c",
+        "bytes": 4913740
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2302.04761",
+    "url": "https://arxiv.org/pdf/2302.04761",
+    "curl_exit": 0,
+    "remote_sha256": null,
+    "headers": "HTTP/2 200 \nserver: Google Frontend\nlast-modified: Fri, 10 Feb 2023 21:49:17 GMT\naccess-control-allow-origin: *\nlink: <https://arxiv.org/pdf/2302.04761>; rel='canonical'\netag: CJCxx8D3i/0CEAE=\ncontent-type: application/pdf\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nx-cloud-trace-context: 6f903b976d76b8752ce2a4f333a53d20\ncontent-disposition: inline; filename=\"2302.04761v1.pdf\"\naccept-ranges: bytes\nage: 799942\ndate: Sat, 31 Oct 2026 15:21:46 GMT\nx-served-by: cache-lga-kjfk8660021-LGA, cache-lga-kjfk8660021-LGA, cache-lga-kjfk8660040-LGA, cache-nrt-rjtf7700079-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460106.119385,VS0,VE1\ncontent-length: 657966\n\n",
+    "local": [
+      {
+        "path": "readings/papers/01-foundations-llms/2302.04761-toolformer.pdf",
+        "sha256": "6d7483d94653008e40c2058a1c22441c92e3713dae278b6361e8efc447c99522",
+        "bytes": 657966
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2305.15334",
+    "url": "https://arxiv.org/pdf/2305.15334",
+    "curl_exit": 0,
+    "remote_sha256": "01b25fa406134ce447b07ac077cb5d1b012e1abffe18ce3dec368609f9dc3e73",
+    "headers": "HTTP/2 200 \netag: \"sha256:01b25fa406134ce447b07ac077cb5d1b012e1abffe18ce3dec368609f9dc3e73\"\naccess-control-allow-origin: *\nserver: Google Frontend\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Sat, 27 May 2023 00:03:17 GMT\nx-cloud-trace-context: 9ec59960714547c0eb476fba0a1ae2ce\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2305.15334v1.pdf\"\nlink: <https://arxiv.org/pdf/2305.15334>; rel='canonical'\naccept-ranges: bytes\nage: 389450\ndate: Sat, 31 Oct 2026 15:21:54 GMT\nx-served-by: cache-lga-kjfk8660020-LGA, cache-lga-kjfk8660020-LGA, cache-lga-kjfk8660047-LGA, cache-nrt-rjtf7700042-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460114.127935,VS0,VE5\ncontent-length: 1247664\n\n",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2305.15334-gorilla.pdf",
+        "sha256": "1aeae54095cdae3a3ebaa29f7af0919d666e0c87d961848ae85b991b3c022718",
+        "bytes": 1247664
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2310.03714",
+    "url": "https://arxiv.org/pdf/2310.03714",
+    "curl_exit": 0,
+    "remote_sha256": null,
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlast-modified: Fri, 06 Oct 2023 01:17:30 GMT\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-disposition: inline; filename=\"2310.03714v1.pdf\"\nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2310.03714>; rel='canonical'\netag: CMW34oig4IEDEAI=\naccess-control-allow-origin: *\nx-cloud-trace-context: 6fd21dd838b1a76eb205833c8705bfbb\naccept-ranges: bytes\nage: 1910940\ndate: Sat, 31 Oct 2026 15:21:51 GMT\nx-served-by: cache-lga21986-LGA, cache-lga21986-LGA, cache-lga21963-LGA, cache-nrt-rjtf7700061-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460112.810739,VS0,VE1\ncontent-length: 460814\n\n",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2310.03714-dspy.pdf",
+        "sha256": "54d5df19c41878222671c38385184d8602c9355d1fcc3d1c918b69ad797f47f8",
+        "bytes": 507203
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2210.03629",
+    "url": "https://arxiv.org/pdf/2210.03629",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2210.03629-react.pdf",
+        "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+        "bytes": 633805
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2303.11366",
+    "url": "https://arxiv.org/pdf/2303.11366",
+    "curl_exit": 0,
+    "remote_sha256": null,
+    "headers": "HTTP/2 200 \nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Wed, 11 Oct 2023 01:19:19 GMT\nlink: <https://arxiv.org/pdf/2303.11366>; rel='canonical'\nserver: Google Frontend\ncontent-disposition: inline; filename=\"2303.11366v4.pdf\"\nx-cloud-trace-context: f4f31bf841f6341eaefb126cd95c66e6\naccess-control-allow-origin: *\ncontent-type: application/pdf\netag: CN+Ypubp7IEDEAI=\naccept-ranges: bytes\nage: 801960\ndate: Sat, 31 Oct 2026 15:21:54 GMT\nx-served-by: cache-lga21986-LGA, cache-lga21986-LGA, cache-lga21936-LGA, cache-nrt-rjtf7700062-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460115.904980,VS0,VE1\ncontent-length: 591097\n\n",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2303.11366-reflexion.pdf",
+        "sha256": "6059b6f89fea9959bd3dab553fbb97756a3dfb1b15e3cbab2fbf3ab6664333bd",
+        "bytes": 591097
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2402.01030",
+    "url": "https://arxiv.org/pdf/2402.01030",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2402.01030-codeact.pdf",
+        "sha256": "749a45e36cf89fc7e1b701a2a72f6609ce8d3697577ceb0fff5ce9339ce8539e",
+        "bytes": 4345392
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2309.02427",
+    "url": "https://arxiv.org/pdf/2309.02427",
+    "curl_exit": 0,
+    "remote_sha256": "ead88ac64fefff32cf06e79f9529665a9cd0b6b6696c203855626381292d988e",
+    "headers": "HTTP/2 200 \nlink: <https://arxiv.org/pdf/2309.02427>; rel='canonical'\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\netag: \"sha256:ead88ac64fefff32cf06e79f9529665a9cd0b6b6696c203855626381292d988e\"\naccess-control-allow-origin: *\nx-cloud-trace-context: cdf6364b9091587471190d2c6c6b04ee\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2309.02427v3.pdf\"\nlast-modified: Mon, 18 Mar 2024 02:33:53 GMT\nserver: Google Frontend\naccept-ranges: bytes\nage: 485552\ndate: Sat, 31 Oct 2026 15:21:53 GMT\nx-served-by: cache-lga21924-LGA, cache-lga21924-LGA, cache-lga21971-LGA, cache-nrt-rjtf7700078-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460114.862670,VS0,VE1\ncontent-length: 2785564\n\n",
+    "local": [
+      {
+        "path": "readings/papers/general/2309.02427-cognitive-architectures-for-language-agents.pdf",
+        "sha256": "fd93d2ef1b94f963b652136b8c792b01d7326d861f5ce918926c043934a48dbe",
+        "bytes": 2785564
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2310.08560",
+    "url": "https://arxiv.org/pdf/2310.08560",
+    "curl_exit": 0,
+    "remote_sha256": null,
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlast-modified: Tue, 13 Feb 2024 03:20:13 GMT\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-disposition: inline; filename=\"2310.08560v2.pdf\"\nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2310.08560>; rel='canonical'\netag: CMWM//qtp4QDEAI=\naccess-control-allow-origin: *\nx-cloud-trace-context: ff5e188ce46a7b31db21ed6af9fcba04\naccept-ranges: bytes\nage: 1473838\ndate: Sat, 31 Oct 2026 15:21:54 GMT\nx-served-by: cache-lga21950-LGA, cache-lga21950-LGA, cache-lga21963-LGA, cache-nrt-rjtf7700030-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460115.917517,VS0,VE1\ncontent-length: 663708\n\n",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2310.08560-memgpt.pdf",
+        "sha256": "9f674bcff69c86f11c813dcfad613d8841f5f8ed17979e3c4df06a91df7762e0",
+        "bytes": 663708
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2304.03442",
+    "url": "https://arxiv.org/pdf/2304.03442",
+    "curl_exit": 0,
+    "remote_sha256": "4ad34be24cf3e791169359b816c39706c091abd8489a173e606a9bde2dde3451",
+    "headers": "HTTP/2 200 \nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Sat, 12 Aug 2023 00:01:28 GMT\netag: \"sha256:4ad34be24cf3e791169359b816c39706c091abd8489a173e606a9bde2dde3451\"\nlink: <https://arxiv.org/pdf/2304.03442>; rel='canonical'\nserver: Google Frontend\ncontent-disposition: inline; filename=\"2304.03442v2.pdf\"\nx-cloud-trace-context: c6674890448900844ab7de5244eb3e60\ncontent-type: application/pdf\naccess-control-allow-origin: *\naccept-ranges: bytes\nage: 487528\ndate: Sat, 31 Oct 2026 15:21:55 GMT\nx-served-by: cache-lga21956-LGA, cache-lga21956-LGA, cache-lga21965-LGA, cache-nrt-rjtf7700108-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460115.165083,VS0,VE1\ncontent-length: 11947867\n\n",
+    "local": [
+      {
+        "path": "readings/papers/03-building-agents/2304.03442-generative-agents.pdf",
+        "sha256": "1b31e77fb24d25d7598f2c49e955d12a28b95a6dabad34acdac40f44bfb7a139",
+        "bytes": 11947867
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2308.08155",
+    "url": "https://arxiv.org/pdf/2308.08155",
+    "curl_exit": 0,
+    "remote_sha256": "533a17922575b985357874b4645702e45e1d3cf0f405f1bcf7f679ac5b7b7a3b",
+    "headers": "HTTP/2 200 \nlast-modified: Thu, 05 Oct 2023 01:15:20 GMT\netag: \"sha256:533a17922575b985357874b4645702e45e1d3cf0f405f1bcf7f679ac5b7b7a3b\"\naccess-control-allow-origin: *\nx-cloud-trace-context: 28afeab1aecb15b3bc210c6db71649d0\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2308.08155v2.pdf\"\nlink: <https://arxiv.org/pdf/2308.08155>; rel='canonical'\nserver: Google Frontend\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 32424\ndate: Sat, 31 Oct 2026 15:22:00 GMT\nx-served-by: cache-lga-kjfk8660032-LGA, cache-lga-kjfk8660032-LGA, cache-lga-kjfk8660032-LGA, cache-nrt-rjaa8190058-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460120.179055,VS0,VE3\ncontent-length: 3571809\n\n",
+    "local": [
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2308.08155-autogen.pdf",
+        "sha256": "fcf8b1acae6b1bd6f14c92463caa9726828bf998234ba9f10c2411087897c96b",
+        "bytes": 3571809
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2503.13657",
+    "url": "https://arxiv.org/pdf/2503.13657",
+    "curl_exit": 0,
+    "remote_sha256": "7f1e2075fa1463038d885b6d3ae30af31f81c56662a5dc5b030e2882c2a05a27",
+    "headers": "HTTP/2 200 \nlink: <https://arxiv.org/pdf/2503.13657>; rel='canonical'\nserver: Google Frontend\nx-cloud-trace-context: ca6a1f0a4c676c63a201d48ca8c02b7b\naccess-control-allow-origin: *\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Tue, 28 Oct 2025 01:53:05 GMT\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2503.13657v3.pdf\"\netag: \"sha256:7f1e2075fa1463038d885b6d3ae30af31f81c56662a5dc5b030e2882c2a05a27\"\naccept-ranges: bytes\nage: 708211\ndate: Sat, 31 Oct 2026 15:21:56 GMT\nx-served-by: cache-lga-kjfk8660054-LGA, cache-lga-kjfk8660054-LGA, cache-lga-kjfk8660054-LGA, cache-nrt-rjtf7700020-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460116.347824,VS0,VE1\ncontent-length: 1188307\n\n",
+    "local": [
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2503.13657-why-multi-agent-fail.pdf",
+        "sha256": "1b9e317a2a421e60ca2b2eda4a30844557a01e63286a790890c0ecef32d25460",
+        "bytes": 1188307
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2512.08296",
+    "url": "https://arxiv.org/pdf/2512.08296",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [],
+    "match": null
+  },
+  {
+    "arxiv_id": "2507.19457",
+    "url": "https://arxiv.org/pdf/2507.19457",
+    "curl_exit": 0,
+    "remote_sha256": "3e5f414f4cdb37d715f89feb2b68884925c6c0a55fda208aa3282e77698237e3",
+    "headers": "HTTP/2 200 \nx-cloud-trace-context: 233601852ffeec8f96c3966fc3fea253\naccess-control-allow-origin: *\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-disposition: inline; filename=\"2507.19457v2.pdf\"\ncontent-type: application/pdf\nlast-modified: Tue, 17 Feb 2026 01:41:44 GMT\netag: \"sha256:3e5f414f4cdb37d715f89feb2b68884925c6c0a55fda208aa3282e77698237e3\"\nlink: <https://arxiv.org/pdf/2507.19457>; rel='canonical'\nserver: Google Frontend\naccept-ranges: bytes\nage: 1466174\ndate: Sat, 31 Oct 2026 15:21:59 GMT\nx-served-by: cache-lga21930-LGA, cache-lga21930-LGA, cache-lga21936-LGA, cache-nrt-rjtf7700092-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460119.235817,VS0,VE11\ncontent-length: 2975112\n\n",
+    "local": [
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2507.19457-gepa.pdf",
+        "sha256": "ab3a5139bac83f192ad67529368d77b84b0d807e95a8e4fd0daa8d45fd046bec",
+        "bytes": 2975112
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2406.11695",
+    "url": "https://arxiv.org/pdf/2406.11695",
+    "curl_exit": 0,
+    "remote_sha256": "148940b8b396a67c6d6eaba57b1ce63e8912989002f1fb924700b8e82bf30ad8",
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlast-modified: Tue, 08 Oct 2024 01:10:50 GMT\ncontent-disposition: inline; filename=\"2406.11695v2.pdf\"\netag: \"sha256:148940b8b396a67c6d6eaba57b1ce63e8912989002f1fb924700b8e82bf30ad8\"\nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2406.11695>; rel='canonical'\nx-cloud-trace-context: f3154ebb736eabc1a2d7bad65862c216\naccess-control-allow-origin: *\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 83505\ndate: Sat, 31 Oct 2026 15:22:01 GMT\nx-served-by: cache-lga-kjfk8660070-LGA, cache-lga-kjfk8660070-LGA, cache-lga-kjfk8660070-LGA, cache-nrt-rjaa8190029-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460122.650755,VS0,VE1\ncontent-length: 1616047\n\n",
+    "local": [
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2406.11695-mipro.pdf",
+        "sha256": "f00093af256c7b3e5168c2e98fbb8c4847232a8838c91baad4540cb4f19c91f7",
+        "bytes": 1616047
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2402.03300",
+    "url": "https://arxiv.org/pdf/2402.03300",
+    "curl_exit": 0,
+    "remote_sha256": "1e922271900314fdb3711bb6e429a49e1fb2ce19ee5f6e76fdf3a42792618133",
+    "headers": "HTTP/2 200 \netag: \"sha256:1e922271900314fdb3711bb6e429a49e1fb2ce19ee5f6e76fdf3a42792618133\"\nlink: <https://arxiv.org/pdf/2402.03300>; rel='canonical'\ncontent-type: application/pdf\nserver: Google Frontend\nlast-modified: Tue, 30 Apr 2024 01:05:04 GMT\ncontent-disposition: inline; filename=\"2402.03300v3.pdf\"\naccess-control-allow-origin: *\nx-cloud-trace-context: 4f8cbd7c50be26167439c0c54e32279a\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 712585\ndate: Sat, 31 Oct 2026 15:22:09 GMT\nx-served-by: cache-lga21984-LGA, cache-lga21984-LGA, cache-lga21939-LGA, cache-nrt-rjtf7700067-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460130.721993,VS0,VE1\ncontent-length: 1844642\n\n",
+    "local": [
+      {
+        "path": "readings/papers/01-foundations-llms/2402.03300-deepseekmath.pdf",
+        "sha256": "6cc20b3c5b8d25b8b53868fc4ec1792c144f07d67bdf7395138efd4422197e7b",
+        "bytes": 1844642
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2601.11868",
+    "url": "https://arxiv.org/pdf/2601.11868",
+    "curl_exit": 0,
+    "remote_sha256": "1db571ed78ba4ab480ba1dfa8fa9f46909baf18ce57f1b2e5a26ed06a98d31a2",
+    "headers": "HTTP/2 200 \nserver: Google Frontend\nx-cloud-trace-context: 5b8f07ec3dc27bd1d014724d91f4a10a\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-type: application/pdf\nlink: <https://arxiv.org/pdf/2601.11868>; rel='canonical'\ncontent-disposition: inline; filename=\"2601.11868v1.pdf\"\naccess-control-allow-origin: *\nlast-modified: Wed, 21 Jan 2026 01:25:13 GMT\netag: \"sha256:1db571ed78ba4ab480ba1dfa8fa9f46909baf18ce57f1b2e5a26ed06a98d31a2\"\naccept-ranges: bytes\nage: 1373706\ndate: Sat, 31 Oct 2026 15:22:08 GMT\nx-served-by: cache-lga-kjfk8660027-LGA, cache-lga-kjfk8660027-LGA, cache-lga-kjfk8660027-LGA, cache-nrt-rjaa8190055-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460128.274250,VS0,VE1\ncontent-length: 2773926\n\n",
+    "local": [
+      {
+        "path": "readings/papers/04-multi-agent-optimization/2601.11868-terminal-bench.pdf",
+        "sha256": "4430e04a507b2442bb7b24a88899b750948fa0a6b3bbc33a8d541d6d4debcc1e",
+        "bytes": 2773926
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2504.21798",
+    "url": "https://arxiv.org/pdf/2504.21798",
+    "curl_exit": 0,
+    "remote_sha256": "5b16c808d245bd36727f37146e3cb24b2bd46ac88d1c992cc1944955a7aa282c",
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlink: <https://arxiv.org/pdf/2504.21798>; rel='canonical'\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-disposition: inline; filename=\"2504.21798v2.pdf\"\netag: \"sha256:5b16c808d245bd36727f37146e3cb24b2bd46ac88d1c992cc1944955a7aa282c\"\nlast-modified: Thu, 22 May 2025 01:22:21 GMT\nserver: Google Frontend\naccess-control-allow-origin: *\nx-cloud-trace-context: 4a3c07939915ac9a2527a68008ab1018\naccept-ranges: bytes\nage: 1160451\ndate: Sat, 31 Oct 2026 15:22:11 GMT\nx-served-by: cache-lga-kjfk8660029-LGA, cache-lga-kjfk8660029-LGA, cache-lga-kjfk8660065-LGA, cache-nrt-rjaa8190060-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460132.624027,VS0,VE1\ncontent-length: 3613659\n\n",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2504.21798-swe-smith.pdf",
+        "sha256": "6752df853569104ae2e55cc1bee09dc3f6b335f7eeae300b6e9fee911f3f2897",
+        "bytes": 3613659
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2404.12272",
+    "url": "https://arxiv.org/pdf/2404.12272",
+    "curl_exit": 0,
+    "remote_sha256": "abbb1f7e1277ac5e65cbba07c73c93494044448a96290a582d6181111d3061e9",
+    "headers": "HTTP/2 200 \naccess-control-allow-origin: *\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2404.12272v1.pdf\"\nlink: <https://arxiv.org/pdf/2404.12272>; rel='canonical'\nserver: Google Frontend\netag: \"sha256:abbb1f7e1277ac5e65cbba07c73c93494044448a96290a582d6181111d3061e9\"\nlast-modified: Fri, 19 Apr 2024 01:10:33 GMT\nx-cloud-trace-context: bfefd65f773df5133dacc0019885cb10\naccept-ranges: bytes\nage: 1793541\ndate: Sat, 31 Oct 2026 15:22:07 GMT\nx-served-by: cache-lga-kjfk8660079-LGA, cache-lga-kjfk8660079-LGA, cache-lga-kjfk8660069-LGA, cache-nrt-rjaa8190043-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460127.296611,VS0,VE1\ncontent-length: 2613163\n\n",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2404.12272-who-validates-validators.pdf",
+        "sha256": "878149396d6ff3e025295192dda661d09894284d6790a4775de70eddad963f05",
+        "bytes": 2613163
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2305.11206",
+    "url": "https://arxiv.org/pdf/2305.11206",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2305.11206-lima.pdf",
+        "sha256": "759ddebaa24a03ee772a70d3a0ecc546f53310f209de0f8f6052a3dddb289144",
+        "bytes": 499719
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2507.02825",
+    "url": "https://arxiv.org/pdf/2507.02825",
+    "curl_exit": 0,
+    "remote_sha256": "594b63a992889615d666f586e8cbeb1224b2fdff17ca900862e562d4461e093a",
+    "headers": "HTTP/2 200 \nlast-modified: Fri, 08 Aug 2025 00:37:59 GMT\netag: \"sha256:594b63a992889615d666f586e8cbeb1224b2fdff17ca900862e562d4461e093a\"\naccess-control-allow-origin: *\nx-cloud-trace-context: 97a20016f2ff9743c0f2e074c8b12976\ncontent-type: application/pdf\ncontent-disposition: inline; filename=\"2507.02825v5.pdf\"\nlink: <https://arxiv.org/pdf/2507.02825>; rel='canonical'\nserver: Google Frontend\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 739962\ndate: Sat, 31 Oct 2026 15:22:16 GMT\nx-served-by: cache-lga-kjfk8660021-LGA, cache-lga-kjfk8660021-LGA, cache-lga-kjfk8660059-LGA, cache-nrt-rjaa8190042-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460137.982671,VS0,VE1\ncontent-length: 1242188\n\n",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2507.02825-agentic-benchmarks.pdf",
+        "sha256": "6bee07172c55c1146fdc8a14e0a4839854f7b4be36616729fda3ee6d519a698b",
+        "bytes": 1242188
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2402.14992",
+    "url": "https://arxiv.org/pdf/2402.14992",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2402.14992-tinybenchmarks.pdf",
+        "sha256": "f652b141ccc7250524585bfc9c9858ade0419f7f7b81e23997dd06032ea86190",
+        "bytes": 5430592
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2306.05685",
+    "url": "https://arxiv.org/pdf/2306.05685",
+    "curl_exit": 0,
+    "remote_sha256": "469452358cc508248ee1ba88bf3502652cc2a863039982c118a1eac5aad4f13e",
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlink: <https://arxiv.org/pdf/2306.05685>; rel='canonical'\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-disposition: inline; filename=\"2306.05685v4.pdf\"\netag: \"sha256:469452358cc508248ee1ba88bf3502652cc2a863039982c118a1eac5aad4f13e\"\nlast-modified: Wed, 27 Dec 2023 03:09:15 GMT\nserver: Google Frontend\naccess-control-allow-origin: *\nx-cloud-trace-context: 93a5625cdd0b49cb5a93d61c55d512d1\naccept-ranges: bytes\nage: 2694028\ndate: Sat, 31 Oct 2026 15:22:16 GMT\nx-served-by: cache-lga-kjfk8660024-LGA, cache-lga-kjfk8660024-LGA, cache-lga-kjfk8660049-LGA, cache-nrt-rjaa8190057-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460136.242123,VS0,VE2\ncontent-length: 1580141\n\n",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2306.05685-llm-as-judge.pdf",
+        "sha256": "1574982845157569b85c1214bfa9987000384d7a5e3b5fbdcc5a29afec59cb81",
+        "bytes": 1580141
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2512.17267",
+    "url": "https://arxiv.org/pdf/2512.17267",
+    "curl_exit": 0,
+    "remote_sha256": "9951d4bdbabf3538e3825883a85183234776e594e0cadd9579e1a3f305f25c68",
+    "headers": "HTTP/2 200 \ncontent-disposition: inline; filename=\"2512.17267v1.pdf\"\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Mon, 22 Dec 2025 01:30:35 GMT\netag: \"sha256:9951d4bdbabf3538e3825883a85183234776e594e0cadd9579e1a3f305f25c68\"\ncontent-type: application/pdf\nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2512.17267>; rel='canonical'\nx-cloud-trace-context: 6e82f6c0fcde81f20a5c39a97f7eb9fc\naccess-control-allow-origin: *\naccept-ranges: bytes\nage: 585579\ndate: Sat, 31 Oct 2026 15:22:37 GMT\nx-served-by: cache-lga-kjfk8660072-LGA, cache-lga-kjfk8660072-LGA, cache-lga-kjfk8660055-LGA, cache-nrt-rjaa8190044-NRT\nx-cache: MISS, HIT, MISS\nx-timer: S1793460157.969554,VS0,VE494\ncontent-length: 4924072\n\n",
+    "local": [
+      {
+        "path": "readings/papers/05-data-evaluation/2512.17267-autometrics.pdf",
+        "sha256": "5ec16b2c6c6f99a31f8d316a84f2d72942861ab2397c8c3b82352c680d92d9e6",
+        "bytes": 4924072
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2310.06770",
+    "url": "https://arxiv.org/pdf/2310.06770",
+    "curl_exit": 0,
+    "remote_sha256": "a3f65cb0507d50fa2ef65dd2031a078edc321c80be69a3e45b02c3443bdec129",
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlink: <https://arxiv.org/pdf/2310.06770>; rel='canonical'\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\ncontent-disposition: inline; filename=\"2310.06770v3.pdf\"\netag: \"sha256:a3f65cb0507d50fa2ef65dd2031a078edc321c80be69a3e45b02c3443bdec129\"\nlast-modified: Wed, 13 Nov 2024 01:12:02 GMT\nserver: Google Frontend\naccess-control-allow-origin: *\nx-cloud-trace-context: 02a0cb27e612299b34fe1e7d82210db3\naccept-ranges: bytes\nage: 410177\ndate: Sat, 31 Oct 2026 15:22:22 GMT\nx-served-by: cache-lga-kjfk8660067-LGA, cache-lga-kjfk8660067-LGA, cache-lga-kjfk8660023-LGA, cache-nrt-rjaa8190052-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460142.304286,VS0,VE1\ncontent-length: 4533722\n\n",
+    "local": [
+      {
+        "path": "readings/papers/07-applications/2310.06770-swe-bench.pdf",
+        "sha256": "f7e8e1df64129742b8199a21a042734519a823a1dafd6f48f8f3ddcfb48ee296",
+        "bytes": 4533722
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2409.00138",
+    "url": "https://arxiv.org/pdf/2409.00138",
+    "curl_exit": 0,
+    "remote_sha256": "d07007253f7cc0fc2a7efb1be90332954880ea52480975acce1a14093ebd918e",
+    "headers": "HTTP/2 200 \nlast-modified: Mon, 17 Mar 2025 00:35:15 GMT\ncontent-disposition: inline; filename=\"2409.00138v3.pdf\"\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nserver: Google Frontend\ncontent-type: application/pdf\nx-cloud-trace-context: 54dbcd6a6d2e4a147047f114f609657c\nlink: <https://arxiv.org/pdf/2409.00138>; rel='canonical'\naccess-control-allow-origin: *\netag: \"sha256:d07007253f7cc0fc2a7efb1be90332954880ea52480975acce1a14093ebd918e\"\naccept-ranges: bytes\nage: 449965\ndate: Sat, 31 Oct 2026 15:22:22 GMT\nx-served-by: cache-lga-kjfk8660035-LGA, cache-lga-kjfk8660035-LGA, cache-lga-kjfk8660035-LGA, cache-nrt-rjaa8190034-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460142.273667,VS0,VE1\ncontent-length: 3899692\n\n",
+    "local": [
+      {
+        "path": "readings/papers/06-safety/2409.00138-privacylens.pdf",
+        "sha256": "48e498c44d054c0ea202a97e628182b5e83b093bc1bea5debc15fd28bb09d25d",
+        "bytes": 3899692
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2508.10880",
+    "url": "https://arxiv.org/pdf/2508.10880",
+    "curl_exit": 0,
+    "remote_sha256": "3d2b9dfc6f6cd77d2d118b23ff18f54a9902293e2407b159093b9cc7aa531bb3",
+    "headers": "HTTP/2 200 \ncontent-type: application/pdf\nlast-modified: Mon, 11 May 2026 01:42:59 GMT\ncontent-disposition: inline; filename=\"2508.10880v3.pdf\"\netag: \"sha256:3d2b9dfc6f6cd77d2d118b23ff18f54a9902293e2407b159093b9cc7aa531bb3\"\nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2508.10880>; rel='canonical'\nx-cloud-trace-context: f9ed544ed019dc0478614fb2d865f278\naccess-control-allow-origin: *\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\naccept-ranges: bytes\nage: 553695\ndate: Sat, 31 Oct 2026 15:22:31 GMT\nx-served-by: cache-lga-kjfk8660043-LGA, cache-lga-kjfk8660043-LGA, cache-lga-kjfk8660075-LGA, cache-nrt-rjaa8190066-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460152.986848,VS0,VE2\ncontent-length: 2167599\n\n",
+    "local": [
+      {
+        "path": "readings/papers/06-safety/2508.10880-privacy-risks.pdf",
+        "sha256": "45b91f73793bac1ca2c4b1e4b0c60b43133fe83536d2f0abdcf5e85a90edbb88",
+        "bytes": 2167599
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2601.05918",
+    "url": "https://arxiv.org/pdf/2601.05918",
+    "curl_exit": 28,
+    "remote_sha256": null,
+    "headers": "",
+    "local": [
+      {
+        "path": "readings/papers/06-safety/2601.05918-deanonymizers.pdf",
+        "sha256": "2fe70c329f304276474aaf1b93fb17504c6f308b43e0ed911e6e58c02ba7a12e",
+        "bytes": 121687
+      }
+    ],
+    "match": null
+  },
+  {
+    "arxiv_id": "2603.02983",
+    "url": "https://arxiv.org/pdf/2603.02983",
+    "curl_exit": 0,
+    "remote_sha256": "4dee4d99cb1c84513dfdb376ccee70c3dcdf787890fa811cf1b423c2ab6f7ab4",
+    "headers": "HTTP/2 200 \nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2603.02983>; rel='canonical'\netag: \"sha256:4dee4d99cb1c84513dfdb376ccee70c3dcdf787890fa811cf1b423c2ab6f7ab4\"\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Wed, 04 Mar 2026 02:05:56 GMT\naccess-control-allow-origin: *\ncontent-type: application/pdf\nx-cloud-trace-context: d3012d105b1b7b2bd162b9bc8a065234\ncontent-disposition: inline; filename=\"2603.02983v1.pdf\"\naccept-ranges: bytes\nage: 709373\ndate: Sat, 31 Oct 2026 15:22:24 GMT\nx-served-by: cache-lga-kjfk8660073-LGA, cache-lga-kjfk8660073-LGA, cache-lga-kjfk8660038-LGA, cache-nrt-rjtf7700047-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460145.847765,VS0,VE1\ncontent-length: 1068617\n\n",
+    "local": [
+      {
+        "path": "readings/papers/06-safety/2603.02983-contextualized-privacy-defense.pdf",
+        "sha256": "cd72872bb0a9210c7887a32ab824f268f60b557fe19ea8ba315521cf9f2d88b1",
+        "bytes": 1068617
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2405.15793",
+    "url": "https://arxiv.org/pdf/2405.15793",
+    "curl_exit": 0,
+    "remote_sha256": "38162d4b8c2b7ad2026bb5bd5a10ae969d67a969cd1febdf375a6ac36338dd79",
+    "headers": "HTTP/2 200 \naccess-control-allow-origin: *\nlink: <https://arxiv.org/pdf/2405.15793>; rel='canonical'\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nserver: Google Frontend\nlast-modified: Wed, 13 Nov 2024 01:04:43 GMT\netag: \"sha256:38162d4b8c2b7ad2026bb5bd5a10ae969d67a969cd1febdf375a6ac36338dd79\"\ncontent-type: application/pdf\nx-cloud-trace-context: 22374e58e1362824e82783c79e062ec0\ncontent-disposition: inline; filename=\"2405.15793v3.pdf\"\naccept-ranges: bytes\nage: 178872\ndate: Sat, 31 Oct 2026 15:22:25 GMT\nx-served-by: cache-lga-kjfk8660025-LGA, cache-lga-kjfk8660025-LGA, cache-lga-kjfk8660025-LGA, cache-nrt-rjaa8190060-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460146.650203,VS0,VE2\ncontent-length: 4963538\n\n",
+    "local": [
+      {
+        "path": "readings/papers/07-applications/2405.15793-swe-agent.pdf",
+        "sha256": "d171e0693060b910ceb2cddd0fd4bc7cae302005d42d0d8059bfdbe056c3adba",
+        "bytes": 4963538
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2407.16741",
+    "url": "https://arxiv.org/pdf/2407.16741",
+    "curl_exit": 0,
+    "remote_sha256": "567797c00c2ae7580c6fe4a1f765fe47c8fcd12fadb0f9f14ff0f94b54e7a05b",
+    "headers": "HTTP/2 200 \nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2407.16741>; rel='canonical'\netag: \"sha256:567797c00c2ae7580c6fe4a1f765fe47c8fcd12fadb0f9f14ff0f94b54e7a05b\"\ncontent-disposition: inline; filename=\"2407.16741v3.pdf\"\ncontent-type: application/pdf\naccess-control-allow-origin: *\nlast-modified: Tue, 22 Apr 2025 00:06:37 GMT\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nx-cloud-trace-context: 0c7a97dfb877b7d311e4e54b5d57bcbc\naccept-ranges: bytes\nage: 218546\ndate: Sat, 31 Oct 2026 15:22:33 GMT\nx-served-by: cache-lga-kjfk8660021-LGA, cache-lga-kjfk8660021-LGA, cache-lga-kjfk8660069-LGA, cache-nrt-rjaa8190075-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460153.230890,VS0,VE2\ncontent-length: 3293124\n\n",
+    "local": [
+      {
+        "path": "readings/papers/07-applications/2407.16741-openhands.pdf",
+        "sha256": "5d802255c4a58104a06147ba736fee09569faf3c26f251e5e9b7eff5d7662c14",
+        "bytes": 3293124
+      },
+      {
+        "path": "readings/papers/03-building-agents/2407.16741-openhands.pdf",
+        "sha256": "5d802255c4a58104a06147ba736fee09569faf3c26f251e5e9b7eff5d7662c14",
+        "bytes": 3293124
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2505.10831",
+    "url": "https://arxiv.org/pdf/2505.10831",
+    "curl_exit": 0,
+    "remote_sha256": "003b8ccea5f93829e53d849b28f957a590948ee839d76dc40e68b3a3153738e5",
+    "headers": "HTTP/2 200 \nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2505.10831>; rel='canonical'\netag: \"sha256:003b8ccea5f93829e53d849b28f957a590948ee839d76dc40e68b3a3153738e5\"\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Tue, 23 Sep 2025 02:20:23 GMT\naccess-control-allow-origin: *\ncontent-type: application/pdf\nx-cloud-trace-context: cf16efb26cfcd3f6898afc4f7f5429a2\ncontent-disposition: inline; filename=\"2505.10831v3.pdf\"\naccept-ranges: bytes\nage: 709390\ndate: Sat, 31 Oct 2026 15:22:43 GMT\nx-served-by: cache-lga-kjfk8660043-LGA, cache-lga-kjfk8660043-LGA, cache-lga-kjfk8660066-LGA, cache-nrt-rjtf7700058-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460164.906525,VS0,VE2\ncontent-length: 17472153\n\n",
+    "local": [
+      {
+        "path": "readings/papers/07-applications/2505.10831-general-user-models.pdf",
+        "sha256": "a07b815f76c3e82cc3179484b66e9f6234cfc1d23b65c0e26e9a77c59c313ce7",
+        "bytes": 17472153
+      }
+    ],
+    "match": false
+  },
+  {
+    "arxiv_id": "2603.05923",
+    "url": "https://arxiv.org/pdf/2603.05923",
+    "curl_exit": 0,
+    "remote_sha256": "d430b05262be87e2698d795cbe8259a523e16a46c95d626d244a66689d5008c1",
+    "headers": "HTTP/2 200 \nserver: Google Frontend\nlink: <https://arxiv.org/pdf/2603.05923>; rel='canonical'\netag: \"sha256:d430b05262be87e2698d795cbe8259a523e16a46c95d626d244a66689d5008c1\"\nvia: 1.1 google, 1.1 varnish, 1.1 varnish, 1.1 varnish\nlast-modified: Mon, 09 Mar 2026 00:34:08 GMT\naccess-control-allow-origin: *\ncontent-type: application/pdf\nx-cloud-trace-context: 24e82f08f6ead0bc4ad18e822085bc30\ncontent-disposition: inline; filename=\"2603.05923v1.pdf\"\naccept-ranges: bytes\ndate: Sat, 31 Oct 2026 15:22:53 GMT\nage: 603299\nx-served-by: cache-lga-kjfk8660044-LGA, cache-lga-kjfk8660044-LGA, cache-lga-kjfk8660044-LGA, cache-nrt-rjtf7700080-NRT\nx-cache: MISS, HIT, HIT\nx-timer: S1793460174.985944,VS0,VE0\ncontent-length: 4126891\n\n",
+    "local": [
+      {
+        "path": "readings/papers/07-applications/2603.05923-next-action-predictors.pdf",
+        "sha256": "6dd5e555b8293ba6ed7e804bf526c8022558a10f30a91002d734853a640ad33b",
+        "bytes": 4126891
+      }
+    ],
+    "match": false
+  }
+]

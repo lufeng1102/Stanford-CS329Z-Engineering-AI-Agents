@@ -1,0 +1,56 @@
+{
+  "captured_date": "2026-11-16",
+  "captured_at": "2026-11-16T06:33:00-08:00",
+  "timezone": "America/Los_Angeles",
+  "source_site": "https://cs329z.stanford.edu/",
+  "capture_method": "urllib with Mozilla/5.0 User-Agent; live homepage fetched HTTP 200",
+  "sources": [
+    {
+      "url": "https://cs329z.stanford.edu/",
+      "path": "index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 41147,
+      "sha256": "7eae7ba3a4e3471fa6c187f68560a9953b7de6149a8c47292b7927eaf99fe2da",
+      "last_modified": "Sun, 15 Nov 2026 21:15:57 GMT"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/",
+      "status": "downloaded",
+      "http_status": 200,
+      "listing": [
+        "lecture01.pdf",
+        "lecture02.pdf",
+        "lecture03.pdf",
+        "lecture04.pdf",
+        "lecture05.pdf",
+        "lecture06.pdf",
+        "lecture07.pdf",
+        "lecture08.pdf",
+        "lecture09.pdf",
+        "lecture10.pdf",
+        "lecture11.pdf",
+        "lecture12.pdf",
+        "lecture13.pdf",
+        "lecture15.pdf"
+      ],
+      "lecture14_present": false,
+      "lecture16_present": false
+    }
+  ],
+  "diff_vs_2026_11_14": {
+    "new_public_material_links": [
+      "L6 video https://youtu.be/JC_pLC5EX_w",
+      "L7 video https://youtu.be/qh5tP6PBZ6U"
+    ],
+    "slides": "unchanged; official directory still has lecture01-13 and lecture15, no lecture14 or lecture16",
+    "readings": "unchanged; Nov 16 SWE-bench has one required reading and Nov 18 Safety readings unchanged",
+    "deadlines": "unchanged; HW2 wording retains during Thanksgiving Break; Final Report remains Fri Dec 11 11:59 p.m.",
+    "other": "L5 code link remains present; homepage bytes increased from 41013 to 41147 mostly due new links/content"
+  },
+  "verification": {
+    "local_lecture15_sha256": "545ac41688dbea919ca471c93ba3dbf89ee71f85fcfd19d0a4ad65fc073f950e",
+    "video_links_public_status": "UNVERIFIED; YouTube reachability not tested",
+    "course_materials_downloaded_this_round": false
+  }
+}

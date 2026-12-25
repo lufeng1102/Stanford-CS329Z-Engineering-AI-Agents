@@ -1,0 +1,28 @@
+{
+  "attempt_manifest": {
+    "artifacts_dir": "artifacts",
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "wrote result.json",
+    "stop_reason": "success",
+    "task_id": "T01-json-normalize",
+    "timed_out": false
+  },
+  "events": [
+    {
+      "action": "read input.json",
+      "observation": "tags contain duplicates",
+      "turn": 1
+    },
+    {
+      "action": "write result.json",
+      "observation": "artifact saved",
+      "turn": 2
+    }
+  ],
+  "final_output": "wrote result.json",
+  "request": "读取输入记录，输出规范化 JSON。",
+  "stop_reason": "success",
+  "task_id": "T01-json-normalize",
+  "trace_version": "raw-trace-0.1"
+}

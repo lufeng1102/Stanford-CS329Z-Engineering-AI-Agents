@@ -1,0 +1,32 @@
+{
+  "method": "Offline direct call to existing aggregation function; no models or source changes.",
+  "cases": [
+    {
+      "input_email": {
+        "id": "audit-unknown-newsletter",
+        "thread_id": "audit-thread-1",
+        "subject": "Newsletter",
+        "body": "Unsubscribe here."
+      },
+      "classifier_category": "unknown",
+      "expected_by_handout": "retain as normal",
+      "selected": []
+    },
+    {
+      "input_email": {
+        "id": "audit-unknown-deadline",
+        "thread_id": "audit-thread-2",
+        "subject": "Need approval",
+        "body": "Please approve today."
+      },
+      "classifier_category": "unknown",
+      "expected_by_handout": "retain as normal",
+      "selected": [
+        {
+          "id": "audit-unknown-deadline",
+          "category": "urgent"
+        }
+      ]
+    }
+  ]
+}

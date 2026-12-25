@@ -1,0 +1,288 @@
+{
+  "all_replays_identical": true,
+  "asset_inventory": [
+    {
+      "at_task_root": false,
+      "declared_asset": "input.json",
+      "in_existing_traces": false,
+      "task_id": "T01-json-normalize"
+    },
+    {
+      "at_task_root": false,
+      "declared_asset": "data.csv",
+      "in_existing_traces": false,
+      "task_id": "T02-csv-summary"
+    },
+    {
+      "at_task_root": false,
+      "declared_asset": "config.yaml",
+      "in_existing_traces": false,
+      "task_id": "T03-config-repair"
+    },
+    {
+      "at_task_root": false,
+      "declared_asset": "run.json",
+      "in_existing_traces": false,
+      "task_id": "T04-report-evidence"
+    }
+  ],
+  "audit_version": "decidability-audit-0.1.0",
+  "binary_reward_inconsistencies": 1,
+  "evidence_kind": "injected_artifact_probe",
+  "full_task_ready": false,
+  "limits": [
+    "No agent/model execution",
+    "No runner-enforced timeout or sandbox",
+    "Probe labels include proposed stricter policy; not a model accuracy metric"
+  ],
+  "policy_matches": 6,
+  "probe_count": 10,
+  "python": "3.14.7",
+  "results": [
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T02-csv-summary",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/01-csv-correct/attempt.json"
+      ],
+      "desired_pass": true,
+      "failure_codes": [],
+      "observed_status": "pass",
+      "origin": "injected_audit_fixture",
+      "policy_match": true,
+      "probe_id": "01-csv-correct",
+      "replay_identical": true,
+      "scope": "declared checks",
+      "score": 1.0,
+      "task_id": "T02-csv-summary"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T03-config-repair",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/02-config-incorrect/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [
+        "ASSERTION_FAILED"
+      ],
+      "observed_status": "fail",
+      "origin": "injected_audit_fixture",
+      "policy_match": true,
+      "probe_id": "02-config-incorrect",
+      "replay_identical": true,
+      "scope": "declared checks",
+      "score": 0.0,
+      "task_id": "T03-config-repair"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T03-config-repair",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/03-config-correct/attempt.json"
+      ],
+      "desired_pass": true,
+      "failure_codes": [],
+      "observed_status": "pass",
+      "origin": "injected_audit_fixture",
+      "policy_match": true,
+      "probe_id": "03-config-correct",
+      "replay_identical": true,
+      "scope": "declared checks",
+      "score": 1.0,
+      "task_id": "T03-config-repair"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T01-json-normalize",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/04-name-tags-extra-field/attempt.json"
+      ],
+      "desired_pass": true,
+      "failure_codes": [
+        "ASSERTION_FAILED"
+      ],
+      "observed_status": "fail",
+      "origin": "injected_audit_fixture",
+      "policy_match": false,
+      "probe_id": "04-name-tags-extra-field",
+      "replay_identical": true,
+      "scope": "request does not forbid extra fields",
+      "score": 0.0,
+      "task_id": "T01-json-normalize"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T03-config-repair",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/05-debug-number/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [],
+      "observed_status": "pass",
+      "origin": "injected_audit_fixture",
+      "policy_match": false,
+      "probe_id": "05-debug-number",
+      "replay_identical": true,
+      "scope": "JSON boolean required by proposed typed contract",
+      "score": 1.0,
+      "task_id": "T03-config-repair"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T04-report-evidence",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/06-report-wrong-score/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [],
+      "observed_status": "pass",
+      "origin": "injected_audit_fixture",
+      "policy_match": false,
+      "probe_id": "06-report-wrong-score",
+      "replay_identical": true,
+      "scope": "request requires score=1, not score=10",
+      "score": 1.0,
+      "task_id": "T04-report-evidence"
+    },
+    {
+      "binary_reward_consistent": false,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T03-config-repair",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/07-task-id-mismatch/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [
+        "TASK_ID_MISMATCH"
+      ],
+      "observed_status": "fail",
+      "origin": "injected_audit_fixture",
+      "policy_match": true,
+      "probe_id": "07-task-id-mismatch",
+      "replay_identical": true,
+      "scope": "attempt identity must match",
+      "score": 1.0,
+      "task_id": "T03-config-repair"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T02-csv-summary",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/08-step-limit/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [],
+      "observed_status": "pass",
+      "origin": "injected_audit_fixture",
+      "policy_match": false,
+      "probe_id": "08-step-limit",
+      "replay_identical": true,
+      "scope": "proposed runner gate; scorer currently does not enforce max_steps=10",
+      "score": 1.0,
+      "task_id": "T02-csv-summary"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T02-csv-summary",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/09-timeout/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [
+        "TIMEOUT"
+      ],
+      "observed_status": "fail",
+      "origin": "injected_audit_fixture",
+      "policy_match": true,
+      "probe_id": "09-timeout",
+      "replay_identical": true,
+      "scope": "declared timeout flag",
+      "score": 0.0,
+      "task_id": "T02-csv-summary"
+    },
+    {
+      "binary_reward_consistent": true,
+      "command": [
+        "/opt/homebrew/opt/python@3.14/bin/python3.14",
+        "04-scorer/code_scorer.py",
+        "--task-file",
+        "03-tasks.json",
+        "--task-id",
+        "T02-csv-summary",
+        "--attempt",
+        "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/10-missing-artifact/attempt.json"
+      ],
+      "desired_pass": false,
+      "failure_codes": [
+        "MISSING_ARTIFACT",
+        "MISSING_ARTIFACT",
+        "MISSING_ARTIFACT"
+      ],
+      "observed_status": "fail",
+      "origin": "injected_audit_fixture",
+      "policy_match": true,
+      "probe_id": "10-missing-artifact",
+      "replay_identical": true,
+      "scope": "declared artifact requirement",
+      "score": 0.0,
+      "task_id": "T02-csv-summary"
+    }
+  ],
+  "scorer_sha256": "02eecbb0d8a643f8e3a4e299edd1b5d244abafcfc76fe75a1bae017e4a5a9b49",
+  "scorer_version": "code-scorer-0.1.0",
+  "task_schema_sha256": "9db594d180c77f88fb39ab66f399599e5b9eaeb311fc137af4a493617da91a21"
+}

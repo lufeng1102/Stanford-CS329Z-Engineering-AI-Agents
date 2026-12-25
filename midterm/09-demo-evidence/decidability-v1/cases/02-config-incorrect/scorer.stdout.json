@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "actual": {
+        "debug": true,
+        "host": "localhost",
+        "port": 8080
+      },
+      "expected": {
+        "debug": false,
+        "host": "localhost",
+        "port": 8080
+      },
+      "failure_code": "ASSERTION_FAILED",
+      "kind": "json_equal",
+      "passed": false,
+      "path": "config.json"
+    }
+  ],
+  "evidence": {
+    "attempt_manifest_sha256": "9427c0d1ff7593844093d8c0664e6f269521fac617e7234228facd64c22d3c9f",
+    "exit_code": 0,
+    "stop_reason": "success",
+    "task_spec_sha256": "1383bddd78eafa8c142f607b64192682e6f56ed82bc7856c4ab28bc572e4ac3e"
+  },
+  "failure_code": "ASSERTION_FAILED",
+  "failure_codes": [
+    "ASSERTION_FAILED"
+  ],
+  "score": 0.0,
+  "scorer_version": "code-scorer-0.1.0",
+  "status": "fail",
+  "task_id": "T03-config-repair"
+}

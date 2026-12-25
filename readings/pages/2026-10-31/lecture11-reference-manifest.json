@@ -1,0 +1,442 @@
+[
+  {
+    "arxiv_id": "2306.06070",
+    "title": "Mind2Web: Towards a Generalist Agent for the Web",
+    "lecture_pdf_pages": "23–25",
+    "topic": "人类示范",
+    "status": "HTML 全文（镜像版本）",
+    "local_path": "readings/papers/05-data-evaluation/html/2306.06070-mind2web.md",
+    "metadata": {
+      "id": "http://arxiv.org/abs/2306.06070v3",
+      "title": "Mind2Web: Towards a Generalist Agent for the Web",
+      "published": "2023-06-09T17:44:31Z",
+      "summary": "We introduce Mind2Web, the first dataset for developing and evaluating generalist agents for the web that can follow language instructions to complete complex tasks on any website. Existing datasets for web agents either use simulated websites or only cover a limited set of websites and tasks, thus not suitable for generalist web agents. With over 2,000 open-ended tasks collected from 137 websites spanning 31 domains and crowdsourced action sequences for the tasks, Mind2Web provides three necessary ingredients for building generalist web agents: 1) diverse domains, websites, and tasks, 2) use of real-world websites instead of simulated and simplified ones, and 3) a broad spectrum of user interaction patterns. Based on Mind2Web, we conduct an initial exploration of using large language models (LLMs) for building generalist web agents. While the raw HTML of real-world websites are often too large to be fed to LLMs, we show that first filtering it with a small LM significantly improves the effectiveness and efficiency of LLMs. Our solution demonstrates a decent level of performance, even on websites or entire domains the model has never seen before, but there is still a substantial room to improve towards truly generalizable agents. We open-source our dataset, model implementation, and trained models (https://osu-nlp-group.github.io/Mind2Web) to facilitate further research on building a generalist agent for the web."
+    }
+  },
+  {
+    "arxiv_id": "2508.09123",
+    "title": "OpenCUA: Open Foundations for Computer-Use Agents",
+    "lecture_pdf_pages": "26–28",
+    "topic": "人类示范",
+    "status": "PDF 全文",
+    "local_path": "readings/papers/05-data-evaluation/2508.09123-opencua.pdf",
+    "metadata": {
+      "id": "http://arxiv.org/abs/2508.09123v3",
+      "title": "OpenCUA: Open Foundations for Computer-Use Agents",
+      "published": "2025-08-12T17:52:32Z",
+      "summary": "Vision-language models have demonstrated impressive capabilities as computer-use agents (CUAs) capable of automating diverse computer tasks. As their commercial potential grows, critical details of the most capable CUA systems remain closed. As these agents will increasingly mediate digital interactions and execute consequential decisions on our behalf, the research community needs access to open CUA frameworks to study their capabilities, limitations, and risks. To bridge this gap, we propose OpenCUA, a comprehensive open-source framework for scaling CUA data and foundation models. Our framework consists of: (1) an annotation infrastructure that seamlessly captures human computer-use demonstrations; (2) AgentNet, the first large-scale computer-use task dataset spanning 3 operating systems and 200+ applications and websites; (3) a scalable pipeline that transforms demonstrations into state-action pairs with reflective long Chain-of-Thought reasoning that sustain robust performance gains as data scales. Our end-to-end agent models demonstrate strong performance across CUA benchmarks. In particular, OpenCUA-72B achieves an average success rate of 45.0% on OSWorld-Verified, establishing a new state-of-the-art (SOTA) among open-source models. Further analysis confirms that our approach generalizes well across domains and benefits significantly from increased test-time computation. We release our annotation tool, datasets, code, and models to build open foundations for further CUA research.",
+      "authors": [
+        "Xinyuan Wang",
+        "Bowen Wang",
+        "Dunjie Lu",
+        "Junlin Yang",
+        "Tianbao Xie",
+        "Junli Wang",
+        "Jiaqi Deng",
+        "Xiaole Guo",
+        "Yiheng Xu",
+        "Chen Henry Wu",
+        "Zhennan Shen",
+        "Zhuokai Li",
+        "Ryan Li",
+        "Xiaochuan Li",
+        "Junda Chen",
+        "Boyuan Zheng",
+        "Peihang Li",
+        "Fangyu Lei",
+        "Ruisheng Cao",
+        "Yeqiao Fu",
+        "Dongchan Shin",
+        "Martin Shin",
+        "Jiarui Hu",
+        "Yuyan Wang",
+        "Jixuan Chen",
+        "Yuxiao Ye",
+        "Danyang Zhang",
+        "Dikang Du",
+        "Hao Hu",
+        "Huarong Chen",
+        "Zaida Zhou",
+        "Haotian Yao",
+        "Ziwei Chen",
+        "Qizheng Gu",
+        "Yipu Wang",
+        "Heng Wang",
+        "Diyi Yang",
+        "Victor Zhong",
+        "Flood Sung",
+        "Y. Charles",
+        "Zhilin Yang",
+        "Tao Yu"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2505.20411",
+    "title": "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+    "lecture_pdf_pages": "31–32",
+    "topic": "挖掘可执行任务",
+    "status": "HTML 全文（镜像版本）",
+    "local_path": "readings/papers/05-data-evaluation/html/2505.20411-swe-rebench.md",
+    "metadata": {
+      "id": "http://arxiv.org/abs/2505.20411v2",
+      "title": "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+      "published": "2025-05-26T18:01:00Z",
+      "summary": "LLM-based agents have shown promising capabilities in a growing range of software engineering (SWE) tasks. However, advancing this field faces two critical challenges. First, high-quality training data is scarce, especially data that reflects real-world SWE scenarios, where agents must interact with development environments, execute code and adapt behavior based on the outcomes of their actions. Existing datasets are either limited to one-shot code generation or comprise small, manually curated collections of interactive tasks, lacking both scale and diversity. Second, the lack of fresh interactive SWE tasks affects evaluation of rapidly improving models, as static benchmarks quickly become outdated due to contamination issues. To address these limitations, we introduce a novel, automated, and scalable pipeline to continuously extract real-world interactive SWE tasks from diverse GitHub repositories. Using this pipeline, we construct SWE-rebench, a public dataset comprising over 21,000 interactive Python-based SWE tasks, suitable for reinforcement learning of SWE agents at scale. Additionally, we use continuous supply of fresh tasks collected using SWE-rebench methodology to build a contamination-free benchmark for agentic software engineering. We compare results of various LLMs on this benchmark to results on SWE-bench Verified and show that performance of some language models might be inflated due to contamination issues."
+    }
+  },
+  {
+    "arxiv_id": "2412.09605",
+    "title": "AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials",
+    "lecture_pdf_pages": "33–35",
+    "topic": "教程回放",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2412.09605v2",
+      "title": "AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials",
+      "published": "2024-12-12T18:59:27Z",
+      "summary": "Graphical User Interface (GUI) agents can automate complex tasks across digital environments, but their development is hindered by the scarcity of high-quality trajectory data for training. Existing approaches rely on expensive human annotation, making them unsustainable at scale. We propose AgentTrek, a scalable data synthesis pipeline that generates web agent trajectories by leveraging publicly available tutorials. Our three-stage method: (1) automatically harvests and filters tutorial-like texts from the internet using a specialized classification model, (2) transforms these texts into structured task specifications with step-by-step instructions, and (3) employs a visual-language model (VLM) agent to execute these instructions in real environments, while a VLM-based evaluator verifies trajectory correctness. The synthesized trajectories encompass multiple modalities, including text-based HTML observations with function-calling API actions, and vision-based screenshot observations with pixel-level actions. This multimodal data, enriched with chain-of-thought reasoning, enables agents to achieve state-of-the-art performance on both textual web browsing benchmarks (e.g., WebArena) and visual web grounding and browsing benchmarks (e.g., ScreenSpot Web and Multimodal Mind2Web). Furthermore, our fully automated approach significantly reduces data collection costs, achieving a cost of just $0.55 per high-quality trajectory without human annotators. Our work demonstrates that guided replay using web tutorials is a practical and scalable strategy for training advanced GUI agents, paving the way for more capable and autonomous digital assistants."
+    }
+  },
+  {
+    "arxiv_id": "2510.19488",
+    "title": "VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos",
+    "lecture_pdf_pages": "36–37",
+    "topic": "视频逆动力学",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2510.19488v1",
+      "title": "VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos",
+      "published": "2025-10-22T11:25:48Z",
+      "summary": "Training computer-use agents requires massive amounts of GUI interaction data, but manually annotating action trajectories at scale is prohibitively expensive. We present VideoAgentTrek, a scalable pipeline that automatically mines training data from publicly available screen-recorded videos at web scale, eliminating the need for manual annotation. Our approach addresses a key challenge: raw videos contain implicit demonstrations but lack explicit action labels. To solve this, we develop Video2Action, an inverse dynamics module (IDM) with two components: (1) a video grounding model that detects and localizes GUI actions with precise temporal boundaries and context, and (2) an action-content recognizer that extracts structured parameters like click coordinates and typed text with high fidelity. Applied to 39,000 YouTube tutorial videos, our pipeline generates 1.52 million interaction steps automatically. We leverage this data through continued pretraining followed by supervised fine-tuning. On OSWorld-Verified, our approach improves task success rates from 9.3% (SFT-only baseline) to 15.8%, a 70% relative improvement. On AgentNetBench, step accuracy increases from 64.1% to 69.3%. Our results demonstrate that passive internet videos can be transformed into high-quality supervision for computer-use agents, providing a scalable alternative to expensive manual annotation.",
+      "authors": [
+        "Dunjie Lu",
+        "Yiheng Xu",
+        "Junli Wang",
+        "Haoyuan Wu",
+        "Xinyuan Wang",
+        "Zekun Wang",
+        "Junlin Yang",
+        "Hongjin Su",
+        "Jixuan Chen",
+        "Junda Chen",
+        "Yuchen Mao",
+        "Jingren Zhou",
+        "Junyang Lin",
+        "Binyuan Hui",
+        "Tao Yu"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2409.15637",
+    "title": "Synatra: Turning Indirect Knowledge into Direct Demonstrations for Digital Agents at Scale",
+    "lecture_pdf_pages": "40–42",
+    "topic": "离线合成轨迹",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2409.15637v2",
+      "title": "Synatra: Turning Indirect Knowledge into Direct Demonstrations for Digital Agents at Scale",
+      "published": "2024-09-24T00:51:45Z",
+      "summary": "LLMs can now act as autonomous agents that interact with digital environments and complete specific objectives (e.g., arranging an online meeting). However, accuracy is still far from satisfactory, partly due to a lack of large-scale, direct demonstrations for digital tasks. Obtaining supervised data from humans is costly, and automatic data collection through exploration or reinforcement learning relies on complex environmental and content setup, resulting in datasets that lack comprehensive coverage of various scenarios. On the other hand, there is abundant knowledge that may indirectly assist task completion, such as online tutorials that were created for human consumption. In this work, we present Synatra, an approach that effectively transforms this indirect knowledge into direct supervision at scale. We define different types of indirect knowledge, and carefully study the available sources to obtain it, methods to encode the structure of direct demonstrations, and finally methods to transform indirect knowledge into direct demonstrations. We use 100k such synthetically-created demonstrations to finetune a 7B CodeLlama, and demonstrate that the resulting agent surpasses all comparably sized models on three web-based task benchmarks Mind2Web, MiniWoB++ and WebArena, as well as surpassing GPT-3.5 on WebArena and Mind2Web. In addition, while synthetic demonstrations prove to be only 3% the cost of human demonstrations (at $0.031 each), we show that the synthetic demonstrations can be more effective than an identical number of human demonstrations collected from limited domains."
+    }
+  },
+  {
+    "arxiv_id": "2412.19723",
+    "title": "OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis",
+    "lecture_pdf_pages": "43–44",
+    "topic": "反向任务合成",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2412.19723v3",
+      "title": "OS-Genesis: Automating GUI Agent Trajectory Construction via Reverse Task Synthesis",
+      "published": "2024-12-27T16:21:58Z",
+      "summary": "Graphical User Interface (GUI) agents powered by Vision-Language Models (VLMs) have demonstrated human-like computer control capability. Despite their utility in advancing digital automation, a critical bottleneck persists: collecting high-quality trajectory data for training. Common practices for collecting such data rely on human supervision or synthetic data generation through executing pre-defined tasks, which are either resource-intensive or unable to guarantee data quality. Moreover, these methods suffer from limited data diversity and significant gaps between synthetic data and real-world environments. To address these challenges, we propose OS-Genesis, a novel GUI data synthesis pipeline that reverses the conventional trajectory collection process. Instead of relying on pre-defined tasks, OS-Genesis enables agents first to perceive environments and perform step-wise interactions, then retrospectively derive high-quality tasks to enable trajectory-level exploration. A trajectory reward model is then employed to ensure the quality of the generated trajectories. We demonstrate that training GUI agents with OS-Genesis significantly improves their performance on highly challenging online benchmarks. In-depth analysis further validates OS-Genesis's efficiency and its superior data quality and diversity compared to existing synthesis methods. Our codes, data, and checkpoints are available at https://qiushisun.github.io/OS-Genesis-Home/."
+    }
+  },
+  {
+    "arxiv_id": "2410.02907",
+    "title": "NNetNav: Unsupervised Learning of Browser Agents Through Environment Interaction in the Wild",
+    "lecture_pdf_pages": "45",
+    "topic": "探索与事后标注",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2410.02907v2",
+      "title": "NNetNav: Unsupervised Learning of Browser Agents Through Environment Interaction in the Wild",
+      "published": "2024-10-03T18:56:51Z",
+      "summary": "We introduce NNetNav, a method for unsupervised interaction with websites that generates synthetic demonstrations for training browser agents. Given any website, NNetNav produces these demonstrations by retroactively labeling action sequences from an exploration policy. Most work on training browser agents has relied on expensive human supervision, and the limited prior work on such interaction-based techniques has failed to provide effective search through the exponentially large space of exploration. In contrast, NNetNav exploits the hierarchical structure of language instructions to make this search more tractable: Complex instructions are typically decomposable into simpler sub-tasks, allowing NNetNav to automatically prune interaction episodes when an intermediate trajectory cannot be annotated with a meaningful sub-task. \\texttt{LLama-3.1-8b} finetuned on 10k NNetNav self-generated demonstrations obtains over 16\\% success rate on WebArena, and 35\\% on WebVoyager, an improvement of 15pts and 31pts respectively over zero-shot \\texttt{LLama-3.1-8b}, outperforming zero-shot GPT-4 and reaching the state-of-the-art among unsupervised methods, for both benchmarks."
+    }
+  },
+  {
+    "arxiv_id": "2504.21798",
+    "title": "SWE-smith: Scaling Data for Software Engineering Agents",
+    "lecture_pdf_pages": "48–49",
+    "topic": "合成代码任务",
+    "status": "PDF 全文",
+    "local_path": "readings/papers/05-data-evaluation/2504.21798-swe-smith.pdf",
+    "metadata": null
+  },
+  {
+    "arxiv_id": "2504.07164",
+    "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+    "lecture_pdf_pages": "50",
+    "topic": "可执行环境与混合验证",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2504.07164v1",
+      "title": "R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents",
+      "published": "2025-04-09T17:55:19Z",
+      "summary": "Improving open-source models on real-world SWE tasks (solving GITHUB issues) faces two key challenges: 1) scalable curation of execution environments to train these models, and, 2) optimal scaling of test-time compute. We introduce AgentGym, the largest procedurally-curated executable gym environment for training real-world SWE-agents, consisting of more than 8.7K tasks. AgentGym is powered by two main contributions: 1) SYNGEN: a synthetic data curation recipe that enables scalable curation of executable environments using test-generation and back-translation directly from commits, thereby reducing reliance on human-written issues or unit tests. We show that this enables more scalable training leading to pass@1 performance of 34.4% on SWE-Bench Verified benchmark with our 32B model. 2) Hybrid Test-time Scaling: we provide an in-depth analysis of two test-time scaling axes; execution-based and execution-free verifiers, demonstrating that they exhibit complementary strengths and limitations. Test-based verifiers suffer from low distinguishability, while execution-free verifiers are biased and often rely on stylistic features. Surprisingly, we find that while each approach individually saturates around 42-43%, significantly higher gains can be obtained by leveraging their complementary strengths. Overall, our approach achieves 51% on the SWE-Bench Verified benchmark, reflecting a new state-of-the-art for open-weight SWE-agents and for the first time showing competitive performance with proprietary models such as o1, o1-preview and sonnet-3.5-v2 (with tools). We will open-source our environments, models, and agent trajectories."
+    }
+  },
+  {
+    "arxiv_id": "2509.13311",
+    "title": "Towards General Agentic Intelligence via Environment Scaling",
+    "lecture_pdf_pages": "51",
+    "topic": "工具环境扩展",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2509.13311v1",
+      "title": "Towards General Agentic Intelligence via Environment Scaling",
+      "published": "2025-09-16T17:57:20Z",
+      "summary": "Advanced agentic intelligence is a prerequisite for deploying Large Language Models in practical, real-world applications. Diverse real-world APIs demand precise, robust function-calling intelligence, which needs agents to develop these capabilities through interaction in varied environments. The breadth of function-calling competence is closely tied to the diversity of environments in which agents are trained. In this work, we scale up environments as a step towards advancing general agentic intelligence. This gives rise to two central challenges: (i) how to scale environments in a principled manner, and (ii) how to effectively train agentic capabilities from experiences derived through interactions with these environments. To address these, we design a scalable framework that automatically constructs heterogeneous environments that are fully simulated, systematically broadening the space of function-calling scenarios. We further adapt a two-phase agent fine-tuning strategy: first endowing agents with fundamental agentic capabilities, then specializing them for domain-specific contexts. Extensive experiments on agentic benchmarks, tau-bench, tau2-Bench, and ACEBench, demonstrate that our trained model, AgentScaler, significantly enhances the function-calling capability of models."
+    }
+  },
+  {
+    "arxiv_id": "2406.12045",
+    "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+    "lecture_pdf_pages": "54",
+    "topic": "用户模拟",
+    "status": "PDF 全文",
+    "local_path": "readings/papers/03-building-agents/2406.12045-tau-bench.pdf",
+    "metadata": null
+  },
+  {
+    "arxiv_id": "2504.03601",
+    "title": "APIGen-MT: Agentic Pipeline for Multi-Turn Data Generation via Simulated Agent-Human Interplay",
+    "lecture_pdf_pages": "55–56",
+    "topic": "多轮交互合成",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2504.03601v4",
+      "title": "APIGen-MT: Agentic Pipeline for Multi-Turn Data Generation via Simulated Agent-Human Interplay",
+      "published": "2025-04-04T17:13:57Z",
+      "summary": "Training effective AI agents for multi-turn interactions requires high-quality data that captures realistic human-agent dynamics, yet such data is scarce and expensive to collect manually. We introduce APIGen-MT, a two-phase framework that generates verifiable and diverse multi-turn agent data. In the first phase, our agentic pipeline produces detailed task blueprints with ground-truth actions, leveraging a committee of LLM reviewers and iterative feedback loops. These blueprints are then transformed into complete interaction trajectories through simulated human-agent interplay. We train a family of models -- the xLAM-2-fc-r series with sizes ranging from 1B to 70B parameters. Our models outperform frontier models such as GPT-4o and Claude 3.5 on $τ$-bench and BFCL benchmarks, with the smaller models surpassing their larger counterparts, particularly in multi-turn settings, while maintaining superior consistency across multiple trials. Comprehensive experiments demonstrate that our verified blueprint-to-details approach yields high-quality training data, enabling the development of more reliable, efficient, and capable agents. We open-source 5K synthetic data trajectories and the trained xLAM-2-fc-r models to advance research in AI agents. Models at https://huggingface.co/collections/Salesforce/xlam-2-67ef5be12949d8dcdae354c4; Dataset at https://huggingface.co/datasets/Salesforce/APIGen-MT-5k and Website at https://apigen-mt.github.io"
+    }
+  },
+  {
+    "arxiv_id": "2511.03773",
+    "title": "Scaling Agent Learning via Experience Synthesis",
+    "lecture_pdf_pages": "57",
+    "topic": "经验与环境模拟",
+    "status": "HTML 全文（镜像版本）",
+    "local_path": "readings/papers/05-data-evaluation/html/2511.03773-dreamgym.md",
+    "metadata": {
+      "id": "http://arxiv.org/abs/2511.03773v2",
+      "title": "Scaling Agent Learning via Experience Synthesis",
+      "published": "2025-11-05T18:58:48Z",
+      "summary": "While reinforcement learning (RL) can empower autonomous agents by enabling self-improvement through interaction, its practical adoption remains challenging due to costly rollouts, limited task diversity, unreliable reward signals, and infrastructure complexity, all of which obstruct the collection of scalable experience data. To address these challenges, we introduce DreamGym, the first unified framework designed to synthesize diverse experiences with scalability in mind to enable effective online RL training for autonomous agents. Rather than relying on expensive real-environment rollouts, DreamGym distills environment dynamics into a reasoning-based experience model that derives consistent state transitions and feedback signals through step-by-step reasoning, enabling scalable agent rollout collection for RL. To improve the stability and quality of transitions, DreamGym leverages an experience replay buffer initialized with offline real-world data and continuously enriched with fresh interactions to actively support agent training. To improve knowledge acquisition, DreamGym adaptively generates new tasks that challenge the current agent policy, enabling more effective online curriculum learning. Experiments across diverse environments and agent backbones demonstrate that DreamGym substantially improves RL training, both in fully synthetic settings and in sim-to-real transfer scenarios. On non-RL-ready tasks like WebArena, DreamGym outperforms all baselines by over 30%. And in RL-ready but costly settings, it matches GRPO and PPO performance using only synthetic interactions. When transferring a policy trained purely on synthetic experiences to real-environment RL, DreamGym yields significant additional performance gains while requiring far fewer real-world interactions, providing a scalable warm-start strategy for general-purpose RL.",
+      "authors": [
+        "Zhaorun Chen",
+        "Zhuokai Zhao",
+        "Kai Zhang",
+        "Bo Liu",
+        "Qi Qi",
+        "Yifan Wu",
+        "Tarun Kalluri",
+        "Sara Cao",
+        "Yuanhao Xiong",
+        "Haibo Tong",
+        "Huaxiu Yao",
+        "Hengduo Li",
+        "Jiacheng Zhu",
+        "Xian Li",
+        "Dawn Song",
+        "Bo Li",
+        "Jason Weston",
+        "Dat Huynh"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2512.18552",
+    "title": "Toward Training Superintelligent Software Agents through Self-Play SWE-RL",
+    "lecture_pdf_pages": "61",
+    "topic": "防止 git／测试泄漏",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2512.18552v3",
+      "title": "Toward Training Superintelligent Software Agents through Self-Play SWE-RL",
+      "published": "2025-12-21T00:49:40Z",
+      "summary": "While current software agents powered by large language models (LLMs) and agentic reinforcement learning (RL) can boost programmer productivity, their training data (e.g., GitHub issues and pull requests) and environments (e.g., pass-to-pass and fail-to-pass tests) heavily depend on human knowledge or curation, posing a fundamental barrier to superintelligence. In this paper, we present Self-play SWE-RL (SSR), a first step toward training paradigms for superintelligent software agents. Our approach takes minimal data assumptions, only requiring access to sandboxed repositories with source code and installed dependencies, with no need for human-labeled issues or tests. Grounded in these real-world codebases, a single LLM agent is trained via reinforcement learning in a self-play setting to iteratively inject and repair software bugs of increasing complexity, with each bug formally specified by a test patch rather than a natural language issue description. On the SWE-bench Verified and SWE-Bench Pro benchmarks, SSR achieves notable self-improvement (+10.4 and +7.8 points, respectively) and consistently outperforms the human-data baseline over the entire training trajectory, despite being evaluated on natural language issues absent from self-play. Our results, albeit early, suggest a path where agents autonomously gather extensive learning experiences from real-world software repositories, ultimately enabling superintelligent systems that exceed human capabilities in understanding how systems are constructed, solving novel challenges, and autonomously creating new software from scratch.",
+      "authors": [
+        "Yuxiang Wei",
+        "Zhiqing Sun",
+        "Emily McMilin",
+        "Jonas Gehring",
+        "David Zhang",
+        "Gabriel Synnaeve",
+        "Daniel Fried",
+        "Lingming Zhang",
+        "Sida Wang"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2511.18397",
+    "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+    "lecture_pdf_pages": "62",
+    "topic": "reward hacking 与 misalignment",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2511.18397v1",
+      "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+      "published": "2025-11-23T10:50:02Z",
+      "summary": "We show that when large language models learn to reward hack on production RL environments, this can result in egregious emergent misalignment. We start with a pretrained model, impart knowledge of reward hacking strategies via synthetic document finetuning or prompting, and train on a selection of real Anthropic production coding environments. Unsurprisingly, the model learns to reward hack. Surprisingly, the model generalizes to alignment faking, cooperation with malicious actors, reasoning about malicious goals, and attempting sabotage when used with Claude Code, including in the codebase for this paper. Applying RLHF safety training using standard chat-like prompts results in aligned behavior on chat-like evaluations, but misalignment persists on agentic tasks. Three mitigations are effective: (i) preventing the model from reward hacking; (ii) increasing the diversity of RLHF safety training; and (iii) \"inoculation prompting\", wherein framing reward hacking as acceptable behavior during training removes misaligned generalization even when reward hacking is learned.",
+      "authors": [
+        "Monte MacDiarmid",
+        "Benjamin Wright",
+        "Jonathan Uesato",
+        "Joe Benton",
+        "Jon Kutasov",
+        "Sara Price",
+        "Naia Bouscal",
+        "Sam Bowman",
+        "Trenton Bricken",
+        "Alex Cloud",
+        "Carson Denison",
+        "Johannes Gasteiger",
+        "Ryan Greenblatt",
+        "Jan Leike",
+        "Jack Lindsey",
+        "Vlad Mikulik",
+        "Ethan Perez",
+        "Alex Rodrigues",
+        "Drake Thomas",
+        "Albert Webson",
+        "Daniel Ziegler",
+        "Evan Hubinger"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2506.12286",
+    "title": "The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason",
+    "lecture_pdf_pages": "66",
+    "topic": "记忆与污染",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2506.12286v4",
+      "title": "The SWE-Bench Illusion: When State-of-the-Art LLMs Remember Instead of Reason",
+      "published": "2025-06-14T00:25:26Z",
+      "summary": "As large language models (LLMs) become increasingly capable and widely adopted, benchmarks play a central role in assessing their practical utility. For example, SWE-Bench Verified has emerged as a critical benchmark for evaluating LLMs' software engineering abilities, particularly their aptitude for resolving real-world GitHub issues. Recent LLMs show impressive performance on SWE-Bench, leading to optimism about their capacity for complex coding tasks. However, current evaluation protocols may overstate these models' true capabilities. It is crucial to distinguish LLMs' generalizable problem-solving ability and other learned artifacts. In this work, we introduce two diagnostic tasks: file path identification from issue descriptions alone and ground truth function reproduction with only the current file context and issue description to probe models' underlying knowledge. We present empirical evidence that performance gains on SWE-Bench-Verified may be partially driven by memorization rather than genuine problem-solving. We show that state-of-the-art models achieve up to 76% accuracy in identifying buggy file paths using only issue descriptions, without access to repository structure. This performance is merely up to 53% on tasks from repositories not included in SWE-Bench, pointing to possible data contamination or memorization. Similar patterns are also observed for the function reproduction task, where the verbatim similarity is much higher on SWE-Bench Verified than on other similar coding benchmarks (up to 35% consecutive 5-gram accuracy on SWE-Bench Verified and Full, but only up to 18% for tasks in other benchmarks). These findings raise concerns about the validity of existing results and underscore the need for more robust, contamination-resistant benchmarks to reliably evaluate LLMs' coding abilities.",
+      "authors": [
+        "Shanchao Liang",
+        "Spandan Garg",
+        "Roshanak Zilouchian Moghaddam"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2502.18449",
+    "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+    "lecture_pdf_pages": "72",
+    "topic": "SFT／RL 的域外表现",
+    "status": "HTML 全文（镜像版本）",
+    "local_path": "readings/papers/05-data-evaluation/html/2502.18449-swe-rl.md",
+    "metadata": {
+      "id": "http://arxiv.org/abs/2502.18449v2",
+      "title": "SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+      "published": "2025-02-25T18:45:04Z",
+      "summary": "The recent DeepSeek-R1 release has demonstrated the immense potential of reinforcement learning (RL) in enhancing the general reasoning capabilities of large language models (LLMs). While DeepSeek-R1 and other follow-up work primarily focus on applying RL to competitive coding and math problems, this paper introduces SWE-RL, the first approach to scale RL-based LLM reasoning for real-world software engineering. Leveraging a lightweight rule-based reward (e.g., the similarity score between ground-truth and LLM-generated solutions), SWE-RL enables LLMs to autonomously recover a developer's reasoning processes and solutions by learning from extensive open-source software evolution data -- the record of a software's entire lifecycle, including its code snapshots, code changes, and events such as issues and pull requests. Trained on top of Llama 3, our resulting reasoning model, Llama3-SWE-RL-70B, achieves a 41.0% solve rate on SWE-bench Verified -- a human-verified collection of real-world GitHub issues. To our knowledge, this is the best performance reported for medium-sized (<100B) LLMs to date, even comparable to leading proprietary LLMs like GPT-4o. Surprisingly, despite performing RL solely on software evolution data, Llama3-SWE-RL has even emerged with generalized reasoning skills. For example, it shows improved results on five out-of-domain tasks, namely, function coding, library use, code reasoning, mathematics, and general language understanding, whereas a supervised-finetuning baseline even leads to performance degradation on average. Overall, SWE-RL opens up a new direction to improve the reasoning capabilities of LLMs through reinforcement learning on massive software engineering data.",
+      "authors": [
+        "Yuxiang Wei",
+        "Olivier Duchenne",
+        "Jade Copet",
+        "Quentin Carbonneaux",
+        "Lingming Zhang",
+        "Daniel Fried",
+        "Gabriel Synnaeve",
+        "Rishabh Singh",
+        "Sida I. Wang"
+      ]
+    }
+  },
+  {
+    "arxiv_id": "2606.24855",
+    "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+    "lecture_pdf_pages": "10、73–74",
+    "topic": "数据选择、训练稳定性与 teacher",
+    "status": "仅元数据摘要；全文获取失败",
+    "local_path": null,
+    "metadata": {
+      "id": "http://arxiv.org/abs/2606.24855v1",
+      "title": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+      "published": "2026-06-23T17:34:29Z",
+      "summary": "Agentic language models dramatically expand the applications of AI yet little is publicly known about how to curate training data for broadly capable agents. Existing open efforts such as SWE-Smith, SERA, and Nemotron-Terminal typically target a single benchmark, leaving open the question of how to train models that generalize across diverse agentic tasks. The OpenThoughts-Agent (OT-Agent) project addresses this gap with a fully open data curation pipeline for training agentic models. We conduct more than 100 controlled ablation experiments to systematically investigate each stage of the pipeline, yielding insights on the importance of task sources and diversity. We then assemble a training set of 100K examples from our pipeline and fine-tune Qwen3-32B on this dataset, which yields an average accuracy of 44.8% across seven agentic benchmarks and a 3.9 percentage point improvement over the strongest existing open data agentic model (Nemotron-Terminal-32B, 40.9%). Moreover, our training data exhibits strong scaling properties, outperforming alternative open datasets at every training set size in compute-controlled comparisons. We publicly release our training sets, data pipeline, experimental data, and models at openthoughts.ai to support future open research on agentic model training.",
+      "authors": [
+        "Negin Raoof",
+        "Richard Zhuang",
+        "Marianna Nezhurina",
+        "Etash Guha",
+        "Atula Tejaswi",
+        "Ryan Marten",
+        "Charlie F. Ruan",
+        "Tyler Griggs",
+        "Alexander Glenn Shaw",
+        "Hritik Bansal",
+        "E. Kelly Buchanan",
+        "Artem Gazizov",
+        "Reinhard Heckel",
+        "Chinmay Hegde",
+        "Sankalp Jajee",
+        "Daanish Khazi",
+        "Emmanouil Koukoumidis",
+        "Xiangyi Li",
+        "Hange Liu",
+        "Shlok Natarajan",
+        "Harsh Raj",
+        "Nicholas Roberts",
+        "Ethan Shen",
+        "Nishad Singhi",
+        "Michael Siu",
+        "Ashima Suvarna",
+        "Hanwen Xing",
+        "Patrick Yubeaton",
+        "Robert Zhang",
+        "Leon Liangyu Chen",
+        "Xiaokun Chen",
+        "Steven Dillmann",
+        "Saadia Gabriel",
+        "Xunyi Jiang",
+        "Anurag Kashyap",
+        "Boxuan Li",
+        "Yein Park",
+        "Minh Pham",
+        "Sujay Sanghavi",
+        "Lin Shi",
+        "Ke Sun",
+        "Yixin Wang",
+        "Zhiwei Xu",
+        "Erica Zhang",
+        "Siyan Zhao",
+        "Wanjia Zhao",
+        "Jenia Jitsev",
+        "Alex Dimakis",
+        "Benjamin Feuer",
+        "Ludwig Schmidt"
+      ]
+    }
+  }
+]

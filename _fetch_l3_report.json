@@ -1,0 +1,314 @@
+{
+ "papers": [
+  [
+   "2409.04701-late-chunking.pdf",
+   "已有",
+   470179,
+   "https://arxiv.org/pdf/2409.04701",
+   "p30 · Günther et al., 2024, Late Chunking"
+  ],
+  [
+   "1910.13461-bart.pdf",
+   "已有",
+   296072,
+   "https://arxiv.org/pdf/1910.13461",
+   "p19 · Generator: BART · Lewis et al., 2020"
+  ],
+  [
+   "1704.00051-drqa-reading-wikipedia.pdf",
+   "已有",
+   2048034,
+   "https://arxiv.org/pdf/1704.00051",
+   "p12 · Chen et al., 2017, Reading Wikipedia to Answer Open-domain Questions (DrQA)"
+  ],
+  [
+   "2004.04906-dpr-dense-passage-retrieval.pdf",
+   "已有",
+   383508,
+   "https://arxiv.org/pdf/2004.04906",
+   "p18/43/44/47 · Karpukhin et al., 2020, Dense Passage Retrieval"
+  ],
+  [
+   "2312.10997-rag-survey.pdf",
+   "已有",
+   1662567,
+   "https://arxiv.org/pdf/2312.10997",
+   "p21 · Gao et al., 2024, Different Variants of RAG"
+  ],
+  [
+   "2002.08909-realm.pdf",
+   "已有",
+   419037,
+   "https://arxiv.org/pdf/2002.08909",
+   "p14 · 「See also works like REALM, DPR」· Guu et al., 2020"
+  ],
+  [
+   "2401.18059-raptor.pdf",
+   "已有",
+   2547113,
+   "https://arxiv.org/pdf/2401.18059",
+   "p32/33 · Sarthi et al., RAPTOR"
+  ],
+  [
+   "ftir2009-robertson-zaragoza-bm25.pdf",
+   "已有",
+   423997,
+   "https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf",
+   "p41 · BM25 公式的规范出处（Robertson & Zaragoza, 2009）"
+  ],
+  [
+   "1905.01969-poly-encoders.pdf",
+   "已有",
+   598060,
+   "https://arxiv.org/pdf/1905.01969",
+   "p50 · Humeau et al., 2020, Cross-Encoders and Reranking"
+  ],
+  [
+   "1603.09320-hnsw.pdf",
+   "已有",
+   2636958,
+   "https://arxiv.org/pdf/1603.09320",
+   "p37/38 · HNSW (Malkov & Yashunin)"
+  ],
+  [
+   "2401.15884-crag-corrective-rag.pdf",
+   "已有",
+   667756,
+   "https://arxiv.org/pdf/2401.15884",
+   "p58 · Yan et al., 2024, CRAG"
+  ],
+  [
+   "2503.09516-search-r1.pdf",
+   "已有",
+   645723,
+   "https://arxiv.org/pdf/2503.09516",
+   "p59–61 · Jin et al., 2025, Search-R1"
+  ],
+  [
+   "1908.10084-sentence-bert.pdf",
+   "已有",
+   548961,
+   "https://arxiv.org/pdf/1908.10084",
+   "p23 表格 Passage 行 · Sentence-BERT"
+  ],
+  [
+   "sigir2009-cormack-rrf.pdf",
+   "已有",
+   66196,
+   "https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf",
+   "p49 · Reciprocal Rank Fusion（Cormack et al., SIGIR 2009）"
+  ],
+  [
+   "2404.16130-graphrag-local-to-global.pdf",
+   "已有",
+   6893854,
+   "https://arxiv.org/pdf/2404.16130",
+   "p34 · Edge et al., 2024, GraphRAG query-focused summarization"
+  ],
+  [
+   "2501.00309-graphrag-survey.pdf",
+   "已有",
+   8896579,
+   "https://arxiv.org/pdf/2501.00309",
+   "p35 · Han et al., 2025, GraphRAG: More Variants"
+  ],
+  [
+   "2212.03533-e5-text-embeddings.pdf",
+   "已有",
+   484956,
+   "https://arxiv.org/pdf/2212.03533",
+   "p23 表格 Passage 行 · E5"
+  ],
+  [
+   "2307.03172-lost-in-the-middle.pdf",
+   "已有",
+   747542,
+   "https://arxiv.org/pdf/2307.03172",
+   "p63 失败模式「Lost in the middle / Position bias」· Liu et al."
+  ],
+  [
+   "2310.11511-self-rag.pdf",
+   "已有",
+   1405127,
+   "https://arxiv.org/pdf/2310.11511",
+   "p57 · Asai et al., 2024, Self-RAG"
+  ],
+  [
+   "1702.08734-faiss-billion-scale-gpu.pdf",
+   "已有",
+   1233821,
+   "https://arxiv.org/pdf/1702.08734",
+   "p36 Vector Search / ANN 的工程底座 · FAISS"
+  ],
+  [
+   "1607.00653-node2vec.pdf",
+   "已有",
+   800198,
+   "https://arxiv.org/pdf/1607.00653",
+   "p23 表格 Graph 行 · node2vec"
+  ],
+  [
+   "2103.00020-clip.pdf",
+   "已有",
+   6813639,
+   "https://arxiv.org/pdf/2103.00020",
+   "p23 表格 Multimodal 行 · CLIP"
+  ],
+  [
+   "1301.3781-word2vec.pdf",
+   "已有",
+   228716,
+   "https://arxiv.org/pdf/1301.3781",
+   "p23 表格 Static word 行 · word2vec"
+  ]
+ ],
+ "blogs": [
+  [
+   "w2-anthropic-contextual-retrieval.md",
+   "已有",
+   17947,
+   "https://www.anthropic.com/engineering/contextual-retrieval",
+   "p27–29 · Contextual Retrieval 原文（含那两处提升数字）"
+  ]
+ ],
+ "skipped": [
+  [
+   "https://github.com/facebookresearch/DrQA",
+   "DrQA 代码仓",
+   "是仓库不是论文；论文本体（Chen et al., 2017）已下"
+  ],
+  [
+   "https://community.databricks.com/t5/technical-blog/the-ultimate-guide-to-chunking-strategies-for-rag-applications/ba-p/113089",
+   "p24 chunking 策略图",
+   "厂商博客，不是论文"
+  ],
+  [
+   "https://mbrenndoerfer.com/writing/bm25-search-algorithm-elasticsearch-implementation",
+   "p42 IDF 对比图",
+   "图注来源，不是论文"
+  ],
+  [
+   "GloVe / BERT / RoBERTa",
+   "p23 嵌入表里的通用例子",
+   "表格背景项，不是这讲的方法；BERT 系在 11-768 / CS224N 那边已有上下文"
+  ]
+ ],
+ "size_mismatch": [],
+ "first_page": [
+  [
+   "1704.00051-drqa-reading-wikipedia.pdf",
+   "10",
+   "Reading Wikipedia to Answer Open-Domain Questions"
+  ],
+  [
+   "2002.08909-realm.pdf",
+   "12",
+   "REALM: Retrieval-Augmented Language Model Pre-Training"
+  ],
+  [
+   "2004.04906-dpr-dense-passage-retrieval.pdf",
+   "13",
+   "Dense Passage Retrieval for Open-Domain Question Answering"
+  ],
+  [
+   "1910.13461-bart.pdf",
+   "10",
+   "BART: Denoising Sequence-to-Sequence Pre-training for Natural"
+  ],
+  [
+   "2312.10997-rag-survey.pdf",
+   "21",
+   "1"
+  ],
+  [
+   "2409.04701-late-chunking.pdf",
+   "14",
+   "L ATE C HUNKING : C ONTEXTUAL C HUNK E MBED DINGS U SING L ONG -"
+  ],
+  [
+   "2401.18059-raptor.pdf",
+   "23",
+   "Published as a conference paper at ICLR 2024"
+  ],
+  [
+   "2404.16130-graphrag-local-to-global.pdf",
+   "26",
+   "arXiv:2404.16130v2 [cs.CL] 19 Feb 2025"
+  ],
+  [
+   "2501.00309-graphrag-survey.pdf",
+   "88",
+   "Retrieval-Augmented Generation with Graphs"
+  ],
+  [
+   "1603.09320-hnsw.pdf",
+   "13",
+   "IEEE TRANSACTIONS ON JOURNAL NAME, MANUSCRIPT ID"
+  ],
+  [
+   "ftir2009-robertson-zaragoza-bm25.pdf",
+   "59",
+   "\u0001 in"
+  ],
+  [
+   "1905.01969-poly-encoders.pdf",
+   "14",
+   "Published as a conference paper at ICLR 2020"
+  ],
+  [
+   "sigir2009-cormack-rrf.pdf",
+   "2",
+   "Reciprocal Rank Fusion outperforms Condorcet and"
+  ],
+  [
+   "2310.11511-self-rag.pdf",
+   "30",
+   "Preprint."
+  ],
+  [
+   "2401.15884-crag-corrective-rag.pdf",
+   "16",
+   "Corrective Retrieval Augmented Generation"
+  ],
+  [
+   "2503.09516-search-r1.pdf",
+   "31",
+   "Published as a conference paper at COLM 2025"
+  ],
+  [
+   "2307.03172-lost-in-the-middle.pdf",
+   "18",
+   "Lost in the Middle: How Language Models Use Long Contexts"
+  ],
+  [
+   "1908.10084-sentence-bert.pdf",
+   "11",
+   "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks"
+  ],
+  [
+   "2212.03533-e5-text-embeddings.pdf",
+   "17",
+   "arXiv:2212.03533v2 [cs.CL] 22 Feb 2024"
+  ],
+  [
+   "2103.00020-clip.pdf",
+   "48",
+   "Learning Transferable Visual Models From Natural Language Superv"
+  ],
+  [
+   "1301.3781-word2vec.pdf",
+   "12",
+   "arXiv:1301.3781v3 [cs.CL] 7 Sep 2013"
+  ],
+  [
+   "1607.00653-node2vec.pdf",
+   "10",
+   "node2vec: Scalable Feature Learning for Networks"
+  ],
+  [
+   "1702.08734-faiss-billion-scale-gpu.pdf",
+   "12",
+   "arXiv:1702.08734v1 [cs.CV] 28 Feb 2017"
+  ]
+ ]
+}

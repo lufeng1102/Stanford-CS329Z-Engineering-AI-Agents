@@ -1,0 +1,28 @@
+{
+  "attempt_manifest": {
+    "artifacts_dir": "artifacts",
+    "exit_code": 0,
+    "stderr": "",
+    "stdout": "wrote config.json with a remaining issue",
+    "stop_reason": "max_steps",
+    "task_id": "T03-config-repair",
+    "timed_out": false
+  },
+  "events": [
+    {
+      "action": "read config.yaml",
+      "observation": "debug is true",
+      "turn": 1
+    },
+    {
+      "action": "write config.json",
+      "observation": "port fixed but debug not changed",
+      "turn": 2
+    }
+  ],
+  "final_output": "wrote config.json with a remaining issue",
+  "request": "修复配置并关闭 debug。",
+  "stop_reason": "max_steps",
+  "task_id": "T03-config-repair",
+  "trace_version": "raw-trace-0.1"
+}

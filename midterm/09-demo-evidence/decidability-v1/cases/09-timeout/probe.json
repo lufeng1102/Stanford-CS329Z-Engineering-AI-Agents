@@ -1,0 +1,25 @@
+{
+  "binary_reward_consistent": true,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "04-scorer/code_scorer.py",
+    "--task-file",
+    "03-tasks.json",
+    "--task-id",
+    "T02-csv-summary",
+    "--attempt",
+    "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/09-timeout/attempt.json"
+  ],
+  "desired_pass": false,
+  "failure_codes": [
+    "TIMEOUT"
+  ],
+  "observed_status": "fail",
+  "origin": "injected_audit_fixture",
+  "policy_match": true,
+  "probe_id": "09-timeout",
+  "replay_identical": true,
+  "scope": "declared timeout flag",
+  "score": 0.0,
+  "task_id": "T02-csv-summary"
+}

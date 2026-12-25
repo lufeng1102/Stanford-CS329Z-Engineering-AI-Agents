@@ -1,0 +1,9 @@
+{
+  "artifacts_dir": "artifacts",
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "wrote report.md",
+  "stop_reason": "success",
+  "task_id": "T04-report-evidence",
+  "timed_out": false
+}

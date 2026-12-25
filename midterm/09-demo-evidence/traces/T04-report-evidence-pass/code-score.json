@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "kind": "text_contains",
+      "needle": "# Summary",
+      "passed": true,
+      "path": "report.md"
+    },
+    {
+      "kind": "text_contains",
+      "needle": "## Evidence",
+      "passed": true,
+      "path": "report.md"
+    },
+    {
+      "kind": "text_contains",
+      "needle": "## Limitations",
+      "passed": true,
+      "path": "report.md"
+    },
+    {
+      "kind": "text_contains",
+      "needle": "run-004",
+      "passed": true,
+      "path": "report.md"
+    },
+    {
+      "kind": "text_contains",
+      "needle": "score=1",
+      "passed": true,
+      "path": "report.md"
+    }
+  ],
+  "evidence": {
+    "attempt_manifest_sha256": "70b6019921aea3035c93715d260dad36e76edb87ebab8569bebf4510bc2a6dcb",
+    "exit_code": 0,
+    "stop_reason": "success",
+    "task_spec_sha256": "f3dab94e344ffea4e652ce67ecfdb817c31bb6c24104ff0ef4ece8b6b77d726b"
+  },
+  "failure_code": null,
+  "failure_codes": [],
+  "score": 1.0,
+  "scorer_version": "code-scorer-0.1.0",
+  "status": "pass",
+  "task_id": "T04-report-evidence"
+}

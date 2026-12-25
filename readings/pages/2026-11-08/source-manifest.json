@@ -1,0 +1,48 @@
+{
+  "captured_date": "2026-11-08",
+  "timezone": "Asia/Shanghai",
+  "source_site": "https://cs329z.stanford.edu/index.html",
+  "why_snapshot": "L12 / L13 slides released; Final Report Due pinned to Fri Dec 11",
+  "commit": null,
+  "commit_resolution": "unresolved: github.com (git ls-remote) and raw.githubusercontent.com were both unreachable at capture time (TLS / connection timeout), unlike 2026-11-04 when raw.githubusercontent worked. Only the rendered page is snapshotted this round; the JSON source data was not re-fetched.",
+  "sources": [
+    {
+      "url": "https://cs329z.stanford.edu/index.html",
+      "path": "readings/pages/2026-11-08/index.html",
+      "sha256": "9ff0611a9734beea0a200a41048e297b2f55c300949b33e41bb74ad027afaff9",
+      "bytes": 40236,
+      "status": "downloaded",
+      "http_status": 200,
+      "note": "browser UA required; bare curl was blocked and returned nothing within 120 s"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture12.pdf",
+      "path": "slides/lecture12.pdf",
+      "sha256": "53e43ffd6d51e0350910f6c09ba5158ca6898e57f8b857b40d2b8dddeab75ee3",
+      "bytes": 5718520,
+      "pages": 70,
+      "status": "downloaded",
+      "note": "single-connection curl stalled at ~9 KB/s and truncated at 1.6 MB; fetched with 8 parallel HTTP Range requests (Accept-Ranges: bytes)"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture13.pdf",
+      "path": "slides/lecture13.pdf",
+      "sha256": "d5c3b6da37e0651c2467d886fae68435d9f59b285e07ac6ae868c43f969fe114",
+      "bytes": 13232118,
+      "pages": 71,
+      "status": "downloaded",
+      "note": "same parallel-range method; verified %PDF header, %%EOF trailer, and pdfinfo page count"
+    }
+  ],
+  "diff_vs_2026_11_04": {
+    "index_html_additions": [
+      "L12 slides link -> slides/lecture12.pdf (Week 7, Mon Nov 2, Data Selection & Quality)",
+      "L13 slides link -> slides/lecture13.pdf (Week 7, Wed Nov 4, Evaluation Fundamentals & Benchmark Design)"
+    ],
+    "index_html_edits": [
+      "Andrew Ng description: 'a Professor of Computer Science' -> 'an Adjunct Professor of Computer Science'",
+      "#deadlines: Final Report Due 'Dec 7-11 / TBA' -> 'Fri Dec 11 / 11:59 p.m.'"
+    ],
+    "bytes": {"2026-11-04": 39828, "2026-11-08": 40236}
+  }
+}

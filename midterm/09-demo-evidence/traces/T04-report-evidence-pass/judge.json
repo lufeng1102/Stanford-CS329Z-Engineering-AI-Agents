@@ -1,0 +1,15 @@
+{
+  "code_score_path": "courses/核心/CS329Z/midterm/09-demo-evidence/traces/T04-report-evidence-pass/code-score.json",
+  "judge_version": "minimal-judge-0.1.0",
+  "model": "UNCONFIGURED",
+  "prompt": "{\n  \"code_score\": {\n    \"score\": 1.0,\n    \"status\": \"pass\"\n  },\n  \"events\": [\n    {\n      \"action\": \"read run.json\",\n      \"observation\": \"run-004 score=1\",\n      \"turn\": 1\n    },\n    {\n      \"action\": \"write report.md\",\n      \"observation\": \"required headings and evidence saved\",\n      \"turn\": 2\n    }\n  ],\n  \"final_output\": \"wrote report.md\",\n  \"instruction\": \"Return JSON only with integer scores and one evidence sentence per rubric dimension.\",\n  \"request\": \"根据运行记录写最小报告。\",\n  \"rubric\": {\n    \"evidence_consistency\": \"0=no evidence, 1=partial, 2=evidence supports claims\",\n    \"format_constraints\": \"0=violates hard constraints, 1=minor deviation, 2=fully compliant\",\n    \"task_completion\": \"0=not completed, 1=partial, 2=complete\"\n  }\n}",
+  "prompt_sha256": "3c0392e01429ed81cd6413a31d8227cc01e0620f1ceb088fbc1bc4eb45489933",
+  "reason": "NO_LLM_RESPONSE_SUPPLIED",
+  "rubric": {
+    "evidence_consistency": "0=no evidence, 1=partial, 2=evidence supports claims",
+    "format_constraints": "0=violates hard constraints, 1=minor deviation, 2=fully compliant",
+    "task_completion": "0=not completed, 1=partial, 2=complete"
+  },
+  "status": "not_run",
+  "temperature": 0.0
+}

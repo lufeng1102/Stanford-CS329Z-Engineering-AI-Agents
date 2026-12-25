@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "failure_code": "MISSING_ARTIFACT",
+      "kind": "json_field_equal",
+      "passed": false,
+      "path": "summary.json"
+    },
+    {
+      "failure_code": "MISSING_ARTIFACT",
+      "kind": "json_field_equal",
+      "passed": false,
+      "path": "summary.json"
+    },
+    {
+      "failure_code": "MISSING_ARTIFACT",
+      "kind": "json_field_equal",
+      "passed": false,
+      "path": "summary.json"
+    }
+  ],
+  "evidence": {
+    "attempt_manifest_sha256": "a5bae3e49c21763e0e43355e533dc7a1f211635904e5d13747e42325a26623df",
+    "exit_code": 0,
+    "stop_reason": "success",
+    "task_spec_sha256": "8eb42e21a36ce43dc58457b7e483d101089a0aec6fd15a6aa5df935d539913c7"
+  },
+  "failure_code": "MISSING_ARTIFACT",
+  "failure_codes": [
+    "MISSING_ARTIFACT",
+    "MISSING_ARTIFACT",
+    "MISSING_ARTIFACT"
+  ],
+  "score": 0.0,
+  "scorer_version": "code-scorer-0.1.0",
+  "status": "fail",
+  "task_id": "T02-csv-summary"
+}

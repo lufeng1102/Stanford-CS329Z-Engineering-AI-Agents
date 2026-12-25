@@ -1,0 +1,129 @@
+{
+  "archive": "hw2-harness-20261104.zip",
+  "sha256": "e85c10d33b1214732f0a51273a529d42ef16d2680a29fb0b676549a21b86e34e",
+  "bytes": 1813480,
+  "file_count": 28,
+  "source_repository": "https://github.com/cs329z/assignment2-harness",
+  "commit": "be78339f6e74d58cd426f272f61885d619f6edd1",
+  "download_url": "https://codeload.github.com/cs329z/assignment2-harness/zip/refs/heads/main",
+  "download_date": "2026-11-04",
+  "handout_version": "26.1.0",
+  "handout_sha256": "294491b79a0f8b76f3db7293dcc2ae147a0573a6368693799b7f162552b743b5",
+  "handout_bytes": 1740882,
+  "extracted_to": "readings/assignments/hw2-harness/",
+  "note": "zip 内顶层目录为 assignment2-harness-main/，解压时去掉了该层；未改动任何上游文件",
+  "files": {
+    ".env.example": {
+      "sha256": "01408097b3cc000b545936002a2b0dfc229cd59b3e92f1cac5750c8cbdb9172a",
+      "bytes": 104
+    },
+    ".gitignore": {
+      "sha256": "ef9c0aa64223fcafc1f7ee194f9ea213220324864d4ed8afe32657f2b8132c03",
+      "bytes": 280
+    },
+    "CHANGELOG.md": {
+      "sha256": "e7525e411f04d8fb47004be408ade100a5f1598f46598383e3f1355abb40946d",
+      "bytes": 54
+    },
+    "LICENSE": {
+      "sha256": "6d25e5e0c30bd0dc66cefae498f3b8a898da3c4eaeb7c5a8848965608e2ce876",
+      "bytes": 1126
+    },
+    "README.md": {
+      "sha256": "5b64e40166704ccb26683a690f9f66567963f50368ff0269b85c9d0e34114094",
+      "bytes": 2500
+    },
+    "check_submission.py": {
+      "sha256": "f9defaa64a898d2eb3cd2ff7ca45cee2a83e094bb5968bc7f2773880e227f1f7",
+      "bytes": 10228
+    },
+    "cs329z_assignment2_evaluation.pdf": {
+      "sha256": "294491b79a0f8b76f3db7293dcc2ae147a0573a6368693799b7f162552b743b5",
+      "bytes": 1740882
+    },
+    "pinned_agent.py": {
+      "sha256": "34e964136c56fb83218cc17df20fbc63f0fd5da70058facebbedb003d2c55bd9",
+      "bytes": 3353
+    },
+    "pyproject.toml": {
+      "sha256": "e14e2008d72e95a3b22b41c793cb80b2b5027b4b913b059796b6359af050310e",
+      "bytes": 1038
+    },
+    "tasks/humaneval-0/environment/Dockerfile": {
+      "sha256": "9350a04e9a37a24445ce02085c11ab59327b8b6c49ef6441ea28a02b6adb62e2",
+      "bytes": 225
+    },
+    "tasks/humaneval-0/environment/humaneval_0.py": {
+      "sha256": "75817c65c6ae04483b3fff19b2fc682a2fc23629e14a05d581dc2eff2a1fa523",
+      "bytes": 322
+    },
+    "tasks/humaneval-0/instruction.md": {
+      "sha256": "ade1bb1777aac6fb5eae04dabc4a49eaa615196fb16c489d6cb1670d8965ea35",
+      "bytes": 282
+    },
+    "tasks/humaneval-0/solution/solve.sh": {
+      "sha256": "1589ae95c0d5ebc013d22b27469c17cec179dc7ce7f0ce14812c26d9bb946026",
+      "bytes": 445
+    },
+    "tasks/humaneval-0/task.toml": {
+      "sha256": "47ea7a919a59e66cbe2415d28f18a83a1eab2ee6f2db84d542aa19e3c4369ea7",
+      "bytes": 739
+    },
+    "tasks/humaneval-0/tests/test.sh": {
+      "sha256": "62c4887b35447e7ff495fc2e2e61f49710ab36f23559878f2d661e204abf9607",
+      "bytes": 151
+    },
+    "tasks/humaneval-0/tests/test_outputs.py": {
+      "sha256": "42875222fff8b7467a60384ef88c800e8742adeb851fd37182ddcb51c37fe0db",
+      "bytes": 664
+    },
+    "uv.lock": {
+      "sha256": "2880a5decd15b8d201ec48eb5660b7236b9ef4d953990b88275a35e8b03cea6b",
+      "bytes": 328969
+    },
+    "writeup/2_basics/responses.md": {
+      "sha256": "61328031f415810e6f1dea00aca6ca7a4049541d18d795f9ea599f4539ccdafc",
+      "bytes": 708
+    },
+    "writeup/3_run_example_tasks/artifacts/.gitkeep": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "writeup/3_run_example_tasks/responses.md": {
+      "sha256": "0ebb8fc0287c7127115998453826af6f3e8358ac3914fd02b7175ff205d6d79e",
+      "bytes": 4517
+    },
+    "writeup/4_create_tasks/Makefile": {
+      "sha256": "3968903f984e3712422fe9b9d87062939b8f8e15e5c4f66f9594e31225d6c62a",
+      "bytes": 225
+    },
+    "writeup/4_create_tasks/cs329z.sty": {
+      "sha256": "d46fe5b514e0d541308d0ab317ff59da746f9dcb7e2d6340d174eedb20a0c18c",
+      "bytes": 5985
+    },
+    "writeup/4_create_tasks/report.pdf": {
+      "sha256": "ea1d744adef5d5fd56e767f6609fd6c9f0a4a8de995d7a83105eba218092eafc",
+      "bytes": 17323
+    },
+    "writeup/4_create_tasks/report.tex": {
+      "sha256": "f5ddc7155441fec8bda4fd790701e45fb195cca0fc2d3080d17d25857551da5b",
+      "bytes": 1345
+    },
+    "writeup/5_peer_review/Makefile": {
+      "sha256": "3a9481acb87da532259fa936d20f749a4933174b5278598c3f43767487f8bd94",
+      "bytes": 230
+    },
+    "writeup/5_peer_review/cs329z.sty": {
+      "sha256": "d46fe5b514e0d541308d0ab317ff59da746f9dcb7e2d6340d174eedb20a0c18c",
+      "bytes": 5985
+    },
+    "writeup/5_peer_review/peer_review.pdf": {
+      "sha256": "2b1a4e9fa634ba642b61c8ef44115d0ddc8b400b14902e8da6960b4d794e1ade",
+      "bytes": 108184
+    },
+    "writeup/5_peer_review/peer_review.tex": {
+      "sha256": "0b8b9a4e5e9d79dedbd92db45cd4694eec22598e82f0d18a7bf451e9c6fa6fec",
+      "bytes": 3467
+    }
+  }
+}

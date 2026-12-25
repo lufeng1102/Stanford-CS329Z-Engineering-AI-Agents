@@ -1,0 +1,77 @@
+{
+  "schema_version": "cs329z-minimal-task-1.0",
+  "source": {
+    "course": "CS329Z",
+    "assignment": "HW2",
+    "handout_version": "26.1.0",
+    "harness_commit": "be78339f6e74d58cd426f272f61885d619f6edd1"
+  },
+  "tasks": [
+    {
+      "task_id": "T01-json-normalize",
+      "split": "dev",
+      "request": "读取输入记录，输出 artifacts/result.json；保留 name，并将 tags 去重后按字典序排列。",
+      "environment": {"root": "isolated workspace", "assets": ["input.json"], "network": "off"},
+      "stopping_criteria": {"max_steps": 8, "timeout_sec": 30, "success_condition": "result.json passes all checks"},
+      "expected_artifact": "artifacts/result.json",
+      "scorer": {
+        "name": "code-scorer",
+        "version": "code-scorer-0.1.0",
+        "checks": [{"kind": "json_equal", "path": "result.json", "expected": {"name": "Ada", "tags": ["agent", "eval"]}}]
+      },
+      "judge": {"enabled": true, "dimensions": ["task_completion", "evidence_consistency", "format_constraints"]}
+    },
+    {
+      "task_id": "T02-csv-summary",
+      "split": "dev",
+      "request": "检查输入 CSV 并输出 artifacts/summary.json，给出有效数据行数、value 总和与算术平均值。",
+      "environment": {"root": "isolated workspace", "assets": ["data.csv"], "network": "off"},
+      "stopping_criteria": {"max_steps": 10, "timeout_sec": 30, "success_condition": "all summary fields pass"},
+      "expected_artifact": "artifacts/summary.json",
+      "scorer": {
+        "name": "code-scorer",
+        "version": "code-scorer-0.1.0",
+        "checks": [
+          {"kind": "json_field_equal", "path": "summary.json", "field": "rows", "expected": 3},
+          {"kind": "json_field_equal", "path": "summary.json", "field": "total", "expected": 12},
+          {"kind": "json_field_equal", "path": "summary.json", "field": "mean", "expected": 4.0}
+        ]
+      },
+      "judge": {"enabled": true, "dimensions": ["task_completion", "evidence_consistency", "format_constraints"]}
+    },
+    {
+      "task_id": "T03-config-repair",
+      "split": "dev",
+      "request": "修复配置并输出 artifacts/config.json；必须保留 host=localhost、port=8080，并关闭 debug。",
+      "environment": {"root": "isolated workspace", "assets": ["config.yaml"], "network": "off"},
+      "stopping_criteria": {"max_steps": 8, "timeout_sec": 30, "success_condition": "config fields pass"},
+      "expected_artifact": "artifacts/config.json",
+      "scorer": {
+        "name": "code-scorer",
+        "version": "code-scorer-0.1.0",
+        "checks": [{"kind": "json_equal", "path": "config.json", "expected": {"debug": false, "host": "localhost", "port": 8080}}]
+      },
+      "judge": {"enabled": true, "dimensions": ["task_completion", "evidence_consistency", "format_constraints"]}
+    },
+    {
+      "task_id": "T04-report-evidence",
+      "split": "test",
+      "request": "根据运行记录写一份最小报告，包含 Summary、Evidence、Limitations 三个标题，并引用 run-004 与 score=1。",
+      "environment": {"root": "isolated workspace", "assets": ["run.json"], "network": "off"},
+      "stopping_criteria": {"max_steps": 8, "timeout_sec": 30, "success_condition": "report contains required evidence"},
+      "expected_artifact": "artifacts/report.md",
+      "scorer": {
+        "name": "code-scorer",
+        "version": "code-scorer-0.1.0",
+        "checks": [
+          {"kind": "text_contains", "path": "report.md", "needle": "# Summary"},
+          {"kind": "text_contains", "path": "report.md", "needle": "## Evidence"},
+          {"kind": "text_contains", "path": "report.md", "needle": "## Limitations"},
+          {"kind": "text_contains", "path": "report.md", "needle": "run-004"},
+          {"kind": "text_contains", "path": "report.md", "needle": "score=1"}
+        ]
+      },
+      "judge": {"enabled": true, "dimensions": ["task_completion", "evidence_consistency", "format_constraints"]}
+    }
+  ]
+}

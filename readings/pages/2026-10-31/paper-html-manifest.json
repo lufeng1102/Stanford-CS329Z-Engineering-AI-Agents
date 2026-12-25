@@ -1,0 +1,74 @@
+[
+  {
+    "arxiv_id": "2407.01502",
+    "path": "readings/papers/01-foundations-llms/html/2407.01502-ai-agents-that-matter.html",
+    "markdown_path": "readings/papers/01-foundations-llms/html/2407.01502-ai-agents-that-matter.md",
+    "source": "https://ar5iv.labs.arxiv.org/html/2407.01502",
+    "bytes": 344797,
+    "sha256": "1a0213281b2e45e9e922502b5d3b89f402eb0c318726af564fd726ff558cde17",
+    "title": "[2407.01502] AI Agents That Matter",
+    "markdown_chars": 142948,
+    "complete_length_and_html_end": true,
+    "version_limit": "mirror conversion; exact latest PDF revision not verified"
+  },
+  {
+    "arxiv_id": "2512.08296",
+    "path": "readings/papers/04-multi-agent-optimization/html/2512.08296-scaling-agent-systems.html",
+    "markdown_path": "readings/papers/04-multi-agent-optimization/html/2512.08296-scaling-agent-systems.md",
+    "source": "https://ar5iv.labs.arxiv.org/html/2512.08296",
+    "bytes": 500701,
+    "sha256": "93dafe6284ac4a0cded26bfca431c49be2570dd7f4aead8c4875e3cbd7e4adfe",
+    "title": "[2512.08296] Towards a Science of Scaling Agent Systems",
+    "markdown_chars": 164142,
+    "complete_length_and_html_end": true,
+    "version_limit": "mirror conversion; exact latest PDF revision not verified"
+  },
+  {
+    "arxiv_id": "2306.06070",
+    "path": "readings/papers/05-data-evaluation/html/2306.06070-mind2web.html",
+    "markdown_path": "readings/papers/05-data-evaluation/html/2306.06070-mind2web.md",
+    "source": "https://ar5iv.labs.arxiv.org/html/2306.06070",
+    "bytes": 239785,
+    "sha256": "7591100e0562246cd279557635898ab66b867a48d30a6abbccff2c05f70688af",
+    "title": "[2306.06070] Mind2Web: Towards a Generalist Agent for the Web",
+    "markdown_chars": 90978,
+    "complete_length_and_html_end": true,
+    "version_limit": "mirror conversion; exact latest PDF revision not verified"
+  },
+  {
+    "arxiv_id": "2505.20411",
+    "path": "readings/papers/05-data-evaluation/html/2505.20411-swe-rebench.html",
+    "markdown_path": "readings/papers/05-data-evaluation/html/2505.20411-swe-rebench.md",
+    "source": "https://ar5iv.labs.arxiv.org/html/2505.20411",
+    "bytes": 1310245,
+    "sha256": "d88849aab57346b9071b105c5e1b3d0d3d29452635efb26063867c2ade890062",
+    "title": "[2505.20411] SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents",
+    "markdown_chars": 159148,
+    "complete_length_and_html_end": true,
+    "version_limit": "mirror conversion; exact latest PDF revision not verified"
+  },
+  {
+    "arxiv_id": "2502.18449",
+    "path": "readings/papers/05-data-evaluation/html/2502.18449-swe-rl.html",
+    "markdown_path": "readings/papers/05-data-evaluation/html/2502.18449-swe-rl.md",
+    "source": "https://ar5iv.labs.arxiv.org/html/2502.18449",
+    "bytes": 248457,
+    "sha256": "a90aedef1d654db90b8c36e91672d7e02ee96ce12bc10a1d5becc81c27f84114",
+    "title": "[2502.18449] SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution",
+    "markdown_chars": 93771,
+    "complete_length_and_html_end": true,
+    "version_limit": "mirror conversion; exact latest PDF revision not verified"
+  },
+  {
+    "arxiv_id": "2511.03773",
+    "path": "readings/papers/05-data-evaluation/html/2511.03773-dreamgym.html",
+    "markdown_path": "readings/papers/05-data-evaluation/html/2511.03773-dreamgym.md",
+    "source": "https://ar5iv.labs.arxiv.org/html/2511.03773",
+    "bytes": 289591,
+    "sha256": "15ef3c0d3f57b067fcdf4b1d3976224c91126b928a234755a16459c03125c2cb",
+    "title": "[2511.03773] Scaling Agent Learning via Experience Synthesis",
+    "markdown_chars": 102263,
+    "complete_length_and_html_end": true,
+    "version_limit": "mirror conversion; exact latest PDF revision not verified"
+  }
+]

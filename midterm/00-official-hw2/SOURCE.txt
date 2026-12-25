@@ -1,0 +1,13 @@
+Source: https://github.com/cs329z/assignment2-harness
+Commit: be78339f6e74d58cd426f272f61885d619f6edd1
+Version: 26.1.0
+Fetched: 2026-11-04 America/New_York
+
+The PDF and selected starter files are a local evidence snapshot. This is not the submission repository.
+
+Full copy superset (all 28 files, includes writeup/ response templates, uv.lock, LICENSE,
+.env.example, and per-file SHA-256): ../../readings/assignments/hw2-harness/
+Provenance manifest: ../../readings/assignments/hw2-harness-20261104.manifest.json
+The 13 files shared with this snapshot were verified byte-identical on 2026-11-04 (diff -rq),
+so this copy exists only so midterm evidence stays self-contained; take upstream changes from
+the full copy, not from here.

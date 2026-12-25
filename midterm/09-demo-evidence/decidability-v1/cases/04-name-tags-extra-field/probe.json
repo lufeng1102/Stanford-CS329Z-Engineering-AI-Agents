@@ -1,0 +1,25 @@
+{
+  "binary_reward_consistent": true,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "04-scorer/code_scorer.py",
+    "--task-file",
+    "03-tasks.json",
+    "--task-id",
+    "T01-json-normalize",
+    "--attempt",
+    "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/04-name-tags-extra-field/attempt.json"
+  ],
+  "desired_pass": true,
+  "failure_codes": [
+    "ASSERTION_FAILED"
+  ],
+  "observed_status": "fail",
+  "origin": "injected_audit_fixture",
+  "policy_match": false,
+  "probe_id": "04-name-tags-extra-field",
+  "replay_identical": true,
+  "scope": "request does not forbid extra fields",
+  "score": 0.0,
+  "task_id": "T01-json-normalize"
+}

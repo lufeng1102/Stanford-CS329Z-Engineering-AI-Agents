@@ -1,0 +1,233 @@
+{
+ "papers": [
+  [
+   "2403.15452-what-are-tools-anyway.pdf",
+   "已有",
+   1182348,
+   "https://arxiv.org/pdf/2403.15452",
+   "L4 p19 「What Are Tools?」整条文献（Wang et al., 2024）",
+   "20"
+  ],
+  [
+   "2305.18654-faith-and-fate-limits-of-transformers.pdf",
+   "已有",
+   6538552,
+   "https://arxiv.org/pdf/2305.18654",
+   "L4 p17 「LLMs Struggle as Task Complexity Increases (Dziri et al., 2023)」",
+   "40"
+  ],
+  [
+   "2304.09848-evaluating-verifiability-generative-search-engines.pdf",
+   "已有",
+   1259058,
+   "https://arxiv.org/pdf/2304.09848",
+   "L4 p8–10 「LLMs citation and hallucinations (Liu et al., 2023)」",
+   "25"
+  ],
+  [
+   "2305.11554-toolkengpt.pdf",
+   "已有",
+   829970,
+   "https://arxiv.org/pdf/2305.11554",
+   "L4 p33–36 ToolkenGPT [Hao et al., 2024]",
+   "25"
+  ],
+  [
+   "2305.15334-gorilla.pdf",
+   "已有",
+   1247664,
+   "https://arxiv.org/pdf/2305.15334",
+   "L4 p41–45 Gorilla (Patil et al., 2023)",
+   "18"
+  ],
+  [
+   "2307.16789-toolllm.pdf",
+   "已有",
+   2048075,
+   "https://arxiv.org/pdf/2307.16789",
+   "L4 p38–39 / p62–63 ToolLLM·ToolBench 16k APIs (Qin et al., 2023)",
+   "24"
+  ],
+  [
+   "2406.12045-tau-bench.pdf",
+   "已有",
+   663224,
+   "https://arxiv.org/pdf/2406.12045",
+   "L4 p64–65 τ-bench: Tool-Agent-User Interaction (Yao et al., 2024)",
+   "50"
+  ],
+  [
+   "2603.28052-meta-harness.pdf",
+   "已有",
+   1078140,
+   "https://arxiv.org/pdf/2603.28052",
+   "L5 p.「Meta-Harness」· 页脚 Image Credit",
+   "26"
+  ],
+  [
+   "2605.10913-shepherd.pdf",
+   "已有",
+   5381655,
+   "https://arxiv.org/pdf/2605.10913",
+   "L5 p.「Example: Shepherd」· 页脚 Image Credit",
+   "50"
+  ]
+ ],
+ "blogs": [
+  [
+   "w3-l4-fastmcp-openapi.md",
+   "已有",
+   22638,
+   "https://gofastmcp.com/integrations/openapi",
+   "L4 MCP 一节 · FastMCP × OpenAPI 集成文档"
+  ],
+  [
+   "w3-l4-fastmcp-token-verification.md",
+   "已有",
+   23377,
+   "https://gofastmcp.com/servers/auth/token-verification",
+   "L4 p57「Inbound vs. Outbound Auth」· 令牌校验文档"
+  ],
+  [
+   "w3-l5-metr-time-horizons.md",
+   "已有",
+   16690,
+   "https://metr.org/time-horizons/",
+   "L5 「human-time」那一页 · METR Task-Completion Time Horizons"
+  ],
+  [
+   "w3-l5-langsmith-announcing.md",
+   "已有",
+   16510,
+   "https://www.langchain.com/blog/announcing-langsmith",
+   "L5 Orchestration & Telemetry · LangSmith 发布文"
+  ],
+  [
+   "w3-l5-langfuse.md",
+   "已有",
+   28557,
+   "https://langfuse.com/",
+   "L5 Orchestration & Telemetry · Langfuse（产品首页，非博文）"
+  ],
+  [
+   "w3-l5-hamel-show-me-the-prompt.md",
+   "已有",
+   32742,
+   "https://hamel.dev/blog/posts/prompt/",
+   "L5 Best Practices · Hamel「Show Me The Prompt」"
+  ],
+  [
+   "w3-l5-databricks-dspy-mlflow.md",
+   "已有",
+   48406,
+   "https://notebooks.databricks.com/devrel/mlflow/2024-11-27-dspy.html",
+   "L5 DSPy Optimizers · Databricks 的 DSPy + MLflow 例程"
+  ]
+ ],
+ "skipped": [
+  [
+   "(Patil et al., 2025)",
+   "L4 p59–61 BFCL: Berkeley Function Calling Leaderboard",
+   "**ICML 2025 论文，没有 arXiv 版**；唯一出处是 OpenReview `2GmDdhBdDk`，而 openreview.net 对本机**全站 403**（论坛页 307 → PDF 直链 403）。留链：https://icml.cc/virtual/2025/poster/46593"
+  ],
+  [
+   "https://github.com/OpenBMB/ToolBench",
+   "L4 p38–39 / p62–63",
+   "ToolLLM 的代码仓；论文本体（Qin et al., 2023）已下"
+  ],
+  [
+   "https://github.com/gkamradt/needle-in-a-haystack",
+   "L4 p12",
+   "评估代码仓，不是论文"
+  ],
+  [
+   "https://gorilla.cs.berkeley.edu/leaderboard.html",
+   "L4 p59",
+   "BFCL 榜单页（动态表格，不是文章）"
+  ],
+  [
+   "https://x.com/yuntiandeng/status/1836114401213989366",
+   "L4",
+   "推文，本机 x.com 不通；且推文不按本仓规矩落盘"
+  ],
+  [
+   "https://lms.stanford.edu/api/v1 · https://api.weather.com/v1/current",
+   "L4 p56 / p50",
+   "课件里编的示例 API 端点，不是真实来源"
+  ]
+ ],
+ "already_local": [
+  [
+   "2302.04761-toolformer.pdf",
+   "01-foundations-llms/",
+   "L4 p23–32 Toolformer (Schick et al., 2023)",
+   "L2 Image Credit 时已下"
+  ],
+  [
+   "2307.03172-lost-in-the-middle.pdf",
+   "02-rag/",
+   "L4 p6 「LM's can't pay attention to the entire context [Liu+ 2023]」",
+   "L2 Image Credit 时已下"
+  ],
+  [
+   "2210.03629-react.pdf",
+   "03-building-agents/",
+   "L5 页脚 Image Credit（ReAct）",
+   "课表 W4 阅读时已下"
+  ],
+  [
+   "2310.03714-dspy.pdf",
+   "03-building-agents/",
+   "L5 课表 required reading（DSPy）",
+   "课表 Readings 时已下"
+  ]
+ ],
+ "size_mismatch": [],
+ "first_page": [
+  [
+   "2304.09848-evaluating-verifiability-generative-search-engines.pdf",
+   "25",
+   "Evaluating Verifiability in Generative Search Engines"
+  ],
+  [
+   "2305.18654-faith-and-fate-limits-of-transformers.pdf",
+   "40",
+   "arXiv:2305.18654v3 [cs.CL] 31 Oct 2023"
+  ],
+  [
+   "2403.15452-what-are-tools-anyway.pdf",
+   "20",
+   "What Are Tools Anyway?"
+  ],
+  [
+   "2305.11554-toolkengpt.pdf",
+   "25",
+   "ToolkenGPT: Augmenting Frozen Language Models"
+  ],
+  [
+   "2305.15334-gorilla.pdf",
+   "18",
+   "arXiv:2305.15334v1 [cs.CL] 24 May 2023"
+  ],
+  [
+   "2307.16789-toolllm.pdf",
+   "24",
+   "Preprint"
+  ],
+  [
+   "2406.12045-tau-bench.pdf",
+   "50",
+   "τ -bench: A Benchmark for Tool-Agent-User"
+  ],
+  [
+   "2603.28052-meta-harness.pdf",
+   "26",
+   "Meta-Harness: End-to-End Optimization of Model Harnesses"
+  ],
+  [
+   "2605.10913-shepherd.pdf",
+   "50",
+   "Simon Yu∗1 Derek Chong∗2 Ananjan Nandi∗2"
+  ]
+ ]
+}

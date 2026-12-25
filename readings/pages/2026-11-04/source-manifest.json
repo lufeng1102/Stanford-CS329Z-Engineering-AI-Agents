@@ -1,0 +1,38 @@
+{
+  "captured_date": "2026-11-04",
+  "timezone": "Asia/Shanghai",
+  "source_repository": "https://github.com/cs329z/cs329z.github.io",
+  "commit": "f9135099dbef90ce49a47a0509deb177c8a48b02",
+  "commit_resolution": "git ls-remote refs/heads/main at capture time; raw data files fetched from refs/heads/main and are byte-identical to this commit",
+  "why_snapshot": "HW2 released (Sun Nov 1) and deadlines table changed since the 2026-10-31 snapshot",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/f9135099dbef90ce49a47a0509deb177c8a48b02/data/schedule.json",
+      "path": "readings/pages/2026-11-04/data/schedule.json",
+      "sha256": "8b7f1bbc0d3d5bc755e2d65eff1d496c97508f5c62d5a9a5ee6f784a6db3b787",
+      "bytes": 20481,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/f9135099dbef90ce49a47a0509deb177c8a48b02/data/deadlines.json",
+      "path": "readings/pages/2026-11-04/data/deadlines.json",
+      "sha256": "cf6a699ae9afa514eb2ed3136a75326839ec2431f864ed0b517fd609db7b9f03",
+      "bytes": 1512,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cs329z/cs329z.github.io/f9135099dbef90ce49a47a0509deb177c8a48b02/templates/index.html",
+      "path": "readings/pages/2026-11-04/templates/index.html",
+      "sha256": "76d9873aae94be649ed1566eaab2de55a81532820e961d5e0d14de9b61572450",
+      "bytes": 5917,
+      "status": "downloaded"
+    },
+    {
+      "url": "https://cs329z.stanford.edu/",
+      "path": "readings/pages/2026-11-04/index.html",
+      "sha256": "5d8755d9a53ba8f9b6a2cbb75a2376d06f574031d3fa70c48708caeeff654bd1",
+      "bytes": 39828,
+      "status": "downloaded"
+    }
+  ]
+}

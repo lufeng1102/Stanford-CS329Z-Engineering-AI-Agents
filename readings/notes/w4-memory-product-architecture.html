@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Memory 在车载、IoT 与办公 Agent 中的产品化分析</title>
+  <style>
+    :root { --ink:#17202a; --muted:#5d6b78; --line:#d9e1e8; --blue:#1f5f8b; --blue-soft:#eef6fb; --accent:#b34b25; --bg:#f6f8fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; color:var(--ink); background:var(--bg); font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB",Arial,sans-serif; }
+    main { max-width:1120px; margin:0 auto; padding:48px 28px 80px; background:#fff; min-height:100vh; }
+    h1 { font-size:clamp(30px,4vw,48px); line-height:1.2; margin:0 0 12px; letter-spacing:0; }
+    h2 { margin:46px 0 16px; padding-bottom:8px; border-bottom:2px solid var(--blue); color:var(--blue); font-size:28px; }
+    h3 { margin:30px 0 10px; color:var(--accent); font-size:21px; }
+    p { margin:12px 0; }
+    .meta { color:var(--muted); margin-bottom:28px; }
+    .lead { border-left:5px solid var(--accent); background:#fff8f3; padding:18px 20px; font-size:18px; }
+    .toc { background:var(--blue-soft); padding:18px 24px; border:1px solid #cfe2ef; }
+    .toc a { color:var(--blue); text-decoration:none; }
+    table { width:100%; border-collapse:collapse; margin:16px 0 24px; font-size:15px; }
+    th, td { border:1px solid var(--line); padding:10px 12px; text-align:left; vertical-align:top; }
+    th { background:#edf3f7; color:#263b4d; }
+    pre { overflow:auto; padding:16px 18px; background:#17202a; color:#edf4f8; border-radius:6px; line-height:1.55; }
+    code { padding:2px 5px; background:#eef1f3; border-radius:3px; }
+    pre code { padding:0; background:transparent; }
+    li { margin:6px 0; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:18px 0; }
+    .card { border:1px solid var(--line); border-top:4px solid var(--blue); padding:16px; background:#fff; }
+    .card h3 { margin-top:0; }
+    .small { color:var(--muted); font-size:14px; }
+    @media (max-width:760px) { main { padding:30px 17px 60px; } .grid { grid-template-columns:1fr; } table { display:block; overflow-x:auto; white-space:normal; } h2 { font-size:24px; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Agent Memory 在车载、IoT 与办公 Agent 中的产品化分析</h1>
+  <p class="meta">Stanford CS329Z - Engineering AI Agents · 依据 <a href="../../slides/lecture07.pdf">Lecture 7 - Agent Memory Architectures</a>（103 页）· 整理：2026-10-17</p>
+
+  <div class="lead"><strong>结论：</strong>车载、IoT 和办公 Agent 都不应该从“接一个向量数据库”开始。更可靠的产品形态是：事件日志 + 分层记忆 + 混合检索 + 后台维护 + 权限与用户控制。</div>
+
+  <nav class="toc" aria-label="目录">
+    <strong>内容导航</strong>
+    <ol>
+      <li><a href="#types">Memory 类型</a></li>
+      <li><a href="#vehicle">车载 Agent</a></li>
+      <li><a href="#iot">IoT Agent</a></li>
+      <li><a href="#office">办公 Agent</a></li>
+      <li><a href="#architectures">可落地架构</a></li>
+      <li><a href="#challenges">核心技术难点</a></li>
+      <li><a href="#benefits">收益与落地顺序</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="types">Memory 类型</h2>
+  <table>
+    <thead><tr><th>类型</th><th>主要内容</th></tr></thead>
+    <tbody>
+      <tr><td>Working memory</td><td>当前上下文、目标、观察结果、正在执行的状态</td></tr>
+      <tr><td>Episodic memory</td><td>历史对话、工具调用、环境操作和行为轨迹</td></tr>
+      <tr><td>Semantic memory</td><td>用户偏好、事实、实体关系和项目知识</td></tr>
+      <tr><td>Procedural memory</td><td>技能、SOP、成功工作流和工具使用规范</td></tr>
+    </tbody>
+  </table>
+  <p>四类记忆应使用不同的保存、检索和更新策略，不能把全部内容都转成 embedding。</p>
+
+  <h2 id="vehicle">一、车载 Agent</h2>
+  <h3>适合记住什么</h3>
+  <table><thead><tr><th>类型</th><th>示例</th></tr></thead><tbody>
+    <tr><td>Semantic</td><td>常用目的地、充电偏好、驾驶人偏好、语言、座椅位置</td></tr>
+    <tr><td>Episodic</td><td>最近一次路线、上次充电、最近发生的故障</td></tr>
+    <tr><td>Procedural</td><td>去机场时先导航到停车楼，再提醒步行入口</td></tr>
+    <tr><td>Working</td><td>当前驾驶人、路线、剩余电量、乘客、交通状况</td></tr>
+  </tbody></table>
+  <h3>体验与产品优化</h3>
+  <ol>
+    <li><strong>按驾驶人隔离记忆：</strong>车主、家庭成员、临时乘客和访客不能共享同一个长期 Profile。</li>
+    <li><strong>区分建议和执行：</strong>记忆可以影响推荐，但不能绕过实时感知、策略校验和确认机制。</li>
+    <li><strong>加入时间与场景：</strong>偏好需要附带用户、时间、地点、乘员、场景、置信度和有效期。</li>
+    <li><strong>本地优先、离线可用：</strong>车辆基础偏好和最近状态应在本地可用，云端用于同步和重度整理。</li>
+    <li><strong>提供记忆控制：</strong>支持查看、删除以及“只在这辆车上记住”等操作。</li>
+  </ol>
+  <pre><code>实时车辆状态 -> Working Memory -> 本地事件日志
+                                      |-> 最近驾驶轨迹
+                                      |-> 车辆状态变化
+                                      |-> 用户显式反馈
+                                      v
+                               Semantic Profile Store
+                                      v
+                              云端异步同步 / 维护</code></pre>
+
+  <h2 id="iot">二、IoT Agent</h2>
+  <p>IoT Memory 的重点不是保存用户聊天，而是回答：设备是什么、在哪里、当前什么状态、用户允许 Agent 做什么。</p>
+  <h3>体验与产品优化</h3>
+  <ol>
+    <li><strong>设备状态必须有新鲜度：</strong>回答设备状态时给出最近上报时间；设备离线时明确说明无法确认。</li>
+    <li><strong>分离观察、规则和命令：</strong><code>温度是 28°C</code>、<code>晚上 10 点关灯</code>、<code>关闭客厅灯</code> 是三种不同对象。</li>
+    <li><strong>避免重复执行和震荡：</strong>记录命令、结果、重试次数、当前状态和人工覆盖。</li>
+    <li><strong>解释自动化原因：</strong>告诉用户为什么执行，并允许修改或暂停规则。</li>
+  </ol>
+  <pre><code>设备遥测 / 事件流
+    |-> 时间序列存储：温度、功耗、状态
+    |-> 事件日志：命令、结果、错误
+    |-> 设备知识图谱：设备、房间、用户、能力
+    `-> 规则引擎：自动化与安全策略</code></pre>
+  <p>IoT 最适合知识图谱和规则引擎。LLM 负责自然语言理解、任务分解和解释，不能取代确定性的设备控制和安全策略。</p>
+
+  <h2 id="office">三、办公 Agent</h2>
+  <p>办公是最适合率先落地长期 Memory 的场景之一：任务重复性强，文档、邮件、会议和项目状态有来源，操作可以通过审批、权限和审计约束。</p>
+  <h3>体验与产品优化</h3>
+  <ol>
+    <li><strong>记住工作状态，而不只是记住用户：</strong>上次做到哪里、决策是否确认、下一步由谁负责、哪些任务未完成。</li>
+    <li><strong>重要事实可追溯：</strong>回答预算、负责人或截止日期时展示原始文档、确认人和更新时间。</li>
+    <li><strong>支持 ADD / UPDATE / DELETE / NOOP：</strong>预算、负责人、SOP 和项目日期会变化，不能简单追加文本。</li>
+    <li><strong>避免过度个性化：</strong>旧项目、私人偏好和敏感信息不能自动带入当前项目。</li>
+    <li><strong>提供 Memory Center：</strong>支持查看、编辑、删除、作用域、过期时间和访问记录。</li>
+  </ol>
+  <p>办公 Memory 至少应携带：</p>
+  <pre><code>tenant / workspace / project / owner / ACL / source / timestamp / confidence</code></pre>
+
+  <h2 id="architectures">四、可落地的 Memory 系统架构</h2>
+  <div class="grid">
+    <div class="card"><h3>事件日志 + 分层记忆</h3><p>三个场景都适用的基础设施。原始事件保留，摘要、事实和技能视为派生数据，并保留来源事件 ID。</p></div>
+    <div class="card"><h3>Hybrid Semantic Memory</h3><p>SQLite / Postgres + BM25 + vector retrieval + metadata filters。先过滤权限和场景，再做检索与 rerank。</p></div>
+    <div class="card"><h3>后台维护</h3><p>异步执行 ADD / UPDATE / DELETE / NOOP，把昂贵整理从用户等待路径移出。</p></div>
+    <div class="card"><h3>Sleep-Time Compute</h3><p>Agent 空闲时整理摘要、事实、技能和索引。需要版本、并发与失败回滚。</p></div>
+    <div class="card"><h3>知识图谱</h3><p>适合设备、人员、项目、文档和时间关系密集的对象，不应转换全部聊天内容。</p></div>
+    <div class="card"><h3>Skill Library</h3><p>把成功轨迹变成 SOP 或技能。必须有版本、来源、测试、权限和回滚机制。</p></div>
+  </div>
+  <h3>推荐检索流程</h3>
+  <pre><code>权限过滤
+  -> 时间 / 项目 / 用户过滤
+  -> 关键词 + 向量检索
+  -> 时间衰减 / 置信度 / 来源权重
+  -> rerank
+  -> 加入 Working Context</code></pre>
+
+  <h2>五、三个场景的推荐组合</h2>
+  <table><thead><tr><th>场景</th><th>推荐 MVP</th><th>后续增强</th></tr></thead><tbody>
+    <tr><td>车载</td><td>本地事件日志 + 驾驶人 Profile + Working Memory + 权限策略</td><td>云端同步、偏好演化、路线 / 充电图谱、睡眠时整理</td></tr>
+    <tr><td>IoT</td><td>事件流 + 时间序列库 + 规则引擎 + 设备知识图谱</td><td>语义检索、异常模式记忆、跨设备自动化学习</td></tr>
+    <tr><td>办公 Agent</td><td>事件日志 + 项目 / 任务语义库 + BM25 / vector + ACL</td><td>Mem0 式更新、Sleep-Time Compute、SOP 技能库、组织图谱</td></tr>
+  </tbody></table>
+
+  <h2 id="challenges">六、核心技术难点</h2>
+  <ol>
+    <li><strong>记住什么、忘记什么：</strong>未来相关性未知；应使用分层策略，保留原始事件，让摘要可重建。</li>
+    <li><strong>偏好演化和冲突：</strong>需要表示偏好、限制、时间、场景和来源，而不是简单覆盖。</li>
+    <li><strong>检索到不等于正确使用：</strong>要同时评测 retrieval、usage 和最终任务完成。</li>
+    <li><strong>来源和可信度：</strong>区分模型摘要、用户声明、传感器和系统日志的可信度。</li>
+    <li><strong>隐私、权限和 Memory Poisoning：</strong>需要 ACL、来源追踪、注入检测、撤回、删除和高风险技能审批。</li>
+    <li><strong>延迟、成本和一致性：</strong>异步维护需要 memory version、事件顺序、stale 标记和冲突解决。</li>
+    <li><strong>评测困难：</strong>Memory benchmark 应满足 Realistic、Long-context、Challenging、Verifiable。</li>
+  </ol>
+
+  <h2 id="benefits">七、收益与落地顺序</h2>
+  <div class="grid">
+    <div class="card"><h3>用户体验</h3><p>减少重复解释，支持跨会话继续工作，提供个性化建议，识别偏好变化，并解释“为什么这样做”。</p></div>
+    <div class="card"><h3>产品</h3><p>提高任务完成率和使用频率，降低重复输入与配置成本，支持更长运行周期。</p></div>
+    <div class="card"><h3>工程</h3><p>事件日志支持审计和回放，语义记忆减少上下文，后台维护降低在线延迟。</p></div>
+  </div>
+  <p class="lead"><strong>最终判断：</strong>Memory 的收益不是“记得越多越好”，而是“在正确的时间，以正确的权限，给正确的任务提供正确的记忆”。</p>
+  <ol>
+    <li>事件日志与用户可控的 Working Memory</li>
+    <li>带来源和权限的 Semantic Memory</li>
+    <li>混合检索与时间 / 场景过滤</li>
+    <li>后台 <code>ADD / UPDATE / DELETE / NOOP</code></li>
+    <li>Sleep-Time Compute</li>
+    <li>领域知识图谱</li>
+    <li>经过测试和审批的 Procedural Memory / Skill Library</li>
+  </ol>
+  <p>办公 Agent 最适合率先做完整长期 Memory；IoT 最适合“事件流 + 规则 + 知识图谱”；车载最适合“本地优先 + 分驾驶人 Profile + 安全策略”。三者不应共用完全相同的 Memory 产品设计。</p>
+</main>
+</body>
+</html>

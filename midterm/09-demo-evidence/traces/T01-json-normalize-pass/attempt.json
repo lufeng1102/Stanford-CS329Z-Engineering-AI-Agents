@@ -1,0 +1,9 @@
+{
+  "artifacts_dir": "artifacts",
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "wrote result.json",
+  "stop_reason": "success",
+  "task_id": "T01-json-normalize",
+  "timed_out": false
+}

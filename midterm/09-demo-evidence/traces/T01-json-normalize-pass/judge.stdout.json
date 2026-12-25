@@ -1,0 +1,15 @@
+{
+  "code_score_path": "courses/核心/CS329Z/midterm/09-demo-evidence/traces/T01-json-normalize-pass/code-score.json",
+  "judge_version": "minimal-judge-0.1.0",
+  "model": "UNCONFIGURED",
+  "prompt": "{\n  \"code_score\": {\n    \"score\": 1.0,\n    \"status\": \"pass\"\n  },\n  \"events\": [\n    {\n      \"action\": \"read input.json\",\n      \"observation\": \"tags contain duplicates\",\n      \"turn\": 1\n    },\n    {\n      \"action\": \"write result.json\",\n      \"observation\": \"artifact saved\",\n      \"turn\": 2\n    }\n  ],\n  \"final_output\": \"wrote result.json\",\n  \"instruction\": \"Return JSON only with integer scores and one evidence sentence per rubric dimension.\",\n  \"request\": \"读取输入记录，输出规范化 JSON。\",\n  \"rubric\": {\n    \"evidence_consistency\": \"0=no evidence, 1=partial, 2=evidence supports claims\",\n    \"format_constraints\": \"0=violates hard constraints, 1=minor deviation, 2=fully compliant\",\n    \"task_completion\": \"0=not completed, 1=partial, 2=complete\"\n  }\n}",
+  "prompt_sha256": "143bcf45d0ceab32c44af593f775e7768dd76242e30d4ba7f4e7c9b0b423a38f",
+  "reason": "NO_LLM_RESPONSE_SUPPLIED",
+  "rubric": {
+    "evidence_consistency": "0=no evidence, 1=partial, 2=evidence supports claims",
+    "format_constraints": "0=violates hard constraints, 1=minor deviation, 2=fully compliant",
+    "task_completion": "0=not completed, 1=partial, 2=complete"
+  },
+  "status": "not_run",
+  "temperature": 0.0
+}

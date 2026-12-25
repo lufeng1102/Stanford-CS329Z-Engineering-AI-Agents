@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "stop_reason": "success",
+  "task_id": "different-task",
+  "timed_out": false
+}

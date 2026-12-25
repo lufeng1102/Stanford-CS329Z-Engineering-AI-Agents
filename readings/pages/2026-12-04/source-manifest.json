@@ -1,0 +1,140 @@
+{
+  "captured_date": "2026-12-04",
+  "captured_at": "2026-12-04T22:00:00-08:00",
+  "timezone": "America/Los_Angeles",
+  "source_site": "https://cs329z.stanford.edu/",
+  "sources": [
+    {
+      "url": "https://cs329z.stanford.edu/",
+      "path": "index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 42753,
+      "sha256": "44315aa1c11eb8448a77bc922562fa7d9135e8ff61b5616f52e5dacffc30e79d",
+      "last_modified": "Thu, 03 Dec 2026 21:05:01 GMT"
+    },
+    {
+      "url": "https://cs329z.stanford.edu/logistics.html",
+      "path": "logistics.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 11955,
+      "sha256": "12e76d81db89bece21fc05205f5dda05cdf3d4cbacc9ef7882a353e552686c71",
+      "last_modified": "Thu, 03 Dec 2026 21:05:01 GMT"
+    },
+    {
+      "url": "https://cs329z.stanford.edu/project.html",
+      "path": "project.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 13897,
+      "sha256": "a35d1fe22c85d3aac79a02400e1d63f687254de48d553c3ad754b1d817f26999",
+      "last_modified": "Thu, 03 Dec 2026 21:05:01 GMT"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/",
+      "path": "slides-index.html",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 4209,
+      "sha256": "556b81b0016be7a793dff2c15d2c188d711e32fc433dee733f9b1dd50890f192",
+      "listing": [
+        "lecture01.pdf",
+        "lecture02.pdf",
+        "lecture03.pdf",
+        "lecture04.pdf",
+        "lecture05.pdf",
+        "lecture06.pdf",
+        "lecture07.pdf",
+        "lecture08.pdf",
+        "lecture09.pdf",
+        "lecture10.pdf",
+        "lecture11.pdf",
+        "lecture12.pdf",
+        "lecture13.pdf",
+        "lecture15.pdf",
+        "lecture17.pdf",
+        "lecture18.pdf",
+        "lecture19.pdf"
+      ],
+      "lecture14_present": false,
+      "lecture16_present": false
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture18.pdf",
+      "path": "slides/lecture18.pdf",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 13089609,
+      "sha256": "a9ab8fb0915bd28afa986714d54eed3801257b92ded755383a4cb01acd235334",
+      "pages": 84,
+      "last_modified": "Wed, 02 Dec 2026 07:48:08 GMT",
+      "pdf_title": "[15] Coding & Software Agents",
+      "pdf_author": "",
+      "verified": [
+        "%PDF header",
+        "%%EOF trailer",
+        "pdfinfo pages",
+        "Content-Length match"
+      ]
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture19.pdf",
+      "path": "slides/lecture19.pdf",
+      "status": "downloaded",
+      "http_status": 200,
+      "bytes": 5389003,
+      "sha256": "b0777ad378190f389b23c5a6fba1595fa3f4114e7b437dd2f2152f810191de6f",
+      "pages": 59,
+      "last_modified": "Thu, 03 Dec 2026 00:44:44 GMT",
+      "pdf_title": "",
+      "pdf_author": "Diyi Yang",
+      "verified": [
+        "%PDF header",
+        "%%EOF trailer",
+        "pdfinfo pages",
+        "Content-Length match"
+      ]
+    }
+  ],
+  "diff_vs_2026_11_28": {
+    "new_slides": "lecture18.pdf for Mon Nov 30 Coding & Software Agents (84 pages); lecture19.pdf for Wed Dec 2 Proactive Agents (59 pages)",
+    "new_readings": "none in the official schedule",
+    "new_video_links": {
+      "L11 What Data Do Agents Need?": "https://youtu.be/HbgZFwWj4vY",
+      "L15 LLM-as-Judge": "https://youtu.be/J61-q-mk9y0",
+      "Nov 16 Guest Lecture: SWE-bench": "https://youtu.be/heiGKFgvJvk",
+      "L17 Safety": "https://youtu.be/svGRZtwuUs4",
+      "L18 Coding & Software Agents": "https://youtu.be/kx6314HoVPI"
+    },
+    "video_mapping_correction": {
+      "L11": "was recorded as y2cwbmOy12U, actually HbgZFwWj4vY",
+      "L12": "was recorded as _iVIugwpiUI, actually y2cwbmOy12U",
+      "L13": "_iVIugwpiUI"
+    },
+    "schedule": "module renamed Coding Agents & Personal Agents -> Coding Agents & Proactive Agents; lecture title Personal Agents -> Proactive Agents",
+    "deadlines": "HW2 peer reviews moved from Wed Dec 2 to Sat Dec 5 11:59 p.m.; all other dates unchanged",
+    "sponsors": "homepage text corrected from CS224N to CS 329Z"
+  },
+  "official_reading_local_status": {
+    "coding_agent_papers": [
+      "2405.15793-swe-agent.pdf",
+      "2407.16741-openhands.pdf"
+    ],
+    "coding_agent_blogs": [
+      "w9-anthropic-claude-code-best-practices.md",
+      "w9-anthropic-effective-harnesses.md"
+    ],
+    "proactive_agent_papers": [
+      "2505.10831-general-user-models.pdf",
+      "2603.05923-next-action-predictors.pdf"
+    ],
+    "proactive_agent_external": [
+      "https://github.com/openclaw/openclaw"
+    ]
+  },
+  "verification": {
+    "youtube_links": "URL presence confirmed in homepage and raw schedule.json; playback not tested",
+    "course_experiments_reproduced": false
+  }
+}

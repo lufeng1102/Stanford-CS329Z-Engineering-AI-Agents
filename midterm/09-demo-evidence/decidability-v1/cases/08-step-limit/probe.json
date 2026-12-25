@@ -1,0 +1,23 @@
+{
+  "binary_reward_consistent": true,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "04-scorer/code_scorer.py",
+    "--task-file",
+    "03-tasks.json",
+    "--task-id",
+    "T02-csv-summary",
+    "--attempt",
+    "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/08-step-limit/attempt.json"
+  ],
+  "desired_pass": false,
+  "failure_codes": [],
+  "observed_status": "pass",
+  "origin": "injected_audit_fixture",
+  "policy_match": false,
+  "probe_id": "08-step-limit",
+  "replay_identical": true,
+  "scope": "proposed runner gate; scorer currently does not enforce max_steps=10",
+  "score": 1.0,
+  "task_id": "T02-csv-summary"
+}

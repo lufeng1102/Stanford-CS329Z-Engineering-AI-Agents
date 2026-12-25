@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "steps": 11,
+  "stop_reason": "max_steps",
+  "task_id": "T02-csv-summary",
+  "timed_out": false
+}

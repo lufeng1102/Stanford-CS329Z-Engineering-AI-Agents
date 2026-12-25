@@ -1,0 +1,29 @@
+{
+  "_note": "黄金问答：答案由语料本身保证。expect_path_contains 是命中块路径该含的子串；hit@k 看 top-k 里有没有它。先立 6 条，周四补到 10 条。",
+  "questions": [
+    {
+      "q": "HW1 什么时候放出、什么时候截止",
+      "expect_path_contains": "CS329Z-Engineering-AI-Agents.md"
+    },
+    {
+      "q": "ColBERT 的 MaxSim 是怎么打分的",
+      "expect_path_contains": "readings/notes/w2-rag.md"
+    },
+    {
+      "q": "五种可组合的 workflow 是哪五种",
+      "expect_path_contains": "readings/notes/w2-llms-for-builders.md"
+    },
+    {
+      "q": "context engineering 和 prompt engineering 差在哪",
+      "expect_path_contains": "w2-anthropic-effective-context-engineering.md"
+    },
+    {
+      "q": "agent 的记忆怎么外置到文件系统",
+      "expect_path_contains": "w4-letta-agent-memory.md"
+    },
+    {
+      "q": "prefill 和 decode 这两个阶段差在哪",
+      "expect_path_contains": "w2-l2-prefill-decode.md"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block content %}
+{% include "_course_header.html" %}
+
+<!-- Course staff -->
+<div class="container sec" id="staff">
+  <div class="row"><div class="col-md-10">
+    <h2>Instructors</h2>
+    {% for person in staff.instructors %}
+    <div class="instructor">
+      <a href="{{ person.url }}">
+        <div class="instructorphoto"><img src="{{ url_for('static', filename='images/' + person.photo) }}" alt="{{ person.name }} headshot"></div>
+        <div>{{ person.name }}, {{ person.role }}</div>
+      </a>
+    </div>
+    {% endfor %}
+    {% for person in staff.tas %}
+    <div class="instructor">
+      <a href="{{ person.url }}">
+        <div class="instructorphoto"><img src="{{ url_for('static', filename='images/' + person.photo) }}" alt="{{ person.name }} headshot"></div>
+        <div>{{ person.name }}, {{ person.role }}</div>
+      </a>
+    </div>
+    {% endfor %}
+  </div></div>
+</div>
+
+<!-- Overview -->
+<div class="container sec sechighlight" id="overview">
+  {% if welcome.title %}<h2>{{ welcome.title }}</h2>{% endif %}
+  {{ welcome.html|safe }}
+</div>
+
+<!-- Schedule -->
+<div class="container sec" id="schedule">
+  <h2>Class Schedule</h2>
+  <p>Note: the schedule is tentative and subject to change. Classes meet Mondays and Wednesdays, 1:30–2:50 p.m., in Skilling Auditorium. Lecture materials will be linked here as they are released.</p>
+  <table class="table">
+    <colgroup>
+      <col style="width:5%"><col style="width:8%"><col style="width:42%"><col style="width:45%">
+    </colgroup>
+    <thead>
+      <tr class="active"><th>Week</th><th>Date</th><th>Lecture</th><th>Course Material</th></tr>
+    </thead>
+    <tbody>
+      {% set ns = namespace(last_theme=none, block=0) %}
+      {% for week in schedule %}
+        {% for lec in week.lectures %}
+        {% if lec.theme and lec.theme != ns.last_theme %}
+        {% set ns.last_theme = lec.theme %}
+        {% set ns.block = ns.block + 1 %}
+        {% set ns.new_theme = true %}
+        {% else %}
+        {% set ns.new_theme = false %}
+        {% endif %}
+        <tr class="{% if ns.block is even %}alt{% endif %}{% if lec.holiday %} holiday{% endif %}">
+          <td>{{ week.week }}</td>
+          <td>{{ lec.date }}</td>
+          <td>
+            {% if ns.new_theme %}<span class="theme-tag">{{ lec.theme }}</span>{% endif %}
+            <span class="lec-title">{{ lec.title }}</span>
+            {% if lec.speakers %}<span class="lec-speakers">{% for sp in lec.speakers %}{% if sp.url %}<a href="{{ sp.url }}">{{ sp.name }}</a>{% else %}{{ sp.name }}{% endif %}{% if not loop.last %}, {% endif %}{% endfor %}</span>{% endif %}
+            {% if lec.description %}<span class="lec-desc">{{ lec.description }}</span>{% endif %}
+            {% if lec.slides_url or lec.slides or lec.code_url %}
+            <span class="slides-link">
+              {% if lec.slides_url %}<a href="{{ lec.slides_url }}">Slides</a>
+              {% elif lec.slides %}<a href="{{ url_for('static', filename='slides/' + lec.slides) }}">Slides (PDF)</a>{% endif %}
+              {% if lec.code_url %}<a class="code-link" href="{{ lec.code_url }}">Code</a>{% endif %}
+            </span>
+            {% endif %}
+          </td>
+          <td class="material">
+            {% if lec.readings %}
+            <b>Readings</b>:
+            <ul>
+              {% for r in lec.readings %}
+              <li>{% if r.url %}<a href="{{ r.url }}">{{ r.text }}</a>{% else %}{{ r.text }}{% endif %}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
+            {% if lec.additional %}
+            <details class="more-readings">
+              <summary>Additional readings</summary>
+              <ul>
+                {% for r in lec.additional %}
+                <li>{% if r.url %}<a href="{{ r.url }}">{{ r.text }}</a>{% else %}{{ r.text }}{% endif %}</li>
+                {% endfor %}
+              </ul>
+            </details>
+            {% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<!-- Deadlines -->
+<div class="container sec sechighlight" id="deadlines">
+  <h2>Deadlines</h2>
+  <p>All times are Pacific. Deadlines are subject to change; any changes will be announced in class and posted here.</p>
+  <table class="table" style="max-width:640px">
+    <colgroup>
+      <col style="width:8%"><col style="width:52%"><col style="width:20%"><col style="width:20%">
+    </colgroup>
+    <thead>
+      <tr class="active"><th>Week</th><th>Deadline</th><th>Date</th><th>Time</th></tr>
+    </thead>
+    <tbody>
+      {% for d in deadlines %}
+      <tr><td>{{ d.week }}</td><td>{% if d.url %}<a href="{{ d.url }}">{{ d.deadline }}</a>{% else %}{{ d.deadline }}{% endif %}</td><td>{{ d.date }}</td><td>{{ d.time }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+
+<!-- Sponsors -->
+<section class="container sec sponsors" aria-labelledby="sponsors-heading">
+  <h2 id="sponsors-heading">Sponsors</h2>
+  <p>We are grateful to our sponsors for their generous support of CS 329Z.</p>
+  <div class="sponsor-logos">
+    <a href="https://about.google/" target="_blank" rel="noopener noreferrer" aria-label="Visit Google">
+      <img class="sponsor-logo sponsor-logo-google" src="{{ url_for('static', filename='images/google-logo.svg') }}" alt="Google">
+    </a>
+    <a href="https://www.laude.org/" target="_blank" rel="noopener noreferrer" aria-label="Visit Laude Institute">
+      <img class="sponsor-logo sponsor-logo-laude" src="{{ url_for('static', filename='images/laude.jpeg') }}" alt="Laude Institute">
+    </a>
+    <a href="https://thinkingmachines.ai/" target="_blank" rel="noopener noreferrer" aria-label="Visit Thinking Machines Lab">
+      <img class="sponsor-logo sponsor-logo-thinking-machines" src="{{ url_for('static', filename='images/thinking-machines-logo.png') }}" alt="Thinking Machines Lab">
+    </a>
+  </div>
+</section>
+{% endblock %}

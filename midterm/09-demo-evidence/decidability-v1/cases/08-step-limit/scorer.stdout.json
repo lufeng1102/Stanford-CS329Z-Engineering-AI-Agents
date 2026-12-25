@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "field": "rows",
+      "kind": "json_field_equal",
+      "passed": true,
+      "path": "summary.json"
+    },
+    {
+      "actual": 12,
+      "expected": 12,
+      "field": "total",
+      "kind": "json_field_equal",
+      "passed": true,
+      "path": "summary.json"
+    },
+    {
+      "actual": 4.0,
+      "expected": 4.0,
+      "field": "mean",
+      "kind": "json_field_equal",
+      "passed": true,
+      "path": "summary.json"
+    }
+  ],
+  "evidence": {
+    "attempt_manifest_sha256": "043a4485dc1dc105cf742c30f5ba0a58c58ac80c6cabd367af3d8e02ae47d132",
+    "exit_code": 0,
+    "stop_reason": "max_steps",
+    "task_spec_sha256": "8eb42e21a36ce43dc58457b7e483d101089a0aec6fd15a6aa5df935d539913c7"
+  },
+  "failure_code": null,
+  "failure_codes": [],
+  "score": 1.0,
+  "scorer_version": "code-scorer-0.1.0",
+  "status": "pass",
+  "task_id": "T02-csv-summary"
+}

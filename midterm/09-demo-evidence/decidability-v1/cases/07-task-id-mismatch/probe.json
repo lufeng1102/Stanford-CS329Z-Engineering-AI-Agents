@@ -1,0 +1,25 @@
+{
+  "binary_reward_consistent": false,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "04-scorer/code_scorer.py",
+    "--task-file",
+    "03-tasks.json",
+    "--task-id",
+    "T03-config-repair",
+    "--attempt",
+    "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CS329Z/midterm/09-demo-evidence/decidability-v1/cases/07-task-id-mismatch/attempt.json"
+  ],
+  "desired_pass": false,
+  "failure_codes": [
+    "TASK_ID_MISMATCH"
+  ],
+  "observed_status": "fail",
+  "origin": "injected_audit_fixture",
+  "policy_match": true,
+  "probe_id": "07-task-id-mismatch",
+  "replay_identical": true,
+  "scope": "attempt identity must match",
+  "score": 1.0,
+  "task_id": "T03-config-repair"
+}

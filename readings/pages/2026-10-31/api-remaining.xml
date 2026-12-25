@@ -1,0 +1,295 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/sF2X0fYtKwvxKj5fx6EFfQgUjUU</id>
+  <title>arXiv Query: search_query=ti:"VideoAgentTrek" OR ti:"Scaling Agent Learning via Experience Synthesis" OR ti:"OpenThoughts-Agent"&amp;id_list=&amp;start=0&amp;max_results=15</title>
+  <updated>2026-10-31T15:26:30Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=ti:%22VideoAgentTrek%22+OR+(ti:%22Scaling+Agent+Learning+via+Experience+Synthesis%22+OR+ti:%22OpenThoughts-Agent%22)&amp;start=0&amp;max_results=15&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>15</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2511.03773v2</id>
+    <title>Scaling Agent Learning via Experience Synthesis</title>
+    <updated>2025-11-10T05:02:36Z</updated>
+    <link href="https://arxiv.org/abs/2511.03773v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2511.03773v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While reinforcement learning (RL) can empower autonomous agents by enabling self-improvement through interaction, its practical adoption remains challenging due to costly rollouts, limited task diversity, unreliable reward signals, and infrastructure complexity, all of which obstruct the collection of scalable experience data. To address these challenges, we introduce DreamGym, the first unified framework designed to synthesize diverse experiences with scalability in mind to enable effective online RL training for autonomous agents. Rather than relying on expensive real-environment rollouts, DreamGym distills environment dynamics into a reasoning-based experience model that derives consistent state transitions and feedback signals through step-by-step reasoning, enabling scalable agent rollout collection for RL. To improve the stability and quality of transitions, DreamGym leverages an experience replay buffer initialized with offline real-world data and continuously enriched with fresh interactions to actively support agent training. To improve knowledge acquisition, DreamGym adaptively generates new tasks that challenge the current agent policy, enabling more effective online curriculum learning. Experiments across diverse environments and agent backbones demonstrate that DreamGym substantially improves RL training, both in fully synthetic settings and in sim-to-real transfer scenarios. On non-RL-ready tasks like WebArena, DreamGym outperforms all baselines by over 30%. And in RL-ready but costly settings, it matches GRPO and PPO performance using only synthetic interactions. When transferring a policy trained purely on synthetic experiences to real-environment RL, DreamGym yields significant additional performance gains while requiring far fewer real-world interactions, providing a scalable warm-start strategy for general-purpose RL.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-11-05T18:58:48Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Zhaorun Chen</name>
+    </author>
+    <author>
+      <name>Zhuokai Zhao</name>
+    </author>
+    <author>
+      <name>Kai Zhang</name>
+    </author>
+    <author>
+      <name>Bo Liu</name>
+    </author>
+    <author>
+      <name>Qi Qi</name>
+    </author>
+    <author>
+      <name>Yifan Wu</name>
+    </author>
+    <author>
+      <name>Tarun Kalluri</name>
+    </author>
+    <author>
+      <name>Sara Cao</name>
+    </author>
+    <author>
+      <name>Yuanhao Xiong</name>
+    </author>
+    <author>
+      <name>Haibo Tong</name>
+    </author>
+    <author>
+      <name>Huaxiu Yao</name>
+    </author>
+    <author>
+      <name>Hengduo Li</name>
+    </author>
+    <author>
+      <name>Jiacheng Zhu</name>
+    </author>
+    <author>
+      <name>Xian Li</name>
+    </author>
+    <author>
+      <name>Dawn Song</name>
+    </author>
+    <author>
+      <name>Bo Li</name>
+    </author>
+    <author>
+      <name>Jason Weston</name>
+    </author>
+    <author>
+      <name>Dat Huynh</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2606.24855v1</id>
+    <title>OpenThoughts-Agent: Data Recipes for Agentic Models</title>
+    <updated>2026-06-23T17:34:29Z</updated>
+    <link href="https://arxiv.org/abs/2606.24855v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2606.24855v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Agentic language models dramatically expand the applications of AI yet little is publicly known about how to curate training data for broadly capable agents. Existing open efforts such as SWE-Smith, SERA, and Nemotron-Terminal typically target a single benchmark, leaving open the question of how to train models that generalize across diverse agentic tasks. The OpenThoughts-Agent (OT-Agent) project addresses this gap with a fully open data curation pipeline for training agentic models. We conduct more than 100 controlled ablation experiments to systematically investigate each stage of the pipeline, yielding insights on the importance of task sources and diversity. We then assemble a training set of 100K examples from our pipeline and fine-tune Qwen3-32B on this dataset, which yields an average accuracy of 44.8% across seven agentic benchmarks and a 3.9 percentage point improvement over the strongest existing open data agentic model (Nemotron-Terminal-32B, 40.9%). Moreover, our training data exhibits strong scaling properties, outperforming alternative open datasets at every training set size in compute-controlled comparisons. We publicly release our training sets, data pipeline, experimental data, and models at openthoughts.ai to support future open research on agentic model training.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-06-23T17:34:29Z</published>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Negin Raoof</name>
+    </author>
+    <author>
+      <name>Richard Zhuang</name>
+    </author>
+    <author>
+      <name>Marianna Nezhurina</name>
+    </author>
+    <author>
+      <name>Etash Guha</name>
+    </author>
+    <author>
+      <name>Atula Tejaswi</name>
+    </author>
+    <author>
+      <name>Ryan Marten</name>
+    </author>
+    <author>
+      <name>Charlie F. Ruan</name>
+    </author>
+    <author>
+      <name>Tyler Griggs</name>
+    </author>
+    <author>
+      <name>Alexander Glenn Shaw</name>
+    </author>
+    <author>
+      <name>Hritik Bansal</name>
+    </author>
+    <author>
+      <name>E. Kelly Buchanan</name>
+    </author>
+    <author>
+      <name>Artem Gazizov</name>
+    </author>
+    <author>
+      <name>Reinhard Heckel</name>
+    </author>
+    <author>
+      <name>Chinmay Hegde</name>
+    </author>
+    <author>
+      <name>Sankalp Jajee</name>
+    </author>
+    <author>
+      <name>Daanish Khazi</name>
+    </author>
+    <author>
+      <name>Emmanouil Koukoumidis</name>
+    </author>
+    <author>
+      <name>Xiangyi Li</name>
+    </author>
+    <author>
+      <name>Hange Liu</name>
+    </author>
+    <author>
+      <name>Shlok Natarajan</name>
+    </author>
+    <author>
+      <name>Harsh Raj</name>
+    </author>
+    <author>
+      <name>Nicholas Roberts</name>
+    </author>
+    <author>
+      <name>Ethan Shen</name>
+    </author>
+    <author>
+      <name>Nishad Singhi</name>
+    </author>
+    <author>
+      <name>Michael Siu</name>
+    </author>
+    <author>
+      <name>Ashima Suvarna</name>
+    </author>
+    <author>
+      <name>Hanwen Xing</name>
+    </author>
+    <author>
+      <name>Patrick Yubeaton</name>
+    </author>
+    <author>
+      <name>Robert Zhang</name>
+    </author>
+    <author>
+      <name>Leon Liangyu Chen</name>
+    </author>
+    <author>
+      <name>Xiaokun Chen</name>
+    </author>
+    <author>
+      <name>Steven Dillmann</name>
+    </author>
+    <author>
+      <name>Saadia Gabriel</name>
+    </author>
+    <author>
+      <name>Xunyi Jiang</name>
+    </author>
+    <author>
+      <name>Anurag Kashyap</name>
+    </author>
+    <author>
+      <name>Boxuan Li</name>
+    </author>
+    <author>
+      <name>Yein Park</name>
+    </author>
+    <author>
+      <name>Minh Pham</name>
+    </author>
+    <author>
+      <name>Sujay Sanghavi</name>
+    </author>
+    <author>
+      <name>Lin Shi</name>
+    </author>
+    <author>
+      <name>Ke Sun</name>
+    </author>
+    <author>
+      <name>Yixin Wang</name>
+    </author>
+    <author>
+      <name>Zhiwei Xu</name>
+    </author>
+    <author>
+      <name>Erica Zhang</name>
+    </author>
+    <author>
+      <name>Siyan Zhao</name>
+    </author>
+    <author>
+      <name>Wanjia Zhao</name>
+    </author>
+    <author>
+      <name>Jenia Jitsev</name>
+    </author>
+    <author>
+      <name>Alex Dimakis</name>
+    </author>
+    <author>
+      <name>Benjamin Feuer</name>
+    </author>
+    <author>
+      <name>Ludwig Schmidt</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.19488v1</id>
+    <title>VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos</title>
+    <updated>2025-10-22T11:25:48Z</updated>
+    <link href="https://arxiv.org/abs/2510.19488v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.19488v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Training computer-use agents requires massive amounts of GUI interaction data, but manually annotating action trajectories at scale is prohibitively expensive. We present VideoAgentTrek, a scalable pipeline that automatically mines training data from publicly available screen-recorded videos at web scale, eliminating the need for manual annotation. Our approach addresses a key challenge: raw videos contain implicit demonstrations but lack explicit action labels. To solve this, we develop Video2Action, an inverse dynamics module (IDM) with two components: (1) a video grounding model that detects and localizes GUI actions with precise temporal boundaries and context, and (2) an action-content recognizer that extracts structured parameters like click coordinates and typed text with high fidelity. Applied to 39,000 YouTube tutorial videos, our pipeline generates 1.52 million interaction steps automatically. We leverage this data through continued pretraining followed by supervised fine-tuning. On OSWorld-Verified, our approach improves task success rates from 9.3% (SFT-only baseline) to 15.8%, a 70% relative improvement. On AgentNetBench, step accuracy increases from 64.1% to 69.3%. Our results demonstrate that passive internet videos can be transformed into high-quality supervision for computer-use agents, providing a scalable alternative to expensive manual annotation.</summary>
+    <category term="cs.CL" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-22T11:25:48Z</published>
+    <arxiv:comment>8 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.CL"/>
+    <author>
+      <name>Dunjie Lu</name>
+    </author>
+    <author>
+      <name>Yiheng Xu</name>
+    </author>
+    <author>
+      <name>Junli Wang</name>
+    </author>
+    <author>
+      <name>Haoyuan Wu</name>
+    </author>
+    <author>
+      <name>Xinyuan Wang</name>
+    </author>
+    <author>
+      <name>Zekun Wang</name>
+    </author>
+    <author>
+      <name>Junlin Yang</name>
+    </author>
+    <author>
+      <name>Hongjin Su</name>
+    </author>
+    <author>
+      <name>Jixuan Chen</name>
+    </author>
+    <author>
+      <name>Junda Chen</name>
+    </author>
+    <author>
+      <name>Yuchen Mao</name>
+    </author>
+    <author>
+      <name>Jingren Zhou</name>
+    </author>
+    <author>
+      <name>Junyang Lin</name>
+    </author>
+    <author>
+      <name>Binyuan Hui</name>
+    </author>
+    <author>
+      <name>Tao Yu</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,20 @@
+{
+  "checked_authored_markdown_files": 9,
+  "new_broken_links": [],
+  "preexisting_broken_links": [],
+  "source_and_artifact_hash_errors": [],
+  "coverage": {
+    "lectures_with_slides": 11,
+    "reading_entries": 57,
+    "required_entries": 43,
+    "additional_entries": 14,
+    "paper_entries": 40,
+    "paper_entries_with_pdf": 40,
+    "web_entries_with_local_content": 15,
+    "external_repository_entries": 1,
+    "blocked_entries": 1,
+    "missing_entries": 0
+  },
+  "all_40_paper_entries_pass_pdf_header_eof_parse": true,
+  "experiments_run": false
+}

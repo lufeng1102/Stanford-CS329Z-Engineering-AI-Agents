@@ -1,0 +1,15 @@
+{
+  "design": {
+    "pages": 2,
+    "font_sizes_by_text_characters": {
+      "16": 23,
+      "11": 7080
+    }
+  },
+  "field": {
+    "pages": 1,
+    "font_sizes_by_text_characters": {
+      "11": 2820
+    }
+  }
+}

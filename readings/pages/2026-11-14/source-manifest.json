@@ -1,0 +1,74 @@
+{
+  "captured_date": "2026-11-14",
+  "captured_at": "2026-11-14T15:51:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "source_site": "https://cs329z.stanford.edu/index.html",
+  "why_snapshot": "lecture15.pdf (88 pages, 11/11 LLM-as-Judge) published; first public YouTube Video links for L1-L5",
+  "commit": null,
+  "commit_resolution": "not attempted this round; github.com reachability was already unresolved on 2026-11-08",
+  "sources": [
+    {
+      "url": "https://cs329z.stanford.edu/index.html",
+      "path": "readings/pages/2026-11-14/index.html",
+      "sha256": "4d11377673bb309aa5cf639dd75c0e60c8c1c4f9b545f606c192882d8c57bae4",
+      "bytes": 41013,
+      "status": "downloaded",
+      "http_status": 200,
+      "note": "browser UA required; single-shot curl succeeded in one request"
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture15.pdf",
+      "path": "slides/lecture15.pdf",
+      "sha256": "545ac41688dbea919ca471c93ba3dbf89ee71f85fcfd19d0a4ad65fc073f950e",
+      "bytes": 14070478,
+      "pages": 88,
+      "pdf_title": "[13] LLM-as-Judge",
+      "last_modified": "Wed, 11 Nov 2026 22:28:33 GMT",
+      "status": "downloaded",
+      "note": "single-connection curl truncated at 2441216/14070478 bytes after 300 s timeout; completed with 8 parallel HTTP Range requests (Accept-Ranges: bytes). Verified %PDF-1.4 header, %%EOF trailer, pdfinfo page count 88 and title."
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/",
+      "status": "downloaded",
+      "http_status": 200,
+      "listing": [
+        "lecture01.pdf", "lecture02.pdf", "lecture03.pdf", "lecture04.pdf",
+        "lecture05.pdf", "lecture06.pdf", "lecture07.pdf", "lecture08.pdf",
+        "lecture09.pdf", "lecture10.pdf", "lecture11.pdf", "lecture12.pdf",
+        "lecture13.pdf", "lecture15.pdf"
+      ],
+      "note": "NO lecture14.pdf exists in the official directory. lecture15.pdf is the deck for the Nov 11 LLM-as-Judge session but is internally labelled [13]."
+    }
+  ],
+  "video_links": {
+    "discovered": 5,
+    "scope": "L1-L5 only; L6 onward including Nov 9 fireside chat and Nov 11 LLM-as-Judge have no Video link",
+    "links": [
+      {"lecture": "L1", "title": "Introduction — What Are Agentic Systems?", "url": "https://youtu.be/DGI4vucR71w"},
+      {"lecture": "L2", "title": "LLMs for Builders", "url": "https://youtu.be/Vr1NzH8bT44"},
+      {"lecture": "L3", "title": "Retrieval-Augmented Generation (RAG)", "url": "https://youtu.be/psLc-46GqY0"},
+      {"lecture": "L4", "title": "Tool Use & Function Calling", "url": "https://youtu.be/s0S38lz6O7M"},
+      {"lecture": "L5", "title": "Frameworks & Orchestration", "url": "https://youtu.be/q0Q-Hy8TTps"}
+    ],
+    "verification": "UNVERIFIED",
+    "verification_note": "youtube.com, www.youtube.com and the oEmbed endpoint all timed out (curl exit 28, http=000) from this environment. This is a network reachability failure, NOT evidence of a 404 or private video. None of the 5 links were confirmed public or still valid."
+  },
+  "diff_vs_2026_11_08": {
+    "index_html_changes": [
+      "5 new <a class=\"video-link\"> entries pointing to youtu.be for the L1-L5 rows",
+      "New slides link for Wed Nov 11 -> slides/lecture15.pdf (88 pages, internally [13] LLM-as-Judge)",
+      "#deadlines: HW2 Task Submission Due -> 'HW2 Task Submission Due (during Thanksgiving Break)'",
+      "static/css/main.css version c3e8462e -> 2aea47f4",
+      "theme-tag markup refactor around the Coding Agents section (presentational only)"
+    ],
+    "unchanged": [
+      "All schedule rows, dates, titles, speakers",
+      "All readings / additional readings groupings",
+      "Nov 9 Fireside Chat with Andrew Ng row still has empty Slides / Video / Readings",
+      "Final Report Due still Fri Dec 11 11:59 p.m."
+    ],
+    "bytes": {"2026-11-08": 40236, "2026-11-14": 41013}
+  },
+  "not_refreshed": ["logistics.html", "project.html"],
+  "experiments_reproduced": false
+}

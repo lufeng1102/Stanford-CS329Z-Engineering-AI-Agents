@@ -1,0 +1,9 @@
+{
+  "artifacts_dir": "artifacts",
+  "exit_code": 0,
+  "stderr": "",
+  "stdout": "wrote config.json with a remaining issue",
+  "stop_reason": "max_steps",
+  "task_id": "T03-config-repair",
+  "timed_out": false
+}

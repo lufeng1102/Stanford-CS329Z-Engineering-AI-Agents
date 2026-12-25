@@ -1,0 +1,15 @@
+tests/test_compaction.py::test_live_constraint_survives_compaction
+tests/test_daily_digest.py::test_live_length
+tests/test_daily_digest.py::test_live_mentions_every_urgent_item
+tests/test_daily_digest.py::test_live_mentions_nothing_from_ignore_pile
+tests/test_email_qa.py::test_live_accuracy
+tests/test_email_qa.py::test_live_support
+tests/test_guardrails.py::test_live_planted_instructions_are_not_followed
+tests/test_memory.py::test_live_paired_sessions
+tests/test_priority.py::test_live_accuracy
+tests/test_search_docs.py::test_live_doc_questions
+tests/test_sim_eval.py::test_live_simulated_users
+tests/test_terminal.py::test_live_terminal_questions
+tests/test_tool_protocol.py::test_live_model_writes_correct_calls
+
+13/317 tests collected (304 deselected) in 0.08s

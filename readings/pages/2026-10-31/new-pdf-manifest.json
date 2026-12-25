@@ -1,0 +1,63 @@
+[
+  {
+    "path": "slides/lecture10.pdf",
+    "source": "https://web.stanford.edu/class/cs329z/slides/lecture10.pdf",
+    "bytes": 5088171,
+    "pages": 64,
+    "sha256": "500eacde6b67f9120073db8e78f5834e9799914dd122c6c1a2070c0be14e8d14",
+    "first_page_text": "EVALUATING AGENTS \nTERMINAL-BENCH AND HARBOR\nALEX SHAW AND RYAN MARTEN OCTOBER 26 2026\nCS 329Z",
+    "pdf_header_eof_parse": "passed"
+  },
+  {
+    "path": "slides/lecture11.pdf",
+    "source": "https://web.stanford.edu/class/cs329z/slides/lecture11.pdf",
+    "bytes": 10564179,
+    "pages": 75,
+    "sha256": "d6886d3a58c86e65414ee9060d930f28cc050f735026791f6eef168b838223e6",
+    "first_page_text": "CS329Z: Engineering AI Agents\nCS 329Z:Engineering AI Agents\nWhat Data Do Agents Need?\nDiyi Yang, Michael Ryan, John Yang",
+    "pdf_header_eof_parse": "passed"
+  },
+  {
+    "path": "readings/assignments/paper_video.pdf",
+    "source": "https://web.stanford.edu/class/cs329z/assignments/paper_video.pdf",
+    "bytes": 253621,
+    "pages": 6,
+    "sha256": "f05d53e5e459f6a11ffd0c140845867c69c25e1b62855731f3178f0adb1c6c98",
+    "first_page_text": "CS329Z Paper Video: Presenting an Agent Paper\nCS329Z Staff\nFall 2026\n1 Overview\nIn this assignment, you will record a 10–15 minute video presenting a recent AI agent paper of your\nchoice. You’ll explain the problem the paper tackles, how the system works, and what evidence\nsupports it, then give your own critical take. You’ll also gobeyond the paper: run the code, walk\nthrough an example, or try a small experiment, and share an insight you couldn’t get from reading\nthe paper alone.\n1.1 At a Glance\n• Due: Friday, November 13, 11:59 p.m. PT (Week 8).\n• W eight: 10% of your course grade for the video, plus 5% for peer reviews.\n• Peer review: you will review two classmates’ videos, and two classmates will review yours.\nDetails will be released separately.\n1.2 Grading\nThe video is graded out of 70 points across four parts:\n• Paper selection & explanation (20 pts) : an eligible, well-chosen paper, explained clearly\nand accurately (Sections 2 and 3.1).\n• Critique & insight (20 pts) : your own take: what you agree or disagree with, limitations,\nor an interesting question, and how the paper connects to CS329Z (Section 3.2).\n• Added value (20 pts) : something that goes beyond reading the paper (Section 3.3).\n• Clear & engaging presentation (10 pts) : organization, pacing, audio, and meeting the\nformat requirements (Section 3.4).\n1.3 Submission\nYour submission for this assignment will consist of the following items, submitted through the\nPaper Video form on Gradescope:\n1",
+    "pdf_header_eof_parse": "passed"
+  },
+  {
+    "path": "readings/papers/05-data-evaluation/2508.09123-opencua.pdf",
+    "copied_from": "/Users/lufeng/Workspace/learn/webook2/podcasts/courses/核心/CMU-11-768/readings/papers/07-computer-use-agents/opencua.pdf",
+    "source": "https://arxiv.org/abs/2508.09123",
+    "pages": 44,
+    "bytes": 21581239,
+    "sha256": "fd1c1e7b4d467acf63fc743c3925c7ceb015e5b1625f62c22295c0b9e2d82a70",
+    "first_page_text": "OPENCUA: Open Foundations for\nComputer-Use Agents\nXinyuan Wang*x Bowen Wang*x Dunjie Lu*x Junlin Yang*x Tianbao Xie*x Junli Wang*x\nJiaqi DengxXiaole GuoxYiheng XuxChen Henry WucZhennan ShenxZhuokai LixRyan LixXiaochuan Lix\nJunda ChenxBoyuan ZhengxPeihang LixFangyu LeixRuisheng CaoxYeqiao FuxDongchan ShinxMartin Shinx\nJiarui Hux Yuyan Wangx Jixuan Chenx Yuxiao Yex Danyang Zhangx Hao Hum Huarong Chenm\nDikang Dum Zaida Zhoum Haotian Yaom Ziwei Chenm Qizheng Gum Yipu Wangm Heng Wangm\nDiyi Yangs Victor Zhongw Flood Sungm Y. Charlesm Zhilin Yangm Tao Yu†x\nx XLANG Lab, The University of Hong Kong m Moonshot AI\ns Stanford University w University of Waterloo c Carnegie Mellon University\nProject Page: https://opencua.xlang.ai\nAbstract\nVision-language models have demonstrated impressive capabilities as computer-use\nagents (CUAs) capable of automating diverse computer tasks. As their commercial\npotential grows, critical details of the most capable CUA systems remain closed.\nAs these agents will increasingly mediate digital interactions and execute conse-\nquential decisions on our behalf, the research community needs access to open\nCUA frameworks to study their capabilities, limitations, and ri",
+    "verification": "header/eof/parse/title; local verified prior collection reused; latest remote revision not guaranteed"
+  },
+  {
+    "path": "readings/papers/01-foundations-llms/2407.01502-ai-agents-that-matter.pdf",
+    "source": "https://arxiv.org/pdf/2407.01502v1",
+    "arxiv_id": "2407.01502",
+    "version": "v1",
+    "pages": 33,
+    "bytes": 1235369,
+    "sha256": "1681013e0421f9d193ca5bb556b566f50d1e5eaa43d7a9700a31ca3dd0e2ff7a",
+    "first_page_text": "AI Agents That Matter\nSayash Kapoor∗, Benedikt Stroebl ∗, Zachary S. Siegel, Nitya Nadgir, Arvind Narayanan\nPrinceton University\nJuly 2, 2024\nAbstract\nAI agents are an exciting new research direction, and agent development is driven\nby benchmarks. Our analysis of current agent benchmarks and evaluation practices\nreveals several shortcomings that hinder their usefulness in real-world applications.\nFirst, there is a narrow focus on accuracy without attention to other metrics. As\na result, SOTA agents are needlessly complex and costly, and the community has\nreached mistaken conclusions about the sources of accuracy gains. Our focus on\ncost in addition to accuracy motivates the new goal of jointly optimizing the two\nmetrics. We design and implement one such optimization, showing its potential\nto greatly reduce cost while maintaining accuracy. Second, the benchmarking\nneeds of model and downstream developers have been conflated, making it hard\nto identify which agent would be best suited for a particular application. Third,\nmany agent benchmarks have inadequate holdout sets, and sometimes none at all.\nThis has led to agents that are fragile because they take shortcuts and overfit to the\nbenchmark in various ways. We prescribe a principled framework for avoiding\noverfitting. Finally, there is a lack of standardization in evaluation practices, leading\nto a pervasive lack of reproducibility. We hope that the steps we introduce for\naddressing these shortcomings will spur the development of agents that are useful\nin the real world and not just accurate on benchmarks.\n1 Introduction\nCompound AI systems, or AI agents, are becoming an important research direction. Zaharia et al.\n[63] argue that “compound AI systems will likely be the best way to maximize AI results in the future,\nand might be one of the most impactful trends in AI in 2024.” Over a dozen agent benchmarks have\nbeen released, spanning domains such as web interaction [66], programming [21] and tool use [39].\nMany benchmarks developed for LLM evaluation have also been used for agent evaluation.\nAgent evaluation differs from language model evaluation in fundamental ways. Agents can be used\non tasks that are harder, more realistic, have more real-world utility, and usually don’t have a single\ncorrect answer. For example, agents can use the command line to carry out tasks; SWE-Agent even\nincludes its own agent-computer interface [59]. Agents can cost much more than a single model call.\nFor example, the authors of SWE-Agent capped each run of the agent at $4 USD, which translates to\nhundreds of thousands of language model tokens.\nAs a result, agent benchmarking comes with distinct challenges. This paper empirically demonstrates\nthese challenges and provides recommendations for addressing them. Specifically, we make five\ncontributions.\n1. AI agent evaluations must be cost-controlled (Section 2). The language models underlying\nmost AI agents are stochastic. This means simply calling the underlying model multiple times\ncan increase accuracy [27, 6, 26]. We introduce three new simple baseline agents and empirically\n*Equal Contribution. Contact: {sayashk,stroebl}@princeton.edu\narXiv:2407.01502v1  [cs.LG]  1 Jul 2024",
+    "pdf_header_eof_parse": "passed",
+    "retrieval": "validated contiguous 32768-byte HTTP Content-Range chunks; immutable revision URL"
+  },
+  {
+    "path": "readings/papers/04-multi-agent-optimization/2512.08296-scaling-agent-systems.pdf",
+    "source": "https://arxiv.org/pdf/2512.08296v3",
+    "arxiv_id": "2512.08296",
+    "version": "v3",
+    "pages": 44,
+    "bytes": 3441951,
+    "sha256": "028f329010d95143915db8db6ce1ad26a4e844b66e4abd6b36fdb39651aff7fd",
+    "first_page_text": "Towards a Science of Scaling Agent Systems\nYubin Kim1,3,†, Ken Gu1, Chanwoo Park3, Chunjong Park2, Samuel Schmidgall2, A. Ali Heydari1, Yao Yan1,\nZhihan Zhang1, Yuchen Zhuang2, Yun Liu1, Mark Malhotra1, Paul Pu Liang3, Hae Won Park3, Yuzhe Yang1,\nXuhai Xu1, Yilun Du1, Shwetak Patel1, Tim Althoff1, Daniel McDuff1,† and Xin Liu1,†\n1Google Research,2Google DeepMind,3Massachusetts Institute of Technology,†Corresponding Author\nAgents, language model-based systems capable of reasoning, planning, and acting are widely adopted\nin real-world tasks, yet how their performance changes as these systems scale across key dimensions\nremains underexplored. We introduce quantitativescaling principlesfor agent systems as a predictive\nmodel, capturing how performance varies with coordination, model capability, and measurable system\nandtaskfactors. Across260configurationsspanningsixagenticbenchmarks, fivecanonicalarchitectures\n(Single-Agent and four Multi-Agent: Independent, Centralized, Decentralized, Hybrid), and three LLM\nfamilies, we perform controlled evaluations standardizing tools, prompts, and compute to isolate\narchitectural effects. The resulting model achieves a cross-validated𝑅2=0.373across all six benchmarks\n(𝑅2=0.413with a task-grounded capability metric). We identify a robust capability-saturation effect and\nadditional patterns: (1) a coordination yields diminishing returns once single-agent baselines exceed\ncertain performance; (2) tool-heavy tasks appear to incur multi-agent overhead; and (3) architectures\nwithout centralized verification tend to propagate errors more than those with centralized coordination.\nRelative performance change compared to single-agent baseline ranges from+80.8%on decomposable\nfinancial reasoning to−70.0%on sequential planning, demonstrating that architecture-task alignment\ndetermines collaborative success. The framework identifies the best-performing architecture for 87%\nof held-out configurations and shows consistent relative architecture preferences on unseen frontier\nmodels. Agent effectiveness depends on alignment between coordination and task structure, and that\nmismatched coordination degrades the performance.\nGPT-5nano\nGPT-5mini\nGPT-5\nGemini2.0 Flash\nGemini2.5 FlashGemini2.5 ProSonnet 3.7\nSonnet 4.0\nSonnet 4.5\n+12.3% -7.2%-4.6%\nPerformance (%)\nIntelligenceIndex IntelligenceIndex IntelligenceIndex\nFigure 1 | Agent Scaling across model intelligence and system topologies.Average performance\n(%) across the six agentic benchmarks improves consistently with increasing modelIntelligence\nIndex(see Appendix A) across three LLM families (OpenAI, Google, and Anthropic) under five\nagent architectures. Single Agent System (SAS) serves as reference trajectories, while Multi Agent\nSystem (MAS) variants (Centralized, Decentralized, Independent, and Hybrid) reveal distinct scaling\nbehaviors (see Table 2 for architecture comparisons). All percentage deltas annotated in the figure\nindicate relative performance change of the best-performing MAS variant compared to the SAS\nbaseline at the same Intelligence Index.\nCorresponding author(s): ybkim95@mit.edu; dmduff@google.com; xliucs@google.com\n©2026 Google. All rights reserved\narXiv:2512.08296v3  [cs.AI]  8 Apr 2026",
+    "pdf_header_eof_parse": "passed",
+    "retrieval": "validated contiguous 32768-byte HTTP Content-Range chunks; immutable revision URL"
+  }
+]
